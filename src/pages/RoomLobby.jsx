@@ -1,9 +1,26 @@
+
 import React, { useState } from 'react';
-import { Users, Crown, Play, Settings, LogOut, Sparkles, Check, Clock } from 'lucide-react';
+import {
+  Users,
+  Crown,
+  Play,
+  Settings,
+  LogOut,
+  Clock,
+  Check
+} from 'lucide-react';
+
 import RoomCode from '../components/RoomCode.jsx';
 import { CATEGORIES } from '../data/people.js';
-import { updateRoomSettings, startRoomGame, leaveRoom } from '../services/roomService.js';
+
+import {
+  updateRoomSettings,
+  startRoomGame,
+  leaveRoom
+} from '../services/roomService.js';
+
 import { soundService } from '../services/soundService.js';
+
 
 export default function RoomLobby({
   room,
@@ -11,326 +28,501 @@ export default function RoomLobby({
   onGameStarted,
   onLeave
 }) {
+
   const [starting, setStarting] = useState(false);
+
   const isHost = room?.hostId === playerId;
+
   const playerList = Object.values(room?.players || {});
-  const settings = room?.settings || { category: 'all', roundCount: 5, roundDuration: 30 };
+
+  const settings = room?.settings || {
+    category: 'all',
+    roundCount: 5,
+    roundDuration: 30
+  };
+
+
+  // =====================================
+  // UPDATE ROOM SETTINGS
+  // =====================================
 
   const handleUpdateSettings = async (updates) => {
+
     if (!isHost || !room?.code) return;
+
     try {
       await updateRoomSettings(room.code, updates);
     } catch (e) {
-      console.error(e);
+      console.error('Gagal memperbarui pengaturan:', e);
     }
   };
 
+
+  // =====================================
+  // START GAME
+  // =====================================
+
   const handleStartGame = async () => {
+
     if (!isHost || starting || !room?.code) return;
+
     setStarting(true);
+
     soundService.playTick();
+
     try {
       await startRoomGame(room.code, settings);
     } catch (e) {
-      console.error('Failed to start game', e);
+      console.error('Failed to start game:', e);
       setStarting(false);
     }
   };
 
+
+  // =====================================
+  // LEAVE ROOM
+  // =====================================
+
   const handleLeaveRoom = async () => {
+
     soundService.playTick();
-    if (room?.code && playerId) {
-      await leaveRoom(room.code, playerId);
+
+    try {
+
+      if (room?.code && playerId) {
+        await leaveRoom(room.code, playerId);
+      }
+
+      onLeave();
+
+    } catch (e) {
+
+      console.error('Gagal keluar room:', e);
+
     }
-    onLeave();
   };
 
+
+  // =====================================
+  // CATEGORY NAME
+  // =====================================
+
+  const selectedCategory =
+    CATEGORIES.find(cat => cat.id === settings.category)?.name ||
+    'Semua Kategori (Acak)';
+
+
+  // =====================================
+  // MAIN UI
+  // =====================================
+
   return (
-    <div className="container" style={{
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '2rem',
-      maxWidth: '900px',
-      padding: '2rem 1rem'
-    }}>
-      {/* Top Bar: Room Code & Leave */}
-      <div style={{
-        display: 'flex',
-        flexWrap: 'wrap',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        gap: '1rem'
-      }}>
-        <RoomCode code={room?.code || ''} />
+
+    <div className="container room-lobby-page">
+
+
+      {/* =================================
+          TOP BAR
+      ================================= */}
+
+      <div className="lobby-topbar">
+
+        <div className="lobby-room-info">
+
+          <RoomCode code={room?.code || ''} />
+
+          <div className="lobby-room-status">
+            <span className="lobby-status-dot" />
+            Multiplayer Room
+          </div>
+
+        </div>
+
 
         <button
           onClick={handleLeaveRoom}
-          className="btn btn-danger"
-          style={{ padding: '0.6rem 1rem', fontSize: '0.85rem' }}
+          className="lobby-leave-button"
         >
-          <LogOut size={16} />
-          <span>Keluar Room</span>
+          <LogOut size={13} />
+          <span>Keluar</span>
         </button>
+
       </div>
 
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-        gap: '1.5rem'
-      }}>
-        {/* Left Column: Player List */}
-        <div className="glass-panel" style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-          <div style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            borderBottom: '1px solid var(--border-subtle)',
-            paddingBottom: '0.75rem'
-          }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <Users size={18} color="var(--accent-purple-light)" />
-              <h2 style={{ fontSize: '1.1rem', fontWeight: 700 }}>Daftar Pemain</h2>
+
+      {/* =================================
+          MAIN TWO COLUMN LAYOUT
+      ================================= */}
+
+      <div className="lobby-main-grid">
+
+
+        {/* =================================
+            LEFT COLUMN - PLAYERS
+        ================================= */}
+
+        <section className="glass-panel lobby-player-card">
+
+
+          {/* PLAYER HEADER */}
+
+          <div className="lobby-section-header">
+
+            <div className="lobby-section-title">
+
+              <Users size={15} />
+
+              <h2>Daftar Pemain</h2>
+
             </div>
-            <span style={{
-              fontSize: '0.8rem',
-              fontWeight: 700,
-              padding: '0.2rem 0.6rem',
-              borderRadius: '20px',
-              background: 'rgba(139, 92, 246, 0.15)',
-              color: 'var(--accent-purple-light)'
-            }}>
-              {playerList.length} / 8 Pemain
+
+            <span className="lobby-player-count">
+              {playerList.length}/8
             </span>
+
           </div>
 
-          {/* Players Grid */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-            {playerList.map((player) => {
-              const isThisMe = player.id === playerId;
 
-              return (
-                <div
-                  key={player.id}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    padding: '0.75rem 1rem',
-                    borderRadius: 'var(--radius-md)',
-                    background: isThisMe ? 'rgba(56, 189, 248, 0.1)' : 'rgba(15, 23, 42, 0.5)',
-                    border: isThisMe ? '1px solid var(--accent-cyan)' : '1px solid var(--border-subtle)'
-                  }}
-                >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                    <div style={{
-                      width: '36px',
-                      height: '36px',
-                      borderRadius: '50%',
-                      background: 'linear-gradient(135deg, #06b6d4, #8b5cf6)',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      fontWeight: 800,
-                      fontSize: '1rem',
-                      color: '#ffffff'
-                    }}>
+          {/* PLAYER LIST */}
+
+          <div className="lobby-player-list">
+
+            {playerList.length > 0 ? (
+
+              playerList.map((player, index) => {
+
+                const isThisMe = player.id === playerId;
+
+                return (
+
+                  <div
+                    key={player.id || index}
+                    className={`lobby-player-item ${
+                      isThisMe ? 'is-me' : ''
+                    }`}
+                  >
+
+
+                    {/* AVATAR */}
+
+                    <div className="lobby-player-avatar">
+
                       {player.name?.charAt(0)?.toUpperCase() || '?'}
+
                     </div>
 
-                    <div>
-                      <div style={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: '0.4rem',
-                        fontWeight: 700,
-                        fontSize: '0.95rem'
-                      }}>
-                        <span>{player.name}</span>
+
+                    {/* PLAYER INFO */}
+
+                    <div className="lobby-player-info">
+
+                      <div className="lobby-player-name">
+
+                        <span>{player.name || 'Pemain'}</span>
+
                         {player.isHost && (
-                          <span title="Host Room">
-                            <Crown size={15} color="#fbbf24" />
-                          </span>
+                          <Crown
+                            size={12}
+                            className="lobby-host-crown"
+                          />
                         )}
+
                         {isThisMe && (
-                          <span style={{
-                            fontSize: '0.7rem',
-                            padding: '2px 6px',
-                            borderRadius: '4px',
-                            background: 'rgba(56, 189, 248, 0.2)',
-                            color: 'var(--accent-cyan)'
-                          }}>
+                          <span className="lobby-you-label">
                             Kamu
                           </span>
                         )}
+
                       </div>
-                      <div style={{ fontSize: '0.75rem', color: 'var(--accent-emerald)', display: 'flex', alignItems: 'center', gap: '3px' }}>
-                        <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'var(--accent-emerald)' }} />
+
+
+                      <div className="lobby-player-ready">
+
+                        <span className="lobby-status-dot" />
+
                         <span>Siap bermain</span>
+
                       </div>
+
                     </div>
+
+
+                    {/* READY ICON */}
+
+                    <div className="lobby-ready-icon">
+                      <Check size={12} />
+                    </div>
+
                   </div>
-                </div>
-              );
-            })}
+
+                );
+
+              })
+
+            ) : (
+
+              <div className="lobby-empty-player">
+                Belum ada pemain.
+              </div>
+
+            )}
+
           </div>
 
-          {/* Waiting banner for non-host */}
+
+          {/* PLAYER FOOTER */}
+
+          <div className="lobby-player-footer">
+
+            <Users size={13} />
+
+            <span>
+              Bagikan kode room kepada temanmu!
+            </span>
+
+          </div>
+
+
+          {/* WAITING HOST */}
+
           {!isHost && (
-            <div style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: '0.65rem',
-              padding: '1rem',
-              borderRadius: 'var(--radius-md)',
-              background: 'rgba(139, 92, 246, 0.1)',
-              border: '1px dashed rgba(139, 92, 246, 0.3)',
-              color: 'var(--accent-purple-light)',
-              fontSize: '0.85rem',
-              marginTop: 'auto'
-            }}>
-              <Clock size={18} className="animate-spin" />
-              <span>Menunggu Host mengatur dan memulai permainan...</span>
-            </div>
-          )}
-        </div>
 
-        {/* Right Column: Game Settings & Start */}
-        <div className="glass-panel" style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-          <div style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: '0.5rem',
-            borderBottom: '1px solid var(--border-subtle)',
-            paddingBottom: '0.75rem'
-          }}>
-            <Settings size={18} color="var(--accent-cyan-light)" />
-            <h2 style={{ fontSize: '1.1rem', fontWeight: 700 }}>
-              {isHost ? 'Pengaturan Room (Host)' : 'Pengaturan Permainan'}
-            </h2>
+            <div className="lobby-waiting-banner">
+
+              <Clock size={14} />
+
+              <span>
+                Menunggu Host memulai permainan...
+              </span>
+
+            </div>
+
+          )}
+
+        </section>
+
+
+
+        {/* =================================
+            RIGHT COLUMN - SETTINGS
+        ================================= */}
+
+        <section className="glass-panel lobby-settings-card">
+
+
+          {/* SETTINGS HEADER */}
+
+          <div className="lobby-section-header lobby-settings-header">
+
+            <div className="lobby-section-title">
+
+              <Settings size={15} />
+
+              <h2>
+                {isHost
+                  ? 'Pengaturan Room (Host)'
+                  : 'Pengaturan Room'}
+              </h2>
+
+            </div>
+
           </div>
 
-          {/* Category Setting */}
-          <div>
-            <label style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-secondary)', marginBottom: '0.4rem' }}>
+
+          {/* CATEGORY */}
+
+          <div className="lobby-setting-group">
+
+            <label>
               Kategori Tokoh
             </label>
+
+
             {isHost ? (
+
               <select
                 value={settings.category || 'all'}
-                onChange={(e) => handleUpdateSettings({ category: e.target.value })}
-                style={{
-                  width: '100%',
-                  padding: '0.75rem 1rem',
-                  borderRadius: 'var(--radius-md)',
-                  background: 'rgba(15, 23, 42, 0.8)',
-                  border: '1px solid var(--border-subtle)',
-                  color: 'var(--text-primary)',
-                  fontSize: '0.9rem',
-                  outline: 'none'
-                }}
+                onChange={(e) =>
+                  handleUpdateSettings({
+                    category: e.target.value
+                  })
+                }
               >
-                {CATEGORIES.map((cat) => (
-                  <option key={cat.id} value={cat.id} style={{ background: '#0f172a' }}>
+
+                {CATEGORIES.map(cat => (
+
+                  <option
+                    key={cat.id}
+                    value={cat.id}
+                  >
                     {cat.name}
                   </option>
+
                 ))}
+
               </select>
+
             ) : (
-              <div style={{
-                padding: '0.75rem 1rem',
-                borderRadius: 'var(--radius-md)',
-                background: 'rgba(15, 23, 42, 0.5)',
-                border: '1px solid var(--border-subtle)',
-                fontSize: '0.9rem',
-                fontWeight: 600
-              }}>
-                {CATEGORIES.find((c) => c.id === settings.category)?.name || 'Semua Kategori (Acak)'}
+
+              <div className="lobby-setting-value">
+                {selectedCategory}
               </div>
+
             )}
+
           </div>
 
-          {/* Round Count Setting */}
-          <div>
-            <label style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-secondary)', marginBottom: '0.4rem' }}>
-              Jumlah Ronde: {settings.roundCount || 5} Ronde
+
+
+          {/* ROUND COUNT */}
+
+          <div className="lobby-setting-group">
+
+            <label>
+              Jumlah Ronde
+              <span>
+                {settings.roundCount || 5} Ronde
+              </span>
             </label>
+
+
             {isHost ? (
-              <div style={{ display: 'flex', gap: '0.5rem' }}>
-                {[3, 5, 8, 10].map((num) => (
+
+              <div className="lobby-option-group">
+
+                {[3, 5, 8, 10].map(num => (
+
                   <button
                     key={num}
                     type="button"
-                    onClick={() => handleUpdateSettings({ roundCount: num })}
-                    className="btn"
-                    style={{
-                      flex: 1,
-                      padding: '0.5rem',
-                      fontSize: '0.85rem',
-                      background: settings.roundCount === num ? 'var(--accent-purple)' : 'rgba(255, 255, 255, 0.07)',
-                      color: '#ffffff',
-                      fontWeight: 700
-                    }}
+                    onClick={() =>
+                      handleUpdateSettings({
+                        roundCount: num
+                      })
+                    }
+                    className={
+                      settings.roundCount === num
+                        ? 'active purple'
+                        : ''
+                    }
                   >
                     {num}
                   </button>
+
                 ))}
+
               </div>
+
             ) : (
-              <div style={{ fontSize: '0.9rem', color: 'var(--text-primary)', fontWeight: 600 }}>
+
+              <div className="lobby-setting-value">
                 {settings.roundCount || 5} Ronde
               </div>
+
             )}
+
           </div>
 
-          {/* Round Duration Setting */}
-          <div>
-            <label style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-secondary)', marginBottom: '0.4rem' }}>
-              Durasi per Ronde: {settings.roundDuration || 30} Detik
+
+
+          {/* ROUND DURATION */}
+
+          <div className="lobby-setting-group">
+
+            <label>
+              Durasi per Ronde
+              <span>
+                {settings.roundDuration || 30}s
+              </span>
             </label>
+
+
             {isHost ? (
-              <div style={{ display: 'flex', gap: '0.5rem' }}>
-                {[20, 30, 45].map((sec) => (
+
+              <div className="lobby-option-group">
+
+                {[20, 30, 45].map(sec => (
+
                   <button
                     key={sec}
                     type="button"
-                    onClick={() => handleUpdateSettings({ roundDuration: sec })}
-                    className="btn"
-                    style={{
-                      flex: 1,
-                      padding: '0.5rem',
-                      fontSize: '0.85rem',
-                      background: settings.roundDuration === sec ? 'var(--accent-cyan)' : 'rgba(255, 255, 255, 0.07)',
-                      color: settings.roundDuration === sec ? '#000000' : '#ffffff',
-                      fontWeight: 700
-                    }}
+                    onClick={() =>
+                      handleUpdateSettings({
+                        roundDuration: sec
+                      })
+                    }
+                    className={
+                      settings.roundDuration === sec
+                        ? 'active yellow'
+                        : ''
+                    }
                   >
                     {sec}s
                   </button>
+
                 ))}
+
               </div>
+
             ) : (
-              <div style={{ fontSize: '0.9rem', color: 'var(--text-primary)', fontWeight: 600 }}>
+
+              <div className="lobby-setting-value">
                 {settings.roundDuration || 30} Detik
               </div>
+
             )}
+
           </div>
 
-          {/* Start Game Action (Host Only) */}
+
+
+          {/* HOST START BUTTON */}
+
           {isHost && (
-            <div style={{ marginTop: 'auto', paddingTop: '1rem' }}>
+
+            <div className="lobby-start-area">
+
               <button
                 onClick={handleStartGame}
-                disabled={starting}
-                className="btn btn-purple"
-                style={{ width: '100%', padding: '0.85rem', fontSize: '1.05rem' }}
+                disabled={starting || playerList.length < 1}
+                className="lobby-start-button"
               >
-                <Play size={20} />
-                <span>{starting ? 'Memulai Permainan...' : 'Mulai Permainan Sekarang'}</span>
+
+                <Play size={14} />
+
+                <span>
+                  {starting
+                    ? 'Memulai Permainan...'
+                    : 'Mulai Permainan'}
+                </span>
+
               </button>
+
             </div>
+
           )}
-        </div>
+
+
+          {/* NON HOST INFO */}
+
+          {!isHost && (
+
+            <div className="lobby-nonhost-info">
+
+              <Clock size={13} />
+
+              Menunggu host memulai permainan
+
+            </div>
+
+          )}
+
+        </section>
+
       </div>
+
     </div>
+
   );
+
 }
