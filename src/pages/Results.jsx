@@ -1,337 +1,314 @@
-import React, { useEffect } from 'react';
-import confetti from 'canvas-confetti';
-import { Trophy, Clock, CheckCircle2, XCircle, RotateCcw, Home, Award, Sparkles, Crown } from 'lucide-react';
-import { calculateAverageTime, rankPlayers } from '../services/scoreCalculator.js';
+
+import React, { useEffect, useMemo } from 'react';
+import {
+  Trophy,
+  CheckCircle2,
+  XCircle,
+  Clock,
+  RotateCcw,
+  Home
+} from 'lucide-react';
+
 import { soundService } from '../services/soundService.js';
-import { resetRoomToLobby } from '../services/roomService.js';
 
 export default function Results({
-  mode = 'solo', // 'solo' or 'multi'
+  mode = 'solo',
   soloData = null,
+  results = {},
+  totalScore,
+  rounds,
+  categoryName,
+  totalQuestions,
   room = null,
   playerId = null,
   onPlayAgain,
-  onBackToHome
+  onBackHome,
+  onBackToHome,
+  onNavigate
 }) {
-  const isMultiplayer = mode === 'multi';
-  const isHost = isMultiplayer && room?.hostId === playerId;
+  const isMulti = mode === 'multi';
+  const player = room?.players?.[playerId] || {};
 
-  // Trigger celebration fanfare and confetti on mount
-  useEffect(() => {
-    soundService.playFanfare();
-    try {
-      confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.6 }
+  // =====================================
+  // DATA RONDE
+  // =====================================
+
+  const roundData = useMemo(() => {
+    if (!isMulti) {
+      const data = soloData || results || {};
+      return rounds ?? data.rounds ?? [];
+    }
+
+    const answers = player.roundAnswers || {};
+    const questions = room?.questions || [];
+
+    return Object.keys(answers)
+      .sort((a, b) => Number(a) - Number(b))
+      .map((key) => {
+        const answer = answers[key] || {};
+
+        return {
+          person: questions[Number(key)] || {},
+          isCorrect: Boolean(answer.isCorrect),
+          score: Number(answer.score) || 0,
+          timeTaken: Number(answer.timeTaken) || 0,
+          guess: answer.guess || ''
+        };
       });
-    } catch {
-      // ignore
-    }
+  }, [
+    isMulti,
+    soloData,
+    results,
+    rounds,
+    player.roundAnswers,
+    room?.questions
+  ]);
 
-    // Save Solo High Score
-    if (!isMultiplayer && soloData?.totalScore) {
-      try {
-        const stored = localStorage.getItem('guesswho_high_score');
-        const prevHigh = stored ? parseInt(stored, 10) : 0;
-        if (soloData.totalScore > prevHigh) {
-          localStorage.setItem('guesswho_high_score', soloData.totalScore.toString());
-        }
+  const data = soloData || results || {};
 
-        const totalGamesStored = localStorage.getItem('guesswho_total_games');
-        const prevTotalGames = totalGamesStored ? parseInt(totalGamesStored, 10) : 0;
-        localStorage.setItem('guesswho_total_games', (prevTotalGames + 1).toString());
-      } catch {
-        // ignore
+  const finalScore = isMulti
+    ? Number(player.score) || 0
+    : Number(totalScore ?? data.totalScore ?? 0);
+
+  const total = isMulti
+    ? room?.questions?.length || room?.settings?.roundCount || roundData.length
+    : totalQuestions ?? data.totalQuestions ?? roundData.length;
+
+  const category = isMulti
+    ? room?.settings?.category === 'all'
+      ? 'Semua Kategori'
+      : room?.settings?.category || 'Multiplayer'
+    : categoryName ?? data.categoryName ?? 'Semua Kategori';
+
+  const correctAnswers = roundData.filter(
+    (round) => round.isCorrect
+  ).length;
+
+  const accuracy = roundData.length
+    ? Math.round((correctAnswers / roundData.length) * 100)
+    : 0;
+
+  const totalTime = roundData.reduce(
+    (sum, round) => sum + (Number(round.timeTaken) || 0),
+    0
+  );
+
+  const averageTime = roundData.length
+    ? (totalTime / roundData.length).toFixed(1)
+    : '0.0';
+
+  const wrongAnswers = Math.max(0, roundData.length - correctAnswers);
+
+  // =====================================
+  // HIGH SCORE
+  // =====================================
+
+  useEffect(() => {
+    soundService.playCorrect();
+
+    if (isMulti) return;
+
+    try {
+      const oldScore = Number(
+        localStorage.getItem('guesswho_high_score') || 0
+      );
+
+      if (finalScore > oldScore) {
+        localStorage.setItem(
+          'guesswho_high_score',
+          String(finalScore)
+        );
       }
+
+      const oldGames = Number(
+        localStorage.getItem('guesswho_total_games') || 0
+      );
+
+      localStorage.setItem(
+        'guesswho_total_games',
+        String(oldGames + 1)
+      );
+    } catch (error) {
+      console.error('Gagal menyimpan hasil:', error);
     }
-  }, [isMultiplayer, soloData]);
+  }, []);
 
-  // Solo Calculations
-  const rounds = soloData?.rounds || [];
-  const correctCount = rounds.filter((r) => r.isCorrect).length;
-  const totalRounds = soloData?.totalQuestions || rounds.length || 5;
-  const accuracy = Math.round((correctCount / Math.max(1, totalRounds)) * 100);
-  const avgTime = calculateAverageTime(rounds);
+  // =====================================
+  // NAVIGATION
+  // =====================================
 
-  // Multiplayer Calculations
-  const playerList = Object.values(room?.players || {});
-  const rankedPlayers = rankPlayers(playerList);
-  const winner = rankedPlayers[0] || null;
+  const handlePlayAgain = () => {
+    soundService.playTick();
 
-  const handleMultiPlayAgain = async () => {
-    if (isHost && room?.code) {
-      await resetRoomToLobby(room.code);
+    if (onPlayAgain) {
+      onPlayAgain();
+    } else if (onNavigate) {
+      onNavigate('category-selection');
     }
   };
 
+  const handleHome = () => {
+    soundService.playTick();
+
+    const backAction = onBackHome || onBackToHome;
+
+    if (backAction) {
+      backAction();
+    } else if (onNavigate) {
+      onNavigate('home');
+    }
+  };
+
+  // =====================================
+  // UI
+  // =====================================
+
   return (
-    <div className="container" style={{
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      gap: '2rem',
-      maxWidth: '850px',
-      padding: '2.5rem 1rem'
-    }}>
-      {/* Title & Podium Banner */}
-      <div style={{ textAlign: 'center' }}>
-        <div style={{
-          width: '72px',
-          height: '72px',
-          borderRadius: '50%',
-          background: 'linear-gradient(135deg, #f59e0b, #fbbf24)',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          margin: '0 auto 1.25rem',
-          color: '#000000',
-          boxShadow: '0 0 35px rgba(245, 158, 11, 0.5)'
-        }}>
-          <Trophy size={36} />
-        </div>
+    <div className="container results-page results-v2">
 
-        <h1 style={{ fontSize: 'clamp(2rem, 5vw, 2.75rem)', fontWeight: 900, marginBottom: '0.4rem' }}>
-          Permainan <span className="gradient-text-gold">Selesai!</span>
-        </h1>
-        <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
-          {isMultiplayer 
-            ? `Pemenang utama adalah ${winner?.name || 'Juara 1'}!`
-            : 'Berikut rangkuman performa dan skor permainanmu.'}
-        </p>
-      </div>
+      <div className="results-v2-content">
 
-      {/* Main Score Showcase Card */}
-      {!isMultiplayer ? (
-        /* SOLO RESULT CARD */
-        <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-          <div className="glass-panel" style={{
-            padding: '2rem',
-            borderRadius: 'var(--radius-xl)',
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))',
-            gap: '1.5rem',
-            textAlign: 'center',
-            border: '1px solid rgba(245, 158, 11, 0.3)',
-            boxShadow: '0 10px 35px rgba(0, 0, 0, 0.4)'
-          }}>
-            <div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600 }}>Total Skor</div>
-              <div style={{ fontSize: '2.5rem', fontWeight: 900, color: '#fbbf24', fontFamily: 'var(--font-heading)' }}>
-                {soloData?.totalScore || 0}
-              </div>
-            </div>
+        {/* HEADER */}
 
-            <div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600 }}>Jawaban Benar</div>
-              <div style={{ fontSize: '2.5rem', fontWeight: 900, color: 'var(--accent-emerald)', fontFamily: 'var(--font-heading)' }}>
-                {correctCount} / {totalRounds}
-              </div>
-            </div>
+        <header className="results-v2-hero">
 
-            <div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600 }}>Akurasi</div>
-              <div style={{ fontSize: '2.5rem', fontWeight: 900, color: 'var(--accent-cyan-light)', fontFamily: 'var(--font-heading)' }}>
-                {accuracy}%
-              </div>
-            </div>
-
-            <div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600 }}>Rata-rata Waktu</div>
-              <div style={{ fontSize: '2.5rem', fontWeight: 900, color: 'var(--accent-purple-light)', fontFamily: 'var(--font-heading)' }}>
-                {avgTime}s
-              </div>
-            </div>
+          <div className="results-v2-trophy">
+            <Trophy size={36} strokeWidth={1.8} />
           </div>
 
-          {/* Round-by-round Detailed Breakdown */}
-          <div className="glass-panel" style={{ padding: '1.5rem', borderRadius: 'var(--radius-lg)' }}>
-            <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem', color: 'var(--text-primary)' }}>
-              Rincian Setiap Ronde
-            </h3>
+          <h1>
+            Permainan <span>Selesai!</span>
+          </h1>
 
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-              {rounds.map((item, idx) => (
+          <p>
+            Berikut rangkuman performa dan skor permainanmu.
+          </p>
+
+        </header>
+
+        {/* STATISTICS */}
+
+        <section className="results-v2-stats">
+
+          <div className="results-v2-stat">
+            <span>Total Skor</span>
+            <strong className="stat-yellow">
+              {finalScore.toLocaleString('id-ID')}
+            </strong>
+          </div>
+
+          <div className="results-v2-stat">
+            <span>Jawaban Benar</span>
+            <strong className="stat-green">
+              {correctAnswers}/{total}
+            </strong>
+          </div>
+
+          <div className="results-v2-stat">
+            <span>Akurasi</span>
+            <strong className="stat-cyan">
+              {accuracy}%
+            </strong>
+          </div>
+
+          <div className="results-v2-stat">
+            <span>Rata-rata Waktu</span>
+            <strong className="stat-purple">
+              {averageTime}s
+            </strong>
+          </div>
+
+        </section>
+
+        {/* ROUND DETAILS */}
+
+        <section className="results-v2-history">
+
+          <h2>Rincian Setiap Ronde</h2>
+
+          <div className="results-v2-round-list">
+
+            {roundData.length > 0 ? (
+              roundData.map((round, index) => (
+
                 <div
-                  key={idx}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    padding: '0.75rem 1rem',
-                    borderRadius: 'var(--radius-md)',
-                    background: item.isCorrect ? 'rgba(16, 185, 129, 0.08)' : 'rgba(244, 63, 94, 0.08)',
-                    border: item.isCorrect ? '1px solid rgba(16, 185, 129, 0.25)' : '1px solid rgba(244, 63, 94, 0.25)'
-                  }}
+                  className={`results-v2-round ${
+                    round.isCorrect ? 'round-correct' : 'round-wrong'
+                  }`}
+                  key={index}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                    <div style={{
-                      width: '32px',
-                      height: '32px',
-                      borderRadius: '50%',
-                      background: item.isCorrect ? 'rgba(16, 185, 129, 0.2)' : 'rgba(244, 63, 94, 0.2)',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center'
-                    }}>
-                      {item.isCorrect ? (
-                        <CheckCircle2 size={18} color="var(--accent-emerald)" />
-                      ) : (
-                        <XCircle size={18} color="var(--accent-rose)" />
-                      )}
-                    </div>
 
-                    <div>
-                      <div style={{ fontWeight: 700, fontSize: '0.95rem' }}>
-                        {item.person?.name || `Ronde ${idx + 1}`}
-                      </div>
-                      <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>
-                        {item.person?.profession} • {item.person?.nationality}
-                      </div>
-                    </div>
+                  <div className="results-v2-status">
+                    {round.isCorrect
+                      ? <CheckCircle2 size={16} />
+                      : <XCircle size={16} />}
                   </div>
 
-                  <div style={{ textAlign: 'right' }}>
-                    <div style={{ fontWeight: 800, fontSize: '1rem', color: item.isCorrect ? '#fbbf24' : 'var(--text-muted)' }}>
-                      +{item.score} pts
-                    </div>
-                    <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-                      Waktu: {item.timeTaken}s
-                    </div>
+                  <div className="results-v2-person">
+                    <strong>
+                      {round.person?.name || `Ronde ${index + 1}`}
+                    </strong>
+
+                    <span>
+                      {[round.person?.profession, round.person?.nationality]
+                        .filter(Boolean)
+                        .join(' - ') || `Ronde ${index + 1}`}
+                    </span>
                   </div>
+
+                  <div className="results-v2-round-info">
+
+                    <strong className={
+                      round.isCorrect ? 'round-score-positive' : 'round-score-negative'
+                    }>
+                      {round.isCorrect ? '+' : ''}
+                      {Number(round.score || 0).toLocaleString('id-ID')} pts
+                    </strong>
+
+                    <span>
+                      Waktu {Number(round.timeTaken || 0).toFixed(1)}s
+                    </span>
+
+                  </div>
+
                 </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      ) : (
-        /* MULTIPLAYER PODIUM & LEADERBOARD */
-        <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-          {/* Winner Highlight Banner */}
-          {winner && (
-            <div className="glass-panel" style={{
-              padding: '2rem',
-              borderRadius: 'var(--radius-xl)',
-              textAlign: 'center',
-              background: 'linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(139, 92, 246, 0.2))',
-              border: '2px solid rgba(245, 158, 11, 0.5)',
-              boxShadow: '0 0 40px rgba(245, 158, 11, 0.25)'
-            }}>
-              <Crown size={42} color="#fbbf24" style={{ margin: '0 auto 0.75rem' }} />
-              <h2 style={{ fontSize: '1.85rem', fontWeight: 900, color: '#ffffff', marginBottom: '0.25rem' }}>
-                {winner.name}
-              </h2>
-              <div style={{ fontSize: '1.1rem', color: '#fbbf24', fontWeight: 800 }}>
-                Juara 1 dengan Skor {winner.score || 0} Poin!
+
+              ))
+            ) : (
+              <div className="results-v2-empty">
+                Belum ada rincian ronde yang tersedia.
               </div>
-            </div>
-          )}
+            )}
 
-          {/* Full Player Leaderboard */}
-          <div className="glass-panel" style={{ padding: '1.5rem', borderRadius: 'var(--radius-lg)' }}>
-            <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem' }}>
-              Peringkat Akhir Seluruh Pemain
-            </h3>
-
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-              {rankedPlayers.map((player) => {
-                const isMe = player.id === playerId;
-                return (
-                  <div
-                    key={player.id}
-                    style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'space-between',
-                      padding: '0.85rem 1.25rem',
-                      borderRadius: 'var(--radius-md)',
-                      background: isMe ? 'rgba(56, 189, 248, 0.15)' : 'rgba(30, 41, 59, 0.5)',
-                      border: isMe ? '1.5px solid var(--accent-cyan)' : '1px solid var(--border-subtle)'
-                    }}
-                  >
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-                      <span style={{
-                        fontSize: '1.25rem',
-                        fontWeight: 900,
-                        minWidth: '32px'
-                      }}>
-                        {player.rank === 1 ? '🥇' : player.rank === 2 ? '🥈' : player.rank === 3 ? '🥉' : `#${player.rank}`}
-                      </span>
-
-                      <div>
-                        <div style={{
-                          fontWeight: 700,
-                          fontSize: '1rem',
-                          color: isMe ? 'var(--accent-cyan-light)' : 'var(--text-primary)',
-                          display: 'flex',
-                          alignItems: 'center',
-                          gap: '0.5rem'
-                        }}>
-                          <span>{player.name}</span>
-                          {isMe && (
-                            <span style={{
-                              fontSize: '0.7rem',
-                              padding: '1px 6px',
-                              borderRadius: '4px',
-                              background: 'var(--accent-cyan)',
-                              color: '#000000',
-                              fontWeight: 800
-                            }}>
-                              Anda
-                            </span>
-                          )}
-                        </div>
-                      </div>
-                    </div>
-
-                    <div style={{
-                      fontFamily: 'var(--font-heading)',
-                      fontWeight: 900,
-                      fontSize: '1.25rem',
-                      color: '#fbbf24'
-                    }}>
-                      {player.score || 0} <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>pts</span>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
           </div>
-        </div>
-      )}
+        </section>
 
-      {/* Action Buttons */}
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', justifyContent: 'center' }}>
-        {!isMultiplayer ? (
+        {/* FOOTER BUTTONS */}
+
+        <div className="results-v2-actions">
+
           <button
-            onClick={onPlayAgain}
-            className="btn btn-primary"
-            style={{ padding: '0.85rem 1.75rem', fontSize: '1rem' }}
+            className="results-v2-replay"
+            onClick={handlePlayAgain}
           >
-            <RotateCcw size={18} />
-            <span>Main Lagi</span>
+            <RotateCcw size={15} />
+            Main Lagi
           </button>
-        ) : (
-          isHost && (
-            <button
-              onClick={handleMultiPlayAgain}
-              className="btn btn-purple"
-              style={{ padding: '0.85rem 1.75rem', fontSize: '1rem' }}
-            >
-              <RotateCcw size={18} />
-              <span>Kembali ke Lobby (Main Lagi)</span>
-            </button>
-          )
-        )}
 
-        <button
-          onClick={onBackToHome}
-          className="btn btn-secondary"
-          style={{ padding: '0.85rem 1.75rem', fontSize: '1rem' }}
-        >
-          <Home size={18} />
-          <span>Kembali ke Beranda</span>
-        </button>
+          <button
+            className="results-v2-home"
+            onClick={handleHome}
+          >
+            <Home size={15} />
+            Kembali ke Beranda
+          </button>
+
+        </div>
+
+        <div className="results-v2-footer">
+          GUESS WHO • THANK YOU FOR PLAYING
+        </div>
+
       </div>
     </div>
   );

@@ -1,10 +1,23 @@
+
 import React, { useState, useEffect } from 'react';
-import { Users, PlusCircle, LogIn, ArrowLeft, AlertCircle, Sparkles } from 'lucide-react';
-import { createRoom, joinRoom } from '../services/roomService.js';
+import {
+  Users,
+  PlusCircle,
+  LogIn,
+  ArrowLeft,
+  AlertCircle
+} from 'lucide-react';
+
+import {
+  createRoom,
+  joinRoom
+} from '../services/roomService.js';
+
 import { soundService } from '../services/soundService.js';
 
 export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
-  const [activeTab, setActiveTab] = useState('join'); // 'join' or 'create'
+
+  const [activeTab, setActiveTab] = useState('join');
   const [nickname, setNickname] = useState('');
   const [roomCode, setRoomCode] = useState('');
   const [loading, setLoading] = useState(false);
@@ -21,10 +34,12 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
 
   const getPlayerId = () => {
     let pId = localStorage.getItem('guesswho_player_id');
+
     if (!pId) {
       pId = 'player_' + Math.random().toString(36).substring(2, 9);
       localStorage.setItem('guesswho_player_id', pId);
     }
+
     return pId;
   };
 
@@ -36,10 +51,13 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
     }
   };
 
+  // CREATE ROOM
   const handleCreate = async (e) => {
-    if (e) e.preventDefault();
+    e.preventDefault();
     setError('');
+
     const cleanNick = nickname.trim();
+
     if (!cleanNick) {
       setError('Harap masukkan nama / nickname kamu.');
       return;
@@ -51,13 +69,24 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
 
     try {
       const playerId = getPlayerId();
+
       const { code } = await createRoom({
         hostName: cleanNick,
         hostId: playerId,
-        settings: { category: 'all', roundCount: 5, roundDuration: 30 }
+        settings: {
+          category: 'all',
+          roundCount: 5,
+          roundDuration: 30
+        }
       });
 
-      onJoinedRoom({ code, playerId, playerName: cleanNick, isHost: true });
+      onJoinedRoom({
+        code,
+        playerId,
+        playerName: cleanNick,
+        isHost: true
+      });
+
     } catch (err) {
       setError(err.message || 'Gagal membuat room. Silakan coba lagi.');
     } finally {
@@ -65,9 +94,11 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
     }
   };
 
+  // JOIN ROOM
   const handleJoin = async (e) => {
-    if (e) e.preventDefault();
+    e.preventDefault();
     setError('');
+
     const cleanNick = nickname.trim();
     const cleanCode = roomCode.trim().toUpperCase();
 
@@ -75,8 +106,9 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
       setError('Harap masukkan nama / nickname kamu.');
       return;
     }
+
     if (!cleanCode || cleanCode.length < 4) {
-      setError('Harap masukkan kode room yang valid (contoh: G7K9P2).');
+      setError('Harap masukkan kode room yang valid.');
       return;
     }
 
@@ -86,8 +118,19 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
 
     try {
       const playerId = getPlayerId();
-      await joinRoom(cleanCode, { playerId, playerName: cleanNick });
-      onJoinedRoom({ code: cleanCode, playerId, playerName: cleanNick, isHost: false });
+
+      await joinRoom(cleanCode, {
+        playerId,
+        playerName: cleanNick
+      });
+
+      onJoinedRoom({
+        code: cleanCode,
+        playerId,
+        playerName: cleanNick,
+        isHost: false
+      });
+
     } catch (err) {
       setError(err.message || 'Gagal bergabung ke room.');
     } finally {
@@ -96,229 +139,153 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
   };
 
   return (
-    <div className="container" style={{
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      justifyContent: 'center',
-      minHeight: 'calc(100vh - 140px)',
-      padding: '2rem 1rem'
-    }}>
-      <div style={{ width: '100%', maxWidth: '480px' }}>
-        {/* Back Button */}
+    <main className="room-page">
+
+      <div className="room-content">
+
+        {/* BACK BUTTON */}
         <button
+          className="room-back-button"
           onClick={() => onNavigate('home')}
-          className="btn btn-secondary"
-          style={{ padding: '0.5rem 0.85rem', fontSize: '0.85rem', marginBottom: '1.5rem' }}
         >
-          <ArrowLeft size={16} />
-          <span>Kembali ke Beranda</span>
+          <ArrowLeft size={12} />
+          Kembali ke Beranda
         </button>
 
-        <div className="glass-panel" style={{
-          padding: '2rem',
-          borderRadius: 'var(--radius-xl)',
-          border: '1px solid rgba(139, 92, 246, 0.3)',
-          boxShadow: 'var(--shadow-glow-purple)'
-        }}>
-          {/* Header */}
-          <div style={{ textAlign: 'center', marginBottom: '1.75rem' }}>
-            <div style={{
-              width: '56px',
-              height: '56px',
-              borderRadius: '16px',
-              background: 'linear-gradient(135deg, #8b5cf6, #3b82f6)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              margin: '0 auto 1rem',
-              color: '#ffffff',
-              boxShadow: '0 8px 20px rgba(139, 92, 246, 0.4)'
-            }}>
-              <Users size={28} />
+
+        {/* ROOM CARD */}
+        <section className="room-card">
+
+          {/* ICON */}
+          <div className="room-icon">
+            <Users size={23} />
+          </div>
+
+          <h1>Multiplayer Room</h1>
+
+          <p className="room-description">
+            Bermain tebak foto bersama teman secara
+            real-time
+          </p>
+
+
+          {/* NICKNAME */}
+          <form
+            onSubmit={activeTab === 'join' ? handleJoin : handleCreate}
+          >
+
+            <div className="room-field">
+
+              <label>Nama/Nickname Kamu</label>
+
+              <input
+                type="text"
+                value={nickname}
+                onChange={(e) => setNickname(e.target.value)}
+                placeholder="Masukkan nama kamu"
+                maxLength={15}
+              />
+
             </div>
-            <h1 style={{ fontSize: '1.75rem', fontWeight: 800, marginBottom: '0.25rem' }}>
-              Multiplayer <span className="gradient-text-cyan-purple">Room</span>
-            </h1>
-            <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>
-              Bermain tebak foto bersama teman secara real-time
-            </p>
-          </div>
 
-          {/* Nickname Input (Common for both Join and Create) */}
-          <div style={{ marginBottom: '1.5rem' }}>
-            <label style={{
-              display: 'block',
-              fontSize: '0.85rem',
-              fontWeight: 600,
-              color: 'var(--text-secondary)',
-              marginBottom: '0.4rem'
-            }}>
-              Nama / Nickname Kamu
-            </label>
-            <input
-              type="text"
-              value={nickname}
-              onChange={(e) => setNickname(e.target.value)}
-              placeholder="Masukkan nickname (cth: Budi, Alex)..."
-              maxLength={15}
-              style={{
-                width: '100%',
-                padding: '0.85rem 1rem',
-                borderRadius: 'var(--radius-md)',
-                background: 'rgba(15, 23, 42, 0.8)',
-                border: '1px solid var(--border-subtle)',
-                color: 'var(--text-primary)',
-                fontFamily: 'var(--font-heading)',
-                fontSize: '1rem',
-                outline: 'none'
-              }}
-            />
-          </div>
 
-          {/* Mode Switch Tabs */}
-          <div style={{
-            display: 'flex',
-            borderRadius: 'var(--radius-md)',
-            background: 'rgba(15, 23, 42, 0.6)',
-            padding: '4px',
-            marginBottom: '1.5rem',
-            border: '1px solid var(--border-subtle)'
-          }}>
-            <button
-              type="button"
-              onClick={() => { setActiveTab('join'); setError(''); }}
-              style={{
-                flex: 1,
-                padding: '0.65rem',
-                border: 'none',
-                borderRadius: 'var(--radius-sm)',
-                background: activeTab === 'join' ? 'var(--accent-purple)' : 'transparent',
-                color: activeTab === 'join' ? '#ffffff' : 'var(--text-secondary)',
-                fontWeight: 700,
-                fontSize: '0.9rem',
-                cursor: 'pointer',
-                transition: 'all 0.2s ease',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: '0.4rem'
-              }}
-            >
-              <LogIn size={16} />
-              <span>Join Room</span>
-            </button>
+            {/* JOIN / CREATE TABS */}
+            <div className="room-tabs">
 
-            <button
-              type="button"
-              onClick={() => { setActiveTab('create'); setError(''); }}
-              style={{
-                flex: 1,
-                padding: '0.65rem',
-                border: 'none',
-                borderRadius: 'var(--radius-sm)',
-                background: activeTab === 'create' ? 'var(--accent-purple)' : 'transparent',
-                color: activeTab === 'create' ? '#ffffff' : 'var(--text-secondary)',
-                fontWeight: 700,
-                fontSize: '0.9rem',
-                cursor: 'pointer',
-                transition: 'all 0.2s ease',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: '0.4rem'
-              }}
-            >
-              <PlusCircle size={16} />
-              <span>Create Room</span>
-            </button>
-          </div>
+              <button
+                type="button"
+                className={activeTab === 'join' ? 'active' : ''}
+                onClick={() => {
+                  setActiveTab('join');
+                  setError('');
+                }}
+              >
+                <LogIn size={11} />
+                Join Room
+              </button>
 
-          {/* Error Message */}
-          {error && (
-            <div style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: '0.5rem',
-              padding: '0.75rem 1rem',
-              borderRadius: 'var(--radius-md)',
-              background: 'rgba(244, 63, 94, 0.15)',
-              border: '1px solid rgba(244, 63, 94, 0.4)',
-              color: '#fda4af',
-              fontSize: '0.85rem',
-              marginBottom: '1.25rem'
-            }}>
-              <AlertCircle size={16} flexShrink={0} />
-              <span>{error}</span>
+              <button
+                type="button"
+                className={activeTab === 'create' ? 'active' : ''}
+                onClick={() => {
+                  setActiveTab('create');
+                  setError('');
+                }}
+              >
+                <PlusCircle size={11} />
+                Create Room
+              </button>
+
             </div>
-          )}
 
-          {/* Form Actions */}
-          {activeTab === 'join' ? (
-            <form onSubmit={handleJoin} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-              <div>
-                <label style={{
-                  display: 'block',
-                  fontSize: '0.85rem',
-                  fontWeight: 600,
-                  color: 'var(--text-secondary)',
-                  marginBottom: '0.4rem'
-                }}>
-                  Kode Room (6 Karakter)
-                </label>
-                <input
-                  type="text"
-                  value={roomCode}
-                  onChange={(e) => setRoomCode(e.target.value.toUpperCase())}
-                  placeholder="G7K9P2"
-                  maxLength={6}
-                  style={{
-                    width: '100%',
-                    padding: '0.85rem 1rem',
-                    borderRadius: 'var(--radius-md)',
-                    background: 'rgba(15, 23, 42, 0.8)',
-                    border: '1px solid var(--border-subtle)',
-                    color: 'var(--accent-cyan-light)',
-                    fontFamily: 'monospace',
-                    fontSize: '1.25rem',
-                    fontWeight: 800,
-                    letterSpacing: '0.15em',
-                    textAlign: 'center',
-                    textTransform: 'uppercase',
-                    outline: 'none'
-                  }}
-                />
+
+            {/* ERROR */}
+            {error && (
+              <div className="room-error">
+                <AlertCircle size={14} />
+                <span>{error}</span>
+              </div>
+            )}
+
+
+            {/* JOIN FORM */}
+            {activeTab === 'join' ? (
+
+              <>
+                <div className="room-field room-code-field">
+
+                  <label>Kode Room (6 Karakter)</label>
+
+                  <input
+                    type="text"
+                    value={roomCode}
+                    onChange={(e) =>
+                      setRoomCode(e.target.value.toUpperCase())
+                    }
+                    placeholder="G7K9P2"
+                    maxLength={6}
+                  />
+
+                </div>
+
+                <button
+                  type="submit"
+                  className="room-submit-button"
+                  disabled={loading}
+                >
+                  <LogIn size={12} />
+                  {loading ? 'Menghubungkan...' : 'Gabung ke Room'}
+                </button>
+              </>
+
+            ) : (
+
+              <div className="create-room-content">
+
+                <p>
+                  Kamu akan menjadi Host. Kode room akan
+                  dibuat secara otomatis.
+                </p>
+
+                <button
+                  type="submit"
+                  className="room-submit-button"
+                  disabled={loading}
+                >
+                  <PlusCircle size={13} />
+                  {loading ? 'Membuat Room...' : 'Buat Room Baru'}
+                </button>
+
               </div>
 
-              <button
-                type="submit"
-                disabled={loading}
-                className="btn btn-purple"
-                style={{ width: '100%', padding: '0.85rem', fontSize: '1rem', marginTop: '0.5rem' }}
-              >
-                <LogIn size={18} />
-                <span>{loading ? 'Menghubungkan...' : 'Gabung ke Room'}</span>
-              </button>
-            </form>
-          ) : (
-            <form onSubmit={handleCreate} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-              <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
-                Kamu akan menjadi <strong>Host</strong>. Kode room acak akan dibuat otomatis dan dapat kamu bagikan kepada teman-temanmu.
-              </p>
+            )}
 
-              <button
-                type="submit"
-                disabled={loading}
-                className="btn btn-purple"
-                style={{ width: '100%', padding: '0.85rem', fontSize: '1rem', marginTop: '0.5rem' }}
-              >
-                <PlusCircle size={18} />
-                <span>{loading ? 'Membuat Room...' : 'Buat Room Baru'}</span>
-              </button>
-            </form>
-          )}
-        </div>
+          </form>
+
+        </section>
+
       </div>
-    </div>
+
+    </main>
   );
 }
