@@ -1,8 +1,17 @@
 import React from 'react';
-import { User, Users } from 'lucide-react';
+import { Clock, User, Users, CheckCircle2 } from 'lucide-react';
 import { soundService } from '../services/soundService.js';
 
-export default function PlayGameModes({ onNavigate }) {
+export default function PlayGameModes({
+  storyReturnedHome = false,
+  currentYearLabel = '1950',
+  onNavigate
+}) {
+  const handleSelectStory = () => {
+    soundService.playTick();
+    onNavigate('story');
+  };
+
   const handleSelectSolo = () => {
     soundService.playTick();
     onNavigate('category-selection');
@@ -16,7 +25,7 @@ export default function PlayGameModes({ onNavigate }) {
   return (
     <section
       style={{
-        maxWidth: '1040px',
+        maxWidth: '1120px',
         margin: '0 auto',
         padding: '2.25rem 1.5rem 3.5rem',
         display: 'flex',
@@ -26,8 +35,7 @@ export default function PlayGameModes({ onNavigate }) {
         color: '#ffffff'
       }}
     >
-      {/* Header */}
-      <div style={{ textAlign: 'center', maxWidth: '640px' }}>
+      <div style={{ textAlign: 'center', maxWidth: '680px' }}>
         <div
           style={{
             fontFamily: 'var(--font-heading)',
@@ -50,7 +58,7 @@ export default function PlayGameModes({ onNavigate }) {
             color: '#ffffff'
           }}
         >
-          Dua Cara untuk Bermain
+          Pilih Mode Bermain
         </h1>
 
         <p
@@ -61,21 +69,134 @@ export default function PlayGameModes({ onNavigate }) {
             color: '#9ca3af'
           }}
         >
-          Mulai dari babak solo yang berlangsung secepat kilat hingga
-          pertempuran multipemain secara waktu nyata
+          Mainkan Story Time Travel (1950 → 1970 → dst. sampai 2026), atau
+          langsung main Single Player / With Friends kapan saja.
         </p>
       </div>
 
-      {/* Two Cards Grid */}
       <div
         style={{
           width: '100%',
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-          gap: '1.75rem'
+          gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))',
+          gap: '1.5rem'
         }}
       >
-        {/* SINGLE PLAYER CARD */}
+        {/* STORY TIME TRAVEL */}
+        <div
+          role="button"
+          tabIndex={0}
+          onClick={handleSelectStory}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') handleSelectStory();
+          }}
+          style={{
+            background: 'rgba(6, 5, 11, 0.96)',
+            border: '1px solid #c084fc',
+            borderRadius: '18px',
+            padding: '1.65rem',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            gap: '1.35rem',
+            cursor: 'pointer',
+            boxShadow: '0 0 24px rgba(192, 132, 252, 0.14)'
+          }}
+        >
+          <div>
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '0.75rem',
+                marginBottom: '1.25rem'
+              }}
+            >
+              <div
+                style={{
+                  width: '44px',
+                  height: '44px',
+                  borderRadius: '12px',
+                  border: '1px solid #c084fc',
+                  background: 'rgba(192, 132, 252, 0.12)',
+                  color: '#d8b4fe',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center'
+                }}
+              >
+                <Clock size={20} />
+              </div>
+
+              <span
+                style={{
+                  padding: '0.4rem 0.8rem',
+                  borderRadius: '999px',
+                  border: '1px solid #c084fc',
+                  background: 'rgba(192, 132, 252, 0.1)',
+                  color: storyReturnedHome ? '#4ade80' : '#d8b4fe',
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: '0.65rem',
+                  fontWeight: 700,
+                  letterSpacing: '0.08em',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.3rem'
+                }}
+              >
+                {storyReturnedHome ? (
+                  <>
+                    <CheckCircle2 size={13} /> BALIK KE 2026
+                  </>
+                ) : (
+                  'TIME TRAVEL'
+                )}
+              </span>
+            </div>
+
+            <h2
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.3rem',
+                fontWeight: 700,
+                margin: '0 0 0.65rem',
+                color: '#ffffff'
+              }}
+            >
+              Story Mode
+            </h2>
+
+            <p
+              style={{
+                margin: 0,
+                fontSize: '0.84rem',
+                lineHeight: 1.65,
+                color: '#9ca3af'
+              }}
+            >
+              Nyangkut di masa lalu (mulai 1950 → 1970 → dst.). Tebak tokoh
+              sesuai urutan tahun supaya bisa balik ke 2026!
+            </p>
+          </div>
+
+          <div
+            style={{
+              fontSize: '0.78rem',
+              color: '#e9d5ff',
+              background: 'rgba(192, 132, 252, 0.08)',
+              border: '1px solid rgba(192, 132, 252, 0.25)',
+              borderRadius: '10px',
+              padding: '0.65rem 0.8rem'
+            }}
+          >
+            {storyReturnedHome
+              ? 'Sudah berhasil kembali ke 2026 (progres tersimpan)'
+              : `Posisi waktu tersimpan: ${currentYearLabel}`}
+          </div>
+        </div>
+
+        {/* SINGLE PLAYER */}
         <div
           role="button"
           tabIndex={0}
@@ -87,14 +208,13 @@ export default function PlayGameModes({ onNavigate }) {
             background: 'rgba(6, 5, 11, 0.96)',
             border: '1px solid #9333ea',
             borderRadius: '18px',
-            padding: '1.75rem',
+            padding: '1.65rem',
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'space-between',
-            gap: '1.5rem',
+            gap: '1.35rem',
             cursor: 'pointer',
-            boxShadow: '0 0 28px rgba(147, 51, 234, 0.14)',
-            transition: 'transform 0.2s ease, border-color 0.2s ease'
+            boxShadow: '0 0 24px rgba(147, 51, 234, 0.14)'
           }}
         >
           <div>
@@ -104,13 +224,13 @@ export default function PlayGameModes({ onNavigate }) {
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 gap: '0.75rem',
-                marginBottom: '1.35rem'
+                marginBottom: '1.25rem'
               }}
             >
               <div
                 style={{
-                  width: '46px',
-                  height: '46px',
+                  width: '44px',
+                  height: '44px',
                   borderRadius: '12px',
                   border: '1px solid #9333ea',
                   background: 'rgba(147, 51, 234, 0.12)',
@@ -120,32 +240,32 @@ export default function PlayGameModes({ onNavigate }) {
                   justifyContent: 'center'
                 }}
               >
-                <User size={21} />
+                <User size={20} />
               </div>
 
               <span
                 style={{
-                  padding: '0.45rem 0.9rem',
+                  padding: '0.4rem 0.8rem',
                   borderRadius: '999px',
                   border: '1px solid #9333ea',
                   background: 'rgba(147, 51, 234, 0.1)',
                   color: '#c084fc',
                   fontFamily: 'var(--font-heading)',
-                  fontSize: '0.68rem',
+                  fontSize: '0.65rem',
                   fontWeight: 700,
                   letterSpacing: '0.08em'
                 }}
               >
-                SHARPEN YOUR INSTINCTS
+                SINGLE PLAYER
               </span>
             </div>
 
             <h2
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.35rem',
+                fontSize: '1.3rem',
                 fontWeight: 700,
-                margin: '0 0 0.75rem',
+                margin: '0 0 0.65rem',
                 color: '#ffffff'
               }}
             >
@@ -160,60 +280,26 @@ export default function PlayGameModes({ onNavigate }) {
                 color: '#9ca3af'
               }}
             >
-              Pilih dari berbagai kategori tokoh dan tantangan. Gambar
-              awalnya tampak kabur, lalu perlahan menjadi semakin jelas setiap
-              detiknya. Tebak secepat mungkin, kumpulkan skor tinggi, dan
-              selesaikan seluruh ronde.
+              Langsung main tebak tokoh sendiri dengan pilihan kategori, jumlah
+              ronde, dan durasi.
             </p>
           </div>
 
           <div
             style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
-              gap: '0.75rem'
+              fontSize: '0.78rem',
+              color: '#d8b4fe',
+              background: 'rgba(147, 51, 234, 0.08)',
+              border: '1px solid rgba(147, 51, 234, 0.25)',
+              borderRadius: '10px',
+              padding: '0.65rem 0.8rem'
             }}
           >
-            {[
-              { label: 'CORRECT', value: '+10 pts', color: '#ffffff' },
-              { label: 'COMBO', value: '+20 bonus', color: '#c084fc' },
-              { label: 'TIMER', value: '10 sec', color: '#facc15' }
-            ].map((stat) => (
-              <div
-                key={stat.label}
-                style={{
-                  background: 'rgba(15, 14, 22, 0.95)',
-                  border: '1px solid rgba(255, 255, 255, 0.08)',
-                  borderRadius: '11px',
-                  padding: '0.75rem 0.85rem'
-                }}
-              >
-                <div
-                  style={{
-                    fontSize: '0.62rem',
-                    letterSpacing: '0.08em',
-                    color: '#9ca3af',
-                    marginBottom: '0.25rem'
-                  }}
-                >
-                  {stat.label}
-                </div>
-                <div
-                  style={{
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: '0.92rem',
-                    fontWeight: 700,
-                    color: stat.color
-                  }}
-                >
-                  {stat.value}
-                </div>
-              </div>
-            ))}
+            Bisa dimainkan langsung kapan saja
           </div>
         </div>
 
-        {/* MULTI-PLAYER CARD */}
+        {/* WITH FRIENDS / MULTI-PLAYER */}
         <div
           role="button"
           tabIndex={0}
@@ -225,14 +311,13 @@ export default function PlayGameModes({ onNavigate }) {
             background: 'rgba(6, 5, 11, 0.96)',
             border: '1px solid #eab308',
             borderRadius: '18px',
-            padding: '1.75rem',
+            padding: '1.65rem',
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'space-between',
-            gap: '1.5rem',
+            gap: '1.35rem',
             cursor: 'pointer',
-            boxShadow: '0 0 28px rgba(234, 179, 8, 0.1)',
-            transition: 'transform 0.2s ease, border-color 0.2s ease'
+            boxShadow: '0 0 24px rgba(234, 179, 8, 0.1)'
           }}
         >
           <div>
@@ -242,13 +327,13 @@ export default function PlayGameModes({ onNavigate }) {
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 gap: '0.75rem',
-                marginBottom: '1.35rem'
+                marginBottom: '1.25rem'
               }}
             >
               <div
                 style={{
-                  width: '46px',
-                  height: '46px',
+                  width: '44px',
+                  height: '44px',
                   borderRadius: '12px',
                   border: '1px solid #eab308',
                   background: 'rgba(234, 179, 8, 0.1)',
@@ -258,36 +343,36 @@ export default function PlayGameModes({ onNavigate }) {
                   justifyContent: 'center'
                 }}
               >
-                <Users size={21} />
+                <Users size={20} />
               </div>
 
               <span
                 style={{
-                  padding: '0.45rem 0.9rem',
+                  padding: '0.4rem 0.8rem',
                   borderRadius: '999px',
                   border: '1px solid #eab308',
                   background: 'rgba(234, 179, 8, 0.1)',
                   color: '#facc15',
                   fontFamily: 'var(--font-heading)',
-                  fontSize: '0.68rem',
+                  fontSize: '0.65rem',
                   fontWeight: 700,
                   letterSpacing: '0.08em'
                 }}
               >
-                REAL-TIME ROOMS
+                WITH FRIENDS
               </span>
             </div>
 
             <h2
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.35rem',
+                fontSize: '1.3rem',
                 fontWeight: 700,
-                margin: '0 0 0.75rem',
+                margin: '0 0 0.65rem',
                 color: '#ffffff'
               }}
             >
-              Multi-Player
+              With Friends
             </h2>
 
             <p
@@ -298,56 +383,22 @@ export default function PlayGameModes({ onNavigate }) {
                 color: '#9ca3af'
               }}
             >
-              Masuklah ke ruang permainan langsung, tebak lebih cepat
-              daripada lawanmu, dan raih kemenangan. Pengaturan ronde,
-              kategori, dan validasi skor tersinkronisasi real-time
-              bersama teman.
+              Buat atau gabung room kode untuk bermain bersama teman secara
+              real-time.
             </p>
           </div>
 
           <div
             style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
-              gap: '0.75rem'
+              fontSize: '0.78rem',
+              color: '#fef08a',
+              background: 'rgba(234, 179, 8, 0.08)',
+              border: '1px solid rgba(234, 179, 8, 0.25)',
+              borderRadius: '10px',
+              padding: '0.65rem 0.8rem'
             }}
           >
-            {[
-              { label: 'MODES', value: 'Rooms', color: '#ffffff' },
-              { label: 'COMMUNICATION', value: 'Instant', color: '#facc15' },
-              { label: 'PLAYERS', value: 'Real-time', color: '#c084fc' }
-            ].map((stat) => (
-              <div
-                key={stat.label}
-                style={{
-                  background: 'rgba(15, 14, 22, 0.95)',
-                  border: '1px solid rgba(255, 255, 255, 0.08)',
-                  borderRadius: '11px',
-                  padding: '0.75rem 0.85rem'
-                }}
-              >
-                <div
-                  style={{
-                    fontSize: '0.62rem',
-                    letterSpacing: '0.08em',
-                    color: '#9ca3af',
-                    marginBottom: '0.25rem'
-                  }}
-                >
-                  {stat.label}
-                </div>
-                <div
-                  style={{
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: '0.92rem',
-                    fontWeight: 700,
-                    color: stat.color
-                  }}
-                >
-                  {stat.value}
-                </div>
-              </div>
-            ))}
+            Bisa dimainkan langsung kapan saja
           </div>
         </div>
       </div>

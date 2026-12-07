@@ -1,35 +1,57 @@
 import React from 'react';
 import { Lock, Unlock } from 'lucide-react';
 
+function getUnlockSchedule(roundDuration = 30) {
+  const duration = Number(roundDuration) || 30;
+
+  if (duration <= 20) {
+    // Ronde 20s: petunjuk #3 terbuka di detik ke-13 (sisa ~7 detik)
+    return [0, 7, 13];
+  }
+
+  if (duration <= 30) {
+    // Ronde 30s: sesuai jadwal awalmu
+    return [8, 15, 22];
+  }
+
+  // Ronde 40s+: lebih longgar sampai detik ke-30
+  return [10, 20, 30];
+}
+
 export default function HintPanel({
   hints = [],
   nationality = '',
   profession = '',
   activeHintCount = 0,
   elapsedTime = 0,
+  roundDuration = 30,
   isRevealed = false
 }) {
+  const [unlock1, unlock2, unlock3] = getUnlockSchedule(roundDuration);
+
   const hintConfigs = [
     {
       title: 'PROFESI & BIDANG',
-      unlockAt: 8,
+      unlockAt: unlock1,
       content:
         hints[0] ||
         (profession ? `Berprofesi sebagai: ${profession}` : 'Tokoh terkemuka di bidangnya.')
     },
     {
       title: 'KEWARGANEGARAAN & ASAL',
-      unlockAt: 15,
+      unlockAt: unlock2,
       content:
         hints[1] ||
         (nationality ? `Berasal dari: ${nationality}` : 'Memiliki pengaruh internasional.')
     },
     {
       title: 'PRESTASI & KARYA KUNCI',
-      unlockAt: 22,
+      unlockAt: unlock3,
       content: hints[2] || 'Dikenal atas kontribusi besarnya dalam sejarah.'
     }
   ];
+
+  const displayCount = isRevealed ? 3 : Math.min(3, Math.max(activeHintCount, 0));
 
   return (
     <div
@@ -52,7 +74,7 @@ export default function HintPanel({
       >
         <span>Petunjuk Bertahap</span>
         <span style={{ color: '#9ca3af' }}>
-          {isRevealed ? 3 : Math.min(3, activeHintCount)}/3 Terbuka
+          {displayCount}/3 Terbuka
         </span>
       </div>
 

@@ -14,6 +14,7 @@ import HintPanel from '../components/HintPanel.jsx';
 import AnswerInput from '../components/AnswerInput.jsx';
 import ScoreBoard from '../components/ScoreBoard.jsx';
 import Leaderboard from '../components/Leaderboard.jsx';
+import MascotGuide from '../components/MascotGuide.jsx';
 
 import { useGameTimer } from '../hooks/useGameTimer.js';
 import { validateAnswer } from '../services/answerValidator.js';
@@ -41,10 +42,6 @@ export default function Game({
   const isMultiplayer = mode === 'multi';
   const isHost = isMultiplayer && room?.hostId === playerId;
 
-  // =====================================
-  // STATE
-  // =====================================
-
   const [isAnswered, setIsAnswered] = useState(false);
   const [isRevealed, setIsRevealed] = useState(false);
   const [feedback, setFeedback] = useState(null);
@@ -55,10 +52,6 @@ export default function Game({
 
   const prevHintCountRef = useRef(0);
 
-  // =====================================
-  // RESET ROUND
-  // =====================================
-
   useLayoutEffect(() => {
     setIsAnswered(false);
     setIsRevealed(false);
@@ -66,10 +59,6 @@ export default function Game({
     setLastAddedScore(null);
     prevHintCountRef.current = 0;
   }, [currentRoundIndex]);
-
-  // =====================================
-  // MULTIPLAYER SYNCHRONIZATION
-  // =====================================
 
   useEffect(() => {
     if (isMultiplayer && room) {
@@ -101,10 +90,6 @@ export default function Game({
     currentRoundIndex,
     feedback
   ]);
-
-  // =====================================
-  // TIME UP
-  // =====================================
 
   const handleTimeUp = () => {
     setIsRevealed(true);
@@ -152,10 +137,6 @@ export default function Game({
     }
   };
 
-  // =====================================
-  // TIMER
-  // =====================================
-
   const {
     remainingTime,
     elapsedTime,
@@ -171,23 +152,27 @@ export default function Game({
     onTimeUp: handleTimeUp
   });
 
-  // =====================================
-  // HINT SOUND
-  // =====================================
+  const effectiveHintCount = (() => {
+    if (isRevealed) return 3;
+
+    if (Number(roundDuration) <= 20) {
+      if (remainingTime <= 7) return 3;
+      if (remainingTime <= 13) return 2;
+      return 1;
+    }
+
+    return activeHintCount;
+  })();
 
   useEffect(() => {
     if (
-      activeHintCount > prevHintCountRef.current &&
+      effectiveHintCount > prevHintCountRef.current &&
       !isRevealed
     ) {
       soundService.playHint();
-      prevHintCountRef.current = activeHintCount;
+      prevHintCountRef.current = effectiveHintCount;
     }
-  }, [activeHintCount, isRevealed]);
-
-  // =====================================
-  // SOUND TOGGLE
-  // =====================================
+  }, [effectiveHintCount, isRevealed]);
 
   const handleToggleSound = () => {
     const nextMuted = !isMuted;
@@ -196,10 +181,6 @@ export default function Game({
       soundService.setMuted(nextMuted);
     }
   };
-
-  // =====================================
-  // SUBMIT ANSWER
-  // =====================================
 
   const handleSubmitAnswer = (userAnswer) => {
     if (isAnswered || isRevealed || !currentPerson) return;
@@ -274,10 +255,6 @@ export default function Game({
     }
   };
 
-  // =====================================
-  // GIVE UP
-  // =====================================
-
   const handleGiveUp = () => {
     if (isAnswered || isRevealed || !currentPerson) return;
 
@@ -302,10 +279,6 @@ export default function Game({
       }
     ]);
   };
-
-  // =====================================
-  // NEXT ROUND
-  // =====================================
 
   const handleNextRound = () => {
     soundService.playTick();
@@ -336,9 +309,30 @@ export default function Game({
 
   const isLastRound = currentRoundIndex >= questions.length - 1;
 
-  // =====================================
-  // EMPTY QUESTION
-  // =====================================
+  let mascotExpression = 'berpikir';
+  let mascotMessage = 'Perhatikan foto blur dan petunjuknya ya!';
+
+  if (feedback?.isCorrect) {
+    mascotExpression = 'bangga';
+    mascotMessage = 'Mantap! Tebakanmu benar!';
+  } else if (feedback && !feedback.isCorrect) {
+    mascotExpression = 'sedih';
+    mascotMessage = 'Yah, belum pas. Coba perhatikan lagi petunjuknya!';
+  } else if (!isRevealed && !isAnswered) {
+    if (remainingTime > 0 && remainingTime <= 5) {
+      mascotExpression = 'kaget';
+      mascotMessage = `Waktunya tinggal ${remainingTime} detik lagi!`;
+    } else if (effectiveHintCount > 0 && elapsedTime < 3) {
+      mascotExpression = 'kaget';
+      mascotMessage = 'Ada petunjuk baru muncul!';
+    } else if (elapsedTime < 2 && effectiveHintCount === 0) {
+      mascotExpression = 'senang';
+      mascotMessage = `Ronde ${currentRoundIndex + 1} dimulai! Ayo tebak!`;
+    } else {
+      mascotExpression = 'berpikir';
+      mascotMessage = 'Hmm... siapa tokoh ini ya?';
+    }
+  }
 
   if (!currentPerson) {
     return (
@@ -347,14 +341,9 @@ export default function Game({
           <Trophy size={28} />
           <h2>Pertanyaan belum tersedia</h2>
           <p>
-            Kategori ini belum memiliki cukup data tokoh
-            untuk dimainkan. Pilih kategori lain atau
-            kembali ke beranda.
+            Kategori ini belum memiliki cukup data tokoh untuk dimainkan.
           </p>
-          <button
-            onClick={onLeaveGame}
-            className="btn btn-primary"
-          >
+          <button onClick={onLeaveGame} className="btn btn-primary">
             Kembali
           </button>
         </div>
@@ -362,13 +351,8 @@ export default function Game({
     );
   }
 
-  // =====================================
-  // MAIN GAME UI
-  // =====================================
-
   return (
     <div className="container game-page">
-      {/* TOP BAR */}
       <div className="game-topbar">
         <div className="game-score-area">
           <ScoreBoard
@@ -404,11 +388,8 @@ export default function Game({
         </button>
       </div>
 
-      {/* GAME ARENA */}
       <div className="game-arena-layout">
-        {/* MAIN GAME CARD */}
         <div className="glass-panel game-main-card">
-          {/* TIMER */}
           <div className="game-timer-area">
             <Timer
               remainingTime={remainingTime}
@@ -416,9 +397,7 @@ export default function Game({
             />
           </div>
 
-          {/* PHOTO AND HINTS */}
           <div className="game-image-hints">
-            {/* LEFT: BLUR PHOTO */}
             <div className="game-image-column">
               <BlurImage
                 src={currentPerson?.imageUrl}
@@ -430,20 +409,27 @@ export default function Game({
               />
             </div>
 
-            {/* RIGHT: HINTS */}
             <div className="game-hints-column">
-              <HintPanel
-                hints={currentPerson?.hints || []}
-                nationality={currentPerson?.nationality}
-                profession={currentPerson?.profession}
-                activeHintCount={activeHintCount}
-                elapsedTime={elapsedTime}
-                isRevealed={isRevealed}
-              />
+            <HintPanel
+              hints={currentPerson?.hints || []}
+              nationality={currentPerson?.nationality}
+              profession={currentPerson?.profession}
+              activeHintCount={effectiveHintCount}
+              elapsedTime={elapsedTime}
+              roundDuration={roundDuration}
+              isRevealed={isRevealed}
+            />
             </div>
           </div>
 
-          {/* REVEALED PERSON */}
+          <div className="game-mascot-area">
+            <MascotGuide
+              expression={mascotExpression}
+              message={mascotMessage}
+              celebrate={Boolean(feedback?.isCorrect)}
+            />
+          </div>
+
           {isRevealed && currentPerson && (
             <div className="game-reveal-banner">
               <div className="game-reveal-info">
@@ -458,7 +444,6 @@ export default function Game({
                 </p>
               </div>
 
-              {/* NEXT ROUND */}
               {(!isMultiplayer || isHost) && (
                 <button
                   onClick={handleNextRound}
@@ -466,7 +451,7 @@ export default function Game({
                 >
                   <span>
                     {isLastRound
-                      ? 'Lihat Hasil Akhir'
+                      ? 'Selesaikan Zaman'
                       : 'Ronde Berikutnya'}
                   </span>
                   <ArrowRight size={16} />
@@ -481,7 +466,6 @@ export default function Game({
             </div>
           )}
 
-          {/* ANSWER INPUT */}
           {!isRevealed && (
             <div className="game-answer-area">
               <AnswerInput
@@ -496,7 +480,6 @@ export default function Game({
           )}
         </div>
 
-        {/* MULTIPLAYER LEADERBOARD */}
         {isMultiplayer && (
           <div className="glass-panel game-leaderboard">
             <Leaderboard

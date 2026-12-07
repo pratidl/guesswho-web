@@ -1,22 +1,34 @@
 import React from 'react';
 import { Play, User } from 'lucide-react';
+import logoImg from '../assets/logo.jpeg';
 
 export default function Navbar({ currentScreen, onNavigate }) {
   return (
     <header className="main-navbar">
-      {/* LOGO */}
+      {/* LOGO UTUH & NYATU */}
       <div
         className="navbar-logo"
         onClick={() => onNavigate('home')}
+        style={{
+          cursor: 'pointer',
+          display: 'flex',
+          alignItems: 'center',
+          flexShrink: 0,
+          background: 'transparent'
+        }}
       >
-        <div className="logo-icon">
-          <span>🎭</span>
-        </div>
-
-        <div className="logo-text">
-          <h2>GUESS WHO</h2>
-          <small>WHO IS THE CHARACTER?</small>
-        </div>
+        <img
+          src={logoImg}
+          alt="Guess Who - Tebak Tokoh Terkenal"
+          style={{
+            height: '76px',
+            width: 'auto',
+            maxWidth: '460px',
+            objectFit: 'contain',
+            mixBlendMode: 'screen',
+            display: 'block'
+          }}
+        />
       </div>
 
       {/* NAVIGATION */}

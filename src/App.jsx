@@ -8,15 +8,53 @@ import Game from './pages/Game.jsx';
 import Results from './pages/Results.jsx';
 import HowToPlay from './pages/HowToPlay.jsx';
 import PlayGameModes from './pages/PlayGameModes.jsx';
+import Story from './pages/Story.jsx';
+import StoryDialogueOverlay from './components/StoryDialogueOverlay.jsx';
 import AdminImages from './pages/AdminImages.jsx';
 import { getGameQuestions } from './data/people.js';
+import {
+  TIME_TRAVEL_STEPS,
+  getQuestionForYear
+} from './data/timeTravel.js';
 import { subscribeToRoom, leaveRoom } from './services/roomService.js';
 import { db } from './services/firebaseService.js';
 import { syncPeopleOverridesFromFirebase } from './services/peopleOverridesService.js';
 import { onValue, ref } from 'firebase/database';
 
+const STORY_PROGRESS_KEY = 'guesswho_time_travel_progress';
+
+function loadTimeTravelProgress() {
+  try {
+    const raw = localStorage.getItem(STORY_PROGRESS_KEY);
+    if (!raw) {
+      return { currentStepIndex: 0, returnedHome: false };
+    }
+    const parsed = JSON.parse(raw);
+    return {
+      currentStepIndex:
+        typeof parsed.currentStepIndex === 'number'
+          ? Math.max(
+              0,
+              Math.min(parsed.currentStepIndex, TIME_TRAVEL_STEPS.length - 1)
+            )
+          : 0,
+      returnedHome: Boolean(parsed.returnedHome)
+    };
+  } catch {
+    return { currentStepIndex: 0, returnedHome: false };
+  }
+}
+
 export default function App() {
   const [currentScreen, setCurrentScreen] = useState('home');
+
+  // Time Travel Story State
+  const [ttProgress, setTtProgress] = useState(loadTimeTravelProgress);
+  const [activeStepIndex, setActiveStepIndex] = useState(0);
+  const [ttQuestions, setTtQuestions] = useState([]);
+  const [ttUsedPersonIds, setTtUsedPersonIds] = useState([]);
+  const [ttStatusBanner, setTtStatusBanner] = useState('');
+  const [ttDialogueModal, setTtDialogueModal] = useState(null);
 
   // Solo State
   const [soloQuestions, setSoloQuestions] = useState([]);
@@ -39,6 +77,14 @@ export default function App() {
       'player_' + Math.random().toString(36).substring(2, 9)
     );
   });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORY_PROGRESS_KEY, JSON.stringify(ttProgress));
+    } catch {
+      // ignore storage errors
+    }
+  }, [ttProgress]);
 
   // Sync admin-edited person data from Firebase
   useEffect(() => {
@@ -114,6 +160,114 @@ export default function App() {
       if (unsubscribe) unsubscribe();
     };
   }, [roomCode]);
+
+  // Time Travel Handlers
+  const handleStartYearStep = async (stepIdx) => {
+    const startIdx = ttProgress.returnedHome ? 0 : stepIdx;
+    if (ttProgress.returnedHome) {
+      setTtProgress({ currentStepIndex: 0, returnedHome: false });
+      setTtUsedPersonIds([]);
+    }
+
+    const step = TIME_TRAVEL_STEPS[startIdx] || TIME_TRAVEL_STEPS[0];
+
+    try {
+      await syncPeopleOverridesFromFirebase();
+    } catch (error) {
+      console.warn(
+        '[GuessWho] Gagal menyinkronkan data tokoh dari Firebase:',
+        error
+      );
+    }
+
+    const person = getQuestionForYear(step, ttUsedPersonIds);
+    setActiveStepIndex(startIdx);
+    setTtQuestions(person ? [person] : []);
+    setTtStatusBanner('');
+    setCurrentScreen('game-story');
+  };
+
+  const handleStoryStepFinished = (finalStats) => {
+    const rounds = finalStats.rounds || [];
+    const answeredRight = rounds.some((r) => r.isCorrect);
+    const currentStep =
+      TIME_TRAVEL_STEPS[activeStepIndex] || TIME_TRAVEL_STEPS[0];
+
+    if (rounds[0]?.person?.id) {
+      setTtUsedPersonIds((prev) =>
+        prev.includes(rounds[0].person.id)
+          ? prev
+          : [...prev, rounds[0].person.id]
+      );
+    }
+
+    if (answeredRight) {
+      const isFinalPortal = activeStepIndex >= TIME_TRAVEL_STEPS.length - 1;
+
+      if (isFinalPortal) {
+        setTtProgress({
+          currentStepIndex: TIME_TRAVEL_STEPS.length - 1,
+          returnedHome: true
+        });
+        setTtStatusBanner(
+          `Berhasil di ${currentStep.label}! Koordinat 2026 terkunci dan perjalanan waktu selesai.`
+        );
+        setTtDialogueModal({
+          eraTitle: 'KEMBALI KE TAHUN 2026',
+          expression: 'bangga',
+          celebrate: true,
+          dialogues: [
+            `Tepat! Daya mesin waktu penuh setelah berhasil menebak tokoh di ${currentStep.label}.`,
+            'Portal 2026 sudah terkunci sempurna—selamat datang kembali di masa kini!'
+          ],
+          buttonText: 'Selesai & Kembali'
+        });
+      } else {
+        const nextIdx = activeStepIndex + 1;
+        const nextStep = TIME_TRAVEL_STEPS[nextIdx];
+
+        setTtProgress({
+          currentStepIndex: nextIdx,
+          returnedHome: false
+        });
+        setTtStatusBanner(
+          `Benar di ${currentStep.label}! Sekarang bergeser ke ${nextStep.label}.`
+        );
+        setTtDialogueModal({
+          eraTitle: `LOMPAT KE ${nextStep.label.toUpperCase()}`,
+          expression: 'bangga',
+          celebrate: false,
+          dialogues: [
+            `Tepat! Kita berhasil bergeser dari ${currentStep.label} ke ${nextStep.label}.`,
+            ...nextStep.dialogue
+          ],
+          buttonText: `Lanjut ke ${nextStep.label}`
+        });
+      }
+    } else {
+      setTtStatusBanner(
+        `Belum tepat di ${currentStep.label}. Kita masih nyangkut di ${currentStep.label}!`
+      );
+      setTtDialogueModal({
+        eraTitle: `MASIH DI ${currentStep.label.toUpperCase()}`,
+        expression: 'sedih',
+        celebrate: false,
+        dialogues: [
+          `Yah, belum berhasil menebak tokoh di ${currentStep.label}.`,
+          'Mesin waktunya belum bisa lompat—coba lagi di tahun ini ya!'
+        ],
+        buttonText: 'Kembali ke Peta Waktu'
+      });
+    }
+
+    setCurrentScreen('story');
+  };
+
+  const handleResetTimeTravel = () => {
+    setTtProgress({ currentStepIndex: 0, returnedHome: false });
+    setTtUsedPersonIds([]);
+    setTtStatusBanner('Waktu direset kembali ke tahun 1950.');
+  };
 
   // Solo Handlers
   const handleStartSoloGame = async (settings) => {
@@ -203,6 +357,9 @@ export default function App() {
     setCurrentScreen(targetScreen);
   };
 
+  const currentYearLabel =
+    TIME_TRAVEL_STEPS[ttProgress.currentStepIndex]?.label || 'Tahun 1950';
+
   return (
     <div
       style={{
@@ -246,12 +403,10 @@ export default function App() {
 
         {/* Page Content */}
         <div className="app-content">
-          {/* Home */}
           {currentScreen === 'home' && (
             <Home onNavigate={handleNavigate} />
           )}
 
-          {/* Category Selection */}
           {currentScreen === 'category-selection' && (
             <CategorySelection
               onStartSoloGame={handleStartSoloGame}
@@ -259,7 +414,6 @@ export default function App() {
             />
           )}
 
-          {/* Multiplayer Entry */}
           {currentScreen === 'room-entry' && (
             <RoomJoinCreate
               onJoinedRoom={handleJoinedRoom}
@@ -267,7 +421,6 @@ export default function App() {
             />
           )}
 
-          {/* Multiplayer Lobby */}
           {currentScreen === 'lobby' && (
             <RoomLobby
               room={roomData}
@@ -276,12 +429,45 @@ export default function App() {
             />
           )}
 
-          {/* Play Game Mode Choice */}
           {currentScreen === 'play-modes' && (
-            <PlayGameModes onNavigate={handleNavigate} />
+            <PlayGameModes
+              storyReturnedHome={ttProgress.returnedHome}
+              currentYearLabel={currentYearLabel}
+              onNavigate={handleNavigate}
+            />
           )}
 
-          {/* Solo Game */}
+          {currentScreen === 'story' && (
+            <Story
+              steps={TIME_TRAVEL_STEPS}
+              currentStepIndex={ttProgress.currentStepIndex}
+              returnedHome={ttProgress.returnedHome}
+              statusMessage={ttStatusBanner}
+              onStartYearStep={handleStartYearStep}
+              onResetProgress={handleResetTimeTravel}
+              onBack={() => setCurrentScreen('play-modes')}
+            />
+          )}
+
+          {currentScreen === 'game-story' && (
+            <Game
+              key={`tt-${activeStepIndex}`}
+              mode="solo"
+              questions={ttQuestions}
+              currentRoundIndex={0}
+              roundDuration={30}
+              categoryName={
+                TIME_TRAVEL_STEPS[activeStepIndex]?.label || 'Time Travel'
+              }
+              onGameOver={(stats) => {
+                if (stats.nextRoundIndex === undefined) {
+                  handleStoryStepFinished(stats);
+                }
+              }}
+              onLeaveGame={() => setCurrentScreen('story')}
+            />
+          )}
+
           {currentScreen === 'game-solo' && (
             <Game
               key={`solo-${soloRoundIndex}`}
@@ -301,7 +487,6 @@ export default function App() {
             />
           )}
 
-          {/* Multiplayer Game */}
           {currentScreen === 'game-multi' && (
             <Game
               key={`multi-${roomCode}-${roomData?.currentRoundIndex ?? 0}`}
@@ -325,7 +510,6 @@ export default function App() {
             />
           )}
 
-          {/* Solo Results */}
           {currentScreen === 'results-solo' && (
             <Results
               mode="solo"
@@ -339,7 +523,6 @@ export default function App() {
             />
           )}
 
-          {/* Multiplayer Results */}
           {currentScreen === 'results-multi' && (
             <Results
               mode="multi"
@@ -350,17 +533,26 @@ export default function App() {
             />
           )}
 
-          {/* Admin Images */}
           {currentScreen === 'admin-images' && (
             <AdminImages onNavigate={handleNavigate} />
           )}
 
-          {/* How to Play */}
           {currentScreen === 'how-to-play' && (
             <HowToPlay onNavigate={handleNavigate} />
           )}
         </div>
       </main>
+
+      <StoryDialogueOverlay
+        isOpen={Boolean(ttDialogueModal)}
+        eraTitle={ttDialogueModal?.eraTitle || ''}
+        speaker="Host"
+        expression={ttDialogueModal?.expression || 'senang'}
+        celebrate={Boolean(ttDialogueModal?.celebrate)}
+        dialogues={ttDialogueModal?.dialogues || []}
+        finalButtonText={ttDialogueModal?.buttonText || 'Lanjut'}
+        onFinish={() => setTtDialogueModal(null)}
+      />
 
       {/* Footer */}
       <footer
