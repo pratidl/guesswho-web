@@ -1,0 +1,34 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "leaderboard": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "rooms": {
+      "$roomCode": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "adminOverrides": {
+      "people": {
+        ".read": true,
+        ".write": "auth != null && auth.token.email != null && auth.token.email === 'putraidola22@gmail.com'"
+      }
+    },
+    "imageOverrides": {
+      ".read": true,
+      ".write": "auth != null && auth.token.email != null && auth.token.email === 'putraidola22@gmail.com'"
+    }
+  }
+}

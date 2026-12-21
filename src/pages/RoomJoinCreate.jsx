@@ -15,7 +15,7 @@ import {
 
 import { soundService } from '../services/soundService.js';
 
-export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
+export default function RoomJoinCreate({ onJoinedRoom, onNavigate, playerId: accountPlayerId, userProfile }) {
 
   const [activeTab, setActiveTab] = useState('join');
   const [nickname, setNickname] = useState('');
@@ -26,13 +26,15 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate }) {
   useEffect(() => {
     try {
       const storedName = localStorage.getItem('guesswho_nickname');
-      if (storedName) setNickname(storedName);
+      if (userProfile?.nickname) setNickname(userProfile.nickname);
+      else if (storedName) setNickname(storedName);
     } catch {
       // ignore
     }
-  }, []);
+  }, [userProfile?.nickname]);
 
   const getPlayerId = () => {
+    if (accountPlayerId) return accountPlayerId;
     let pId = localStorage.getItem('guesswho_player_id');
 
     if (!pId) {

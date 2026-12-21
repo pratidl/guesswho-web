@@ -1,75 +1,76 @@
+import React, { useEffect, useMemo, useState } from 'react';
+import { Clock } from 'lucide-react';
+import { CATEGORIES, getAllPeopleWithOverrides } from '../data/people.js';
 
-import React from 'react';
-import { Play, Users, UserRound } from 'lucide-react';
-import { soundService } from '../services/soundService.js';
+export default function Home() {
+  const [highScore, setHighScore] = useState(0);
+  const people = useMemo(() => getAllPeopleWithOverrides(), []);
+  const previewPerson = people.find((person) => person.imageUrl) || people[0];
+  const categoryCount = CATEGORIES.filter((category) => category.id !== 'all').length;
 
-export default function Home({ onNavigate }) {
-  const handleStartSolo = () => {
-    soundService.playTick();
-    onNavigate('category-selection');
-  };
-
-  const handleStartMultiplayer = () => {
-    soundService.playTick();
-    onNavigate('room-entry');
-  };
+  useEffect(() => {
+    const readHighScore = () => {
+      try {
+        setHighScore(Number(localStorage.getItem('guesswho_high_score') || 0));
+      } catch {
+        setHighScore(0);
+      }
+    };
+    readHighScore();
+    window.addEventListener('storage', readHighScore);
+    return () => window.removeEventListener('storage', readHighScore);
+  }, []);
 
   return (
-    <main className="home-page">
-      <div className="home-content">
-        <h1 className="home-title">
-          Tebak Tokoh Terkenal
-          <br />
-          Dari <span>Foto Blur</span>
-        </h1>
+    <main className="home-page home-landing-page">
+      <div className="home-landing-content">
+        <header className="home-landing-intro">
+          <h1 className="home-title">
+            Tebak Tokoh Terkenal
+            <br />
+            Dari <span>Foto Blur</span>
+          </h1>
+          <p className="home-description">
+            Uji ketajaman mata dan wawasanmu! Tebak nama tokoh nasional &amp; dunia
+            dari foto yang awalnya sangat blur hingga perlahan semakin jelas
+            bersama petunjuk bertahap.
+          </p>
+        </header>
 
-        <div className="home-game-options">
-          <section className="home-game-card home-solo-card">
-            <div className="home-game-icon">
-              <UserRound size={21} />
-            </div>
+        <section className="home-preview-section" aria-label="Preview permainan GuessWho">
+          <div className="home-preview-frame">
+            {previewPerson?.imageUrl ? (
+              <img
+                className="home-preview-image"
+                src={previewPerson.imageUrl}
+                alt="Contoh foto tokoh yang diburamkan"
+                draggable="false"
+              />
+            ) : (
+              <div className="home-preview-placeholder" />
+            )}
+            <div className="home-preview-blur" />
+          </div>
+          <div className="home-preview-timer" aria-label="Durasi contoh 10 detik">
+            <Clock size={18} strokeWidth={2.5} />
+            <span>10s</span>
+          </div>
+        </section>
 
-            <div className="home-game-info">
-              <h2>Bermain Solo</h2>
-              <p>
-                Mainkan tebakan sendiri dengan timer kecepatan
-                untuk mengumpulkan skor tertinggi.
-              </p>
-
-              <button
-                type="button"
-                className="home-game-button"
-                onClick={handleStartSolo}
-              >
-                <Play size={13} />
-                Mulai Solo
-              </button>
-            </div>
-          </section>
-
-          <section className="home-game-card home-multiplayer-card">
-            <div className="home-game-icon">
-              <Users size={22} />
-            </div>
-
-            <div className="home-game-info">
-              <h2>Bermain Bersama</h2>
-              <p>
-                Buat room multiplayer, bagikan kode unik, dan adu
-                kecepatan tebak foto bersama teman secara real-time.
-              </p>
-
-              <button
-                type="button"
-                className="home-game-button"
-                onClick={handleStartMultiplayer}
-              >
-                <Play size={13} />
-                Masuk Room
-              </button>
-            </div>
-          </section>
-        </div>
+        <section className="home-statistics" aria-label="Statistik GuessWho">
+          <div className="home-stat-item">
+            <span className="home-stat-label">High Score Solo</span>
+            <strong className="home-stat-score">{highScore.toLocaleString('id-ID')} pts</strong>
+          </div>
+          <div className="home-stat-item">
+            <span className="home-stat-label">Total Tokoh</span>
+            <strong className="home-stat-people">{people.length}+ Tokoh</strong>
+          </div>
+          <div className="home-stat-item">
+            <span className="home-stat-label">Kategori Tersedia</span>
+            <strong className="home-stat-categories">{categoryCount} Kategori</strong>
+          </div>
+        </section>
       </div>
     </main>
   );

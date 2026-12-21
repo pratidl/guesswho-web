@@ -20,6 +20,12 @@ import { subscribeToRoom, leaveRoom } from './services/roomService.js';
 import { db } from './services/firebaseService.js';
 import { syncPeopleOverridesFromFirebase } from './services/peopleOverridesService.js';
 import { onValue, ref } from 'firebase/database';
+import { onAuthStateChanged } from 'firebase/auth';
+import { auth, isFirebaseConfigured } from './services/firebaseService.js';
+import { getUserProfile, logoutAccount } from './services/accountService.js';
+import AuthPage from './pages/AuthPage.jsx';
+import LeaderboardPage from './pages/LeaderboardPage.jsx';
+import MusicPlayer from './components/MusicPlayer.jsx';
 
 const STORY_PROGRESS_KEY = 'guesswho_time_travel_progress';
 
@@ -46,7 +52,12 @@ function loadTimeTravelProgress() {
 }
 
 export default function App() {
-  const [currentScreen, setCurrentScreen] = useState('home');
+  const [currentScreen, setCurrentScreen] = useState(isFirebaseConfigured ? 'auth' : 'home');
+  const [authUser, setAuthUser] = useState(null);
+  const [userProfile, setUserProfile] = useState(null);
+  const [authReady, setAuthReady] = useState(!isFirebaseConfigured);
+  const [fallbackPlayerId] = useState(() => localStorage.getItem('guesswho_player_id') || ('player_' + Math.random().toString(36).substring(2, 9)));
+  const playerId = authUser?.uid || fallbackPlayerId;
 
   // Time Travel Story State
   const [ttProgress, setTtProgress] = useState(loadTimeTravelProgress);
@@ -71,12 +82,57 @@ export default function App() {
   // Multiplayer State
   const [roomCode, setRoomCode] = useState(null);
   const [roomData, setRoomData] = useState(null);
-  const [playerId] = useState(() => {
-    return (
-      localStorage.getItem('guesswho_player_id') ||
-      'player_' + Math.random().toString(36).substring(2, 9)
-    );
-  });
+
+  useEffect(() => {
+    if (!auth) {
+      setAuthReady(true);
+      return undefined;
+    }
+    return onAuthStateChanged(auth, async (user) => {
+      setAuthUser(user || null);
+      if (!user) {
+        setUserProfile(null);
+        setCurrentScreen('auth');
+        setAuthReady(true);
+        return;
+      }
+
+      // Jangan biarkan aplikasi berada di layar kosong jika pembacaan profil
+      // Realtime Database gagal karena rules belum dipublikasikan.
+      const fallbackProfile = {
+        uid: user.uid,
+        nickname: user.displayName || user.email?.split('@')[0] || 'Pemain',
+        email: user.email || ''
+      };
+      setUserProfile(fallbackProfile);
+      setCurrentScreen((screen) => screen === 'auth' ? 'home' : screen);
+      setAuthReady(true);
+
+      try {
+        const profile = await getUserProfile(user);
+        if (profile) setUserProfile(profile);
+      } catch (error) {
+        console.error('[GuessWho] Gagal memuat profil akun. Menggunakan profil sementara:', error);
+      }
+    });
+  }, []);
+
+  const handleAuthenticated = ({ user, profile }) => {
+    setAuthUser(user);
+    setUserProfile(profile);
+    setCurrentScreen('home');
+  };
+
+  const handleLogout = async () => {
+    try {
+      await logoutAccount();
+      setAuthUser(null);
+      setUserProfile(null);
+      setCurrentScreen('auth');
+    } catch (error) {
+      console.error('[GuessWho] Gagal logout:', error);
+    }
+  };
 
   useEffect(() => {
     try {
@@ -163,8 +219,13 @@ export default function App() {
 
   // Time Travel Handlers
   const handleStartYearStep = async (stepIdx) => {
-    const startIdx = ttProgress.returnedHome ? 0 : stepIdx;
-    if (ttProgress.returnedHome) {
+    const restartingStory = ttProgress.returnedHome;
+    const startIdx = restartingStory ? 0 : stepIdx;
+    const usedPersonIds = restartingStory ? [] : ttUsedPersonIds;
+
+    // Pastikan dialog penyelesaian sebelumnya tidak tertinggal saat Story dibuka ulang.
+    setTtDialogueModal(null);
+    if (restartingStory) {
       setTtProgress({ currentStepIndex: 0, returnedHome: false });
       setTtUsedPersonIds([]);
     }
@@ -180,7 +241,7 @@ export default function App() {
       );
     }
 
-    const person = getQuestionForYear(step, ttUsedPersonIds);
+    const person = getQuestionForYear(step, usedPersonIds);
     setActiveStepIndex(startIdx);
     setTtQuestions(person ? [person] : []);
     setTtStatusBanner('');
@@ -215,7 +276,7 @@ export default function App() {
         setTtDialogueModal({
           eraTitle: 'KEMBALI KE TAHUN 2026',
           expression: 'bangga',
-          celebrate: true,
+          celebrate: false,
           dialogues: [
             `Tepat! Daya mesin waktu penuh setelah berhasil menebak tokoh di ${currentStep.label}.`,
             'Portal 2026 sudah terkunci sempurna—selamat datang kembali di masa kini!'
@@ -368,12 +429,20 @@ export default function App() {
         flexDirection: 'column'
       }}
     >
-      <Navbar
+      {(!isFirebaseConfigured || authUser) && <Navbar
         currentScreen={currentScreen}
         onNavigate={handleNavigate}
-      />
+        userProfile={userProfile}
+        onLogout={handleLogout}
+      />}
 
-      <main className="app-background">
+      <main
+        className={`app-background ${
+          currentScreen.startsWith('game-') || currentScreen.startsWith('results-')
+            ? 'app-background--ingame'
+            : 'app-background--web'
+        }`}
+      >
         {/* Background Decoration */}
         <svg
           className="home-decoration home-decoration-left"
@@ -403,7 +472,13 @@ export default function App() {
 
         {/* Page Content */}
         <div className="app-content">
-          {currentScreen === 'home' && (
+          {isFirebaseConfigured && !authReady && <div className="account-loading">Memuat akun...</div>}
+
+          {isFirebaseConfigured && authReady && !authUser && <AuthPage onAuthenticated={handleAuthenticated} />}
+
+          {(!isFirebaseConfigured || authUser) && currentScreen === 'leaderboard' && <LeaderboardPage currentUid={authUser?.uid} />}
+
+          {(!isFirebaseConfigured || authUser) && currentScreen === 'home' && (
             <Home onNavigate={handleNavigate} />
           )}
 
@@ -418,6 +493,8 @@ export default function App() {
             <RoomJoinCreate
               onJoinedRoom={handleJoinedRoom}
               onNavigate={handleNavigate}
+              playerId={playerId}
+              userProfile={userProfile}
             />
           )}
 
@@ -452,10 +529,11 @@ export default function App() {
           {currentScreen === 'game-story' && (
             <Game
               key={`tt-${activeStepIndex}`}
-              mode="solo"
+              mode="story"
               questions={ttQuestions}
               currentRoundIndex={0}
               roundDuration={30}
+              enableConfetti={false}
               categoryName={
                 TIME_TRAVEL_STEPS[activeStepIndex]?.label || 'Time Travel'
               }
@@ -472,6 +550,7 @@ export default function App() {
             <Game
               key={`solo-${soloRoundIndex}`}
               mode="solo"
+              accumulatedScore={soloAccumulatedScore}
               questions={soloQuestions}
               currentRoundIndex={soloRoundIndex}
               roundDuration={soloSettings.roundDuration || 30}
@@ -514,6 +593,8 @@ export default function App() {
             <Results
               mode="solo"
               soloData={soloResultsData}
+              authUser={authUser}
+              userProfile={userProfile}
               onPlayAgain={() =>
                 handleStartSoloGame(soloSettings)
               }
@@ -528,6 +609,8 @@ export default function App() {
               mode="multi"
               room={roomData}
               playerId={playerId}
+              authUser={authUser}
+              userProfile={userProfile}
               onPlayAgain={() => {}}
               onBackToHome={handleLeaveMultiplayer}
             />
@@ -542,6 +625,8 @@ export default function App() {
           )}
         </div>
       </main>
+
+      <MusicPlayer currentScreen={currentScreen} />
 
       <StoryDialogueOverlay
         isOpen={Boolean(ttDialogueModal)}

@@ -2710,3 +2710,556 @@ h1, h2, h3, h4, h5, h6 {
   max-width: 360px;
 }
 
+
+/* HOME: TIGA MODE PERMAINAN — LAYOUT DESKTOP */
+.home-page .home-content {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-page .home-game-options {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 22px;
+}
+
+
+.home-game-card {
+  min-width: 0;
+  min-height: 310px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+  padding: 24px;
+}
+
+.home-game-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.home-game-info h2 {
+  font-size: 19px;
+}
+
+.home-game-info p {
+  font-size: 12.5px;
+}
+
+.home-story-card {
+  background: rgba(34, 14, 52, 0.72);
+  border: 1px solid #c084fc;
+  box-shadow: 0 5px 25px rgba(192, 132, 252, 0.10);
+}
+
+.home-story-card:hover {
+  box-shadow: 0 8px 30px rgba(192, 132, 252, 0.22);
+}
+
+.home-story-card .home-game-icon {
+  color: #d8b4fe;
+  background: rgba(192, 132, 252, 0.12);
+  border-color: #c084fc;
+}
+
+.home-story-card .home-game-button {
+  color: #ffffff;
+  background: #50147c;
+  border: 1px solid #c084fc;
+}
+
+.home-story-card .home-game-button:hover {
+  background: #68209c;
+  box-shadow: 0 0 16px rgba(192, 132, 252, 0.2);
+}
+
+.home-game-card .home-game-button:disabled {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.home-game-heading-row {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.home-game-heading-row h2 {
+  margin-bottom: 8px;
+}
+
+.home-game-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px;
+  border: 1px solid rgba(192, 132, 252, 0.8);
+  border-radius: 999px;
+  color: #d8b4fe;
+  background: rgba(192, 132, 252, 0.09);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.home-game-status {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  margin-top: auto;
+  padding: 10px 12px;
+  border-radius: 9px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.home-story-status {
+  color: #e9d5ff;
+  background: rgba(192, 132, 252, 0.08);
+  border: 1px solid rgba(192, 132, 252, 0.25);
+}
+
+.home-solo-status {
+  color: #d8b4fe;
+  background: rgba(147, 51, 234, 0.08);
+  border: 1px solid rgba(147, 51, 234, 0.25);
+}
+
+.home-multiplayer-status {
+  color: #fef08a;
+  background: rgba(220, 190, 0, 0.08);
+  border: 1px solid rgba(220, 190, 0, 0.25);
+}
+
+.home-game-card .home-game-button {
+  margin-top: 13px;
+}
+
+@media (max-width: 900px) {
+  .home-page .home-game-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .home-page .home-game-options {
+    grid-template-columns: 1fr;
+  }
+
+  .home-game-card {
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .home-game-status {
+    margin-top: 18px;
+  }
+}
+
+
+/* =====================================================
+   FIGMA BACKGROUND FIX — FULL VIEWPORT, NO IMAGE BOX
+   Web pages use bg-web.webp; gameplay/results use bg-in-game.webp.
+   The image is attached to the viewport so it never creates
+   a centered, fixed-width image area or side gutters.
+===================================================== */
+.app-background {
+  position: relative;
+  isolation: isolate;
+  flex: 1 0 auto;
+  width: 100%;
+  min-height: calc(100vh - 64px);
+  overflow-x: clip;
+  background: #050505 !important;
+  background-image: none !important;
+}
+
+.app-background::before {
+  content: "";
+  position: fixed;
+  top: 64px;
+  left: 0;
+  width: 100vw;
+  height: calc(100vh - 64px);
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("../assets/bg-web.webp");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.app-background.app-background--ingame::before {
+  background-image: url("../assets/bg-in-game.webp");
+}
+
+/* The supplied Figma images already contain the curved line ornaments. */
+.app-background > .home-decoration {
+  display: none !important;
+}
+
+.app-background .app-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.app-background > *:not(.home-decoration) {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 700px) {
+  .app-background::before {
+    top: 64px;
+    height: calc(100dvh - 64px);
+    background-position: center center;
+  }
+}
+
+/* =====================================================
+   FIX HOME-1 FIGMA — selectors are scoped to the landing page
+   to avoid collisions with the old three-mode home styles.
+===================================================== */
+.app-background .app-content {
+  min-width: 0;
+}
+
+.app-background .home-page.home-landing-page {
+  width: 100%;
+  min-height: calc(100vh - 64px);
+  padding: 48px 24px 64px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: visible;
+  background: transparent !important;
+}
+
+.app-background .home-landing-content {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 760px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 42px;
+}
+
+.app-background .home-landing-intro {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.app-background .home-landing-page .home-title {
+  width: 100%;
+  margin: 0 0 22px;
+  text-align: center;
+  font-size: clamp(34px, 3.3vw, 46px);
+  line-height: 1.28;
+  font-weight: 800;
+}
+
+.app-background .home-landing-page .home-description {
+  display: block;
+  width: min(100%, 700px);
+  max-width: 700px;
+  margin: 0 auto;
+  color: #e2dce9;
+  text-align: center;
+  font-size: clamp(14px, 1.2vw, 18px);
+  line-height: 1.7;
+  white-space: normal;
+}
+
+.app-background .home-preview-section {
+  position: relative;
+  display: block;
+  width: min(100%, 422px);
+  flex: 0 0 auto;
+  margin: 0 auto;
+}
+
+.app-background .home-preview-frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 342px;
+  overflow: hidden;
+  border: 1.5px solid #9226d0;
+  border-radius: 17px;
+  background: #100a19;
+  box-shadow: 0 0 24px rgba(145, 38, 208, .13);
+}
+
+.app-background .home-preview-image,
+.app-background .home-preview-placeholder {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 28%;
+  filter: blur(10px) brightness(.78);
+  transform: scale(1.08);
+}
+
+.app-background .home-preview-placeholder {
+  background: radial-gradient(ellipse at 50% 35%, #9b4bd0, #171020 70%);
+}
+
+.app-background .home-preview-blur {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(4, 3, 8, .08), rgba(4, 3, 8, .22));
+}
+
+.app-background .home-preview-timer {
+  position: absolute;
+  right: -28px;
+  bottom: -25px;
+  z-index: 2;
+  min-width: 100px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1.5px solid #d7b900;
+  border-radius: 17px;
+  background: #09080d;
+  color: #facc15;
+  box-shadow: 0 0 20px rgba(234, 179, 8, .12);
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.app-background .home-statistics {
+  width: min(100%, 612px);
+  min-height: 74px;
+  margin: 0 auto;
+  padding: 13px 10px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  border: 1.5px solid #9226d0;
+  border-radius: 17px;
+  background: rgba(7, 5, 12, .9);
+  box-shadow: 0 0 22px rgba(145, 38, 208, .12);
+}
+
+.app-background .home-stat-item {
+  min-width: 0;
+  min-height: 42px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  text-align: center;
+}
+
+.app-background .home-stat-item + .home-stat-item {
+  border-left: 1px solid rgba(211, 190, 231, .55);
+}
+
+.app-background .home-stat-label {
+  color: #f4edf9;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.app-background .home-stat-item strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.app-background .home-stat-score { color: #facc15; }
+.app-background .home-stat-people { color: #67e8f9; }
+.app-background .home-stat-categories { color: #c4a1ff; }
+
+/* Keep the original Figma composition proportional and sharp.
+   The source image is 1512x982; width-based sizing avoids cover-cropping. */
+.app-background::before {
+  background-size: 100% 100% !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  image-rendering: auto;
+}
+
+.app-background.app-background--ingame::before {
+  background-size: 100% 100% !important;
+  background-position: center center !important;
+}
+
+@media (max-width: 700px) {
+  .app-background .home-page.home-landing-page {
+    padding: 38px 22px 54px;
+  }
+
+  .app-background .home-landing-content {
+    gap: 34px;
+  }
+
+  .app-background .home-landing-page .home-title {
+    font-size: 31px;
+    margin-bottom: 16px;
+  }
+
+  .app-background .home-landing-page .home-description {
+    font-size: 13px;
+  }
+
+  .app-background .home-preview-section {
+    width: min(82%, 360px);
+  }
+
+  .app-background .home-preview-frame {
+    height: 290px;
+  }
+
+  .app-background .home-preview-timer {
+    right: -18px;
+    bottom: -18px;
+    min-width: 82px;
+    height: 58px;
+    font-size: 21px;
+  }
+
+  .app-background .home-statistics {
+    width: 100%;
+    min-height: 68px;
+    padding: 10px 4px;
+  }
+
+  .app-background .home-stat-label {
+    font-size: 9px;
+  }
+
+  .app-background .home-stat-item strong {
+    font-size: 10px;
+  }
+}
+
+/* ACCOUNT & GLOBAL LEADERBOARD */
+.account-page { width: 100%; min-height: 68vh; display: grid; place-items: center; padding: 3rem 1rem; }
+.account-card { width: min(100%, 440px); padding: 2.25rem; border: 1px solid rgba(168,85,247,.7); border-radius: 22px; background: rgba(10,7,20,.92); box-shadow: 0 18px 70px rgba(91,33,182,.18); }
+.account-icon, .leaderboard-heading-icon { width: 58px; height: 58px; display: grid; place-items: center; margin: 0 auto 1rem; border: 1px solid #9333ea; border-radius: 16px; color: #c084fc; background: rgba(147,51,234,.12); }
+.account-card h1, .leaderboard-heading h1 { margin: 0; text-align: center; color: #fff; font-size: clamp(1.5rem,3vw,2rem); }
+.account-card > p, .leaderboard-heading p { margin: .65rem 0 1.5rem; text-align: center; color: #b9b2c7; line-height: 1.6; }
+.account-form { display: grid; gap: 1rem; }
+.account-form label { display: grid; gap: .45rem; color: #e9ddfa; font-size: .9rem; font-weight: 600; }
+.account-form input { width: 100%; min-width: 0; padding: .85rem .95rem; color: #fff; border: 1px solid rgba(168,85,247,.5); border-radius: 10px; background: rgba(255,255,255,.045); outline: none; }
+.account-form input:focus { border-color: #c084fc; box-shadow: 0 0 0 3px rgba(168,85,247,.12); }
+.account-password { display: flex; align-items: center; gap: .4rem; }
+.account-password button { flex: 0 0 42px; height: 42px; display: grid; place-items: center; color: #d8b4fe; border: 1px solid rgba(168,85,247,.45); border-radius: 9px; background: transparent; }
+.account-submit { padding: .9rem; color: #fff; font-weight: 700; border: 0; border-radius: 10px; background: linear-gradient(100deg,#7e22ce,#a855f7); cursor: pointer; }
+.account-submit:disabled { opacity: .6; cursor: wait; }
+.account-error { padding: .7rem .8rem; color: #fecaca; border: 1px solid rgba(248,113,113,.4); border-radius: 9px; background: rgba(127,29,29,.2); font-size: .85rem; }
+.account-switch { margin-top: 1.25rem; text-align: center; color: #aaa1b8; font-size: .9rem; }
+.account-switch button { color: #c084fc; border: 0; background: none; font-weight: 700; cursor: pointer; }
+.account-loading { min-height: 65vh; display: grid; place-items: center; color: #d8b4fe; }
+.navbar-nickname { color: #d8b4fe; font-size: .82rem; font-weight: 700; white-space: nowrap; }
+.navbar-logout { display: inline-flex; align-items: center; gap: .35rem; }
+.leaderboard-page { max-width: 900px; padding-top: 3rem; padding-bottom: 4rem; }
+.leaderboard-heading { text-align: center; margin-bottom: 2rem; }
+.leaderboard-heading h1 span { color: #a855f7; }
+.leaderboard-heading p { max-width: 620px; margin-left: auto; margin-right: auto; }
+.leaderboard-card { padding: 1.2rem; border: 1px solid rgba(168,85,247,.65); border-radius: 18px; background: rgba(8,6,15,.9); }
+.leaderboard-table-head, .leaderboard-row { display: grid; grid-template-columns: 90px minmax(0,1fr) minmax(120px,170px); align-items: center; gap: 1rem; }
+.leaderboard-table-head { padding: .6rem .85rem 1rem; color: #a99eb9; font-size: .78rem; font-weight: 700; text-transform: uppercase; }
+.leaderboard-table-head span:last-child { text-align: right; }
+.leaderboard-row { min-height: 68px; padding: .75rem .85rem; margin-top: .55rem; border: 1px solid rgba(168,85,247,.24); border-radius: 12px; background: rgba(255,255,255,.035); }
+.leaderboard-row.is-current-player { border-color: #a855f7; background: rgba(147,51,234,.13); }
+.leaderboard-rank { display: flex; align-items: center; justify-content: center; color: #facc15; font-weight: 800; }
+.leaderboard-player { display: flex; align-items: center; gap: .55rem; min-width: 0; color: #fff; }
+.leaderboard-player strong { overflow-wrap: anywhere; }
+.leaderboard-player small { padding: .15rem .4rem; color: #d8b4fe; border-radius: 5px; background: rgba(168,85,247,.16); }
+.leaderboard-score { text-align: right; color: #facc15; white-space: nowrap; }
+.leaderboard-message { padding: 2rem 1rem; text-align: center; color: #b9b2c7; }
+@media (max-width: 700px) { .account-card { padding: 1.5rem; } .navbar-nickname { display: none; } .leaderboard-table-head, .leaderboard-row { grid-template-columns: 48px minmax(0,1fr) 105px; gap: .5rem; } .leaderboard-card { padding: .7rem; } .leaderboard-row { padding: .65rem .5rem; } }
+
+
+/* Background music controls */
+.music-player {
+  position: fixed;
+  z-index: 1200;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid rgba(168, 85, 247, 0.65);
+  border-radius: 13px;
+  background: rgba(8, 5, 15, 0.94);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4), 0 0 18px rgba(147, 51, 234, 0.14);
+  color: #e9d5ff;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.music-player-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 30px;
+  padding: 0 5px;
+  border: 0;
+  background: transparent;
+  color: #e9d5ff;
+  font: 600 0.78rem var(--font-body);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.music-player-toggle:hover {
+  color: #ffffff;
+}
+
+.music-player-volume {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding-left: 9px;
+  border-left: 1px solid rgba(196, 181, 253, 0.25);
+  color: #c084fc;
+}
+
+.music-player-volume input {
+  width: 82px;
+  accent-color: #a855f7;
+  cursor: pointer;
+}
+
+@media (max-width: 550px) {
+  .music-player {
+    right: 10px;
+    bottom: 10px;
+    gap: 7px;
+    padding: 7px 9px;
+  }
+
+  .music-player-toggle {
+    font-size: 0.7rem;
+  }
+
+  .music-player-volume input {
+    width: 62px;
+  }
+}

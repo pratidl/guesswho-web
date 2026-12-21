@@ -68,7 +68,7 @@ export default function Story({
 
       <MascotGuide
         expression={returnedHome ? 'bangga' : 'berpikir'}
-        celebrate={returnedHome}
+        celebrate={false}
         message={
           statusMessage ||
           (returnedHome

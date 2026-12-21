@@ -1,5 +1,5 @@
 
-import React, { useEffect, useMemo } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import {
   Trophy,
   CheckCircle2,
@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 
 import { soundService } from '../services/soundService.js';
+import { saveBestScore } from '../services/accountService.js';
 
 export default function Results({
   mode = 'solo',
@@ -21,6 +22,8 @@ export default function Results({
   totalQuestions,
   room = null,
   playerId = null,
+  authUser = null,
+  userProfile = null,
   onPlayAgain,
   onBackHome,
   onBackToHome,
@@ -132,6 +135,23 @@ export default function Results({
       console.error('Gagal menyimpan hasil:', error);
     }
   }, []);
+
+  const savedResultKey = useRef('');
+  useEffect(() => {
+    if (!authUser?.uid) return;
+    const resultKey = `${authUser.uid}:${isMulti ? 'multi' : 'solo'}:${finalScore}:${room?.code || 'solo'}`;
+    if (savedResultKey.current === resultKey) return;
+    savedResultKey.current = resultKey;
+    saveBestScore({
+      user: authUser,
+      nickname: userProfile?.nickname,
+      score: finalScore,
+      mode: isMulti ? 'Multiplayer' : 'Singleplayer'
+    }).catch((error) => {
+      console.error('[GuessWho] Gagal menyimpan best score:', error);
+      savedResultKey.current = '';
+    });
+  }, [authUser?.uid, userProfile?.nickname, isMulti, finalScore, room?.code]);
 
   // =====================================
   // NAVIGATION

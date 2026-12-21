@@ -1,8 +1,8 @@
 import React from 'react';
-import { Play, User } from 'lucide-react';
-import logoImg from '../assets/logo.jpeg';
+import { Play, User, Trophy, LogOut } from 'lucide-react';
+import logoImg from '../assets/logo_2.png';
 
-export default function Navbar({ currentScreen, onNavigate }) {
+export default function Navbar({ currentScreen, onNavigate, userProfile, onLogout }) {
   return (
     <header className="main-navbar">
       {/* LOGO UTUH & NYATU */}
@@ -52,6 +52,13 @@ export default function Navbar({ currentScreen, onNavigate }) {
         </button>
 
         <button
+          className={`nav-link ${currentScreen === 'leaderboard' ? 'nav-active' : ''}`}
+          onClick={() => onNavigate('leaderboard')}
+        >
+          <Trophy size={14} /> Leaderboard
+        </button>
+
+        <button
           className="nav-play-button"
           onClick={() => onNavigate('play-modes')}
         >
@@ -68,6 +75,8 @@ export default function Navbar({ currentScreen, onNavigate }) {
           <User size={15} />
           Admin
         </button>
+        {userProfile?.nickname && <span className="navbar-nickname">{userProfile.nickname}</span>}
+        {onLogout && <button className="nav-link navbar-logout" onClick={onLogout} title="Logout"><LogOut size={14} /> Keluar</button>}
       </nav>
     </header>
   );

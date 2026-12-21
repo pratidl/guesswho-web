@@ -29,6 +29,7 @@ import {
 
 export default function Game({
   mode = 'solo',
+  accumulatedScore = 0,
   questions = [],
   currentRoundIndex = 0,
   roundDuration = 30,
@@ -36,7 +37,8 @@ export default function Game({
   room = null,
   playerId = null,
   onGameOver,
-  onLeaveGame
+  onLeaveGame,
+  enableConfetti = true
 }) {
   const currentPerson = questions[currentRoundIndex] || null;
   const isMultiplayer = mode === 'multi';
@@ -198,14 +200,16 @@ export default function Game({
 
       soundService.playCorrect();
 
-      try {
-        confetti({
-          particleCount: 75,
-          spread: 60,
-          origin: { y: 0.7 }
-        });
-      } catch {
-        // ignore
+      if (enableConfetti) {
+        try {
+          confetti({
+            particleCount: 75,
+            spread: 60,
+            origin: { y: 0.7 }
+          });
+        } catch {
+          // ignore
+        }
       }
 
       setIsAnswered(true);
@@ -359,7 +363,7 @@ export default function Game({
             score={
               isMultiplayer
                 ? (room?.players?.[playerId]?.score || 0)
-                : soloScore
+                : (Number(accumulatedScore) || 0) + soloScore
             }
             currentRound={currentRoundIndex + 1}
             totalRounds={questions.length}
@@ -426,7 +430,7 @@ export default function Game({
             <MascotGuide
               expression={mascotExpression}
               message={mascotMessage}
-              celebrate={Boolean(feedback?.isCorrect)}
+              celebrate={enableConfetti && Boolean(feedback?.isCorrect)}
             />
           </div>
 
@@ -451,7 +455,7 @@ export default function Game({
                 >
                   <span>
                     {isLastRound
-                      ? 'Selesaikan Zaman'
+                      ? (mode === 'story' ? 'Selesaikan Zaman' : 'Lihat Hasil')
                       : 'Ronde Berikutnya'}
                   </span>
                   <ArrowRight size={16} />
