@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Send, CheckCircle2, XCircle, AlertCircle, HelpCircle, ArrowRight } from 'lucide-react';
+import { Send, CheckCircle2, XCircle, AlertCircle } from 'lucide-react';
 
 export default function AnswerInput({
   onSubmitAnswer,
@@ -8,12 +8,11 @@ export default function AnswerInput({
   isRevealed = false,
   feedback = null,
   disabled = false,
-  placeholder = 'Type your answer...'
+  placeholder = 'Ketik nama tokoh di sini...'
 }) {
   const [inputText, setInputText] = useState('');
   const inputRef = useRef(null);
 
-  // Auto-focus input when a new round starts
   useEffect(() => {
     if (!isAnswered && !isRevealed && !disabled && inputRef.current) {
       setInputText('');
@@ -25,62 +24,95 @@ export default function AnswerInput({
     if (e) e.preventDefault();
     const trimmed = inputText.trim();
     if (!trimmed || isAnswered || isRevealed || disabled) return;
-
     onSubmitAnswer(trimmed);
   };
 
   return (
-    <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-      {/* Input Row */}
-      <form onSubmit={handleSubmit} style={{ display: 'flex', gap: '0.5rem', width: '100%' }}>
-        <div style={{ position: 'relative', flex: 1 }}>
-          <input
-            ref={inputRef}
-            type="text"
-            value={inputText}
-            onChange={(e) => setInputText(e.target.value)}
-            disabled={isAnswered || isRevealed || disabled}
-            placeholder={placeholder}
-            autoComplete="off"
-            spellCheck="false"
-            style={{
-              width: '100%',
-              padding: '0.85rem 1.15rem',
-              background: 'rgba(15, 23, 42, 0.8)',
-              border: feedback?.isCorrect 
-                ? '2px solid var(--accent-emerald)' 
-                : '1px solid var(--border-subtle)',
-              borderRadius: 'var(--radius-md)',
-              color: 'var(--text-primary)',
-              fontSize: '1rem',
-              fontFamily: 'var(--font-heading)',
-              outline: 'none',
-              boxShadow: 'inset 0 2px 4px rgba(0, 0, 0, 0.4)',
-              transition: 'border-color 0.2s, box-shadow 0.2s'
-            }}
-          />
-        </div>
+    <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
+      <form
+        onSubmit={handleSubmit}
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: '0.55rem',
+          width: '100%'
+        }}
+      >
+        <input
+          ref={inputRef}
+          type="text"
+          value={inputText}
+          onChange={(e) => setInputText(e.target.value)}
+          disabled={isAnswered || isRevealed || disabled}
+          placeholder={placeholder}
+          autoComplete="off"
+          spellCheck="false"
+          style={{
+            flex: 1,
+            minWidth: 0,
+            height: '38px',
+            padding: '0 0.85rem',
+            background: 'rgba(20, 16, 4, 0.82)',
+            border: feedback?.isCorrect
+              ? '1.5px solid #10b981'
+              : '1px solid #b79b00',
+            borderRadius: '8px',
+            color: '#f8fafc',
+            fontSize: '0.8rem',
+            fontFamily: 'var(--font-body)',
+            outline: 'none'
+          }}
+        />
 
         <button
           type="submit"
           disabled={!inputText.trim() || isAnswered || isRevealed || disabled}
-          className="btn btn-primary"
           style={{
-            padding: '0.85rem 1.35rem',
-            opacity: (!inputText.trim() || isAnswered || isRevealed || disabled) ? 0.5 : 1,
-            cursor: (!inputText.trim() || isAnswered || isRevealed || disabled) ? 'not-allowed' : 'pointer'
+            height: '38px',
+            padding: '0 1rem',
+            display: 'inline-flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: '0.38rem',
+            borderRadius: '8px',
+            border: '1px solid #facc15',
+            background: '#eab308',
+            color: '#09090b',
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.78rem',
+            fontWeight: 700,
+            cursor:
+              !inputText.trim() || isAnswered || isRevealed || disabled
+                ? 'not-allowed'
+                : 'pointer',
+            opacity: !inputText.trim() || isAnswered || isRevealed || disabled ? 0.55 : 1,
+            whiteSpace: 'nowrap'
           }}
         >
-          <Send size={18} />
-          <span>Submit</span>
+          <Send size={14} />
+          <span>Kirim</span>
         </button>
 
         {onGiveUp && !isAnswered && !isRevealed && (
           <button
             type="button"
             onClick={onGiveUp}
-            className="btn btn-secondary"
-            style={{ padding: '0.85rem 1rem', fontSize: '0.85rem' }}
+            style={{
+              height: '38px',
+              padding: '0 0.95rem',
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              borderRadius: '8px',
+              border: '1px solid #e11d48',
+              background: '#be123c',
+              color: '#ffffff',
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.78rem',
+              fontWeight: 700,
+              cursor: 'pointer',
+              whiteSpace: 'nowrap'
+            }}
             title="Menyerah dan lihat jawaban benar"
           >
             Menyerah
@@ -88,18 +120,16 @@ export default function AnswerInput({
         )}
       </form>
 
-      {/* Feedback Messages */}
       {feedback && (
         <div
           style={{
             display: 'flex',
             alignItems: 'center',
-            gap: '0.5rem',
-            padding: '0.65rem 1rem',
-            borderRadius: 'var(--radius-md)',
-            fontSize: '0.9rem',
+            gap: '0.45rem',
+            padding: '0.55rem 0.85rem',
+            borderRadius: '8px',
+            fontSize: '0.8rem',
             fontWeight: 600,
-            animation: 'slideUp 0.25s ease-out',
             background: feedback.isCorrect
               ? 'rgba(16, 185, 129, 0.15)'
               : feedback.similarity > 0.65
@@ -107,10 +137,10 @@ export default function AnswerInput({
               : 'rgba(244, 63, 94, 0.15)',
             border: `1px solid ${
               feedback.isCorrect
-                ? 'rgba(16, 185, 129, 0.4)'
+                ? 'rgba(16, 185, 129, 0.45)'
                 : feedback.similarity > 0.65
-                ? 'rgba(245, 158, 11, 0.4)'
-                : 'rgba(244, 63, 94, 0.4)'
+                ? 'rgba(245, 158, 11, 0.45)'
+                : 'rgba(244, 63, 94, 0.45)'
             }`,
             color: feedback.isCorrect
               ? '#6ee7b7'
@@ -120,22 +150,15 @@ export default function AnswerInput({
           }}
         >
           {feedback.isCorrect ? (
-            <CheckCircle2 size={18} color="#10b981" />
+            <CheckCircle2 size={16} color="#10b981" />
           ) : feedback.similarity > 0.65 ? (
-            <AlertCircle size={18} color="#f59e0b" />
+            <AlertCircle size={16} color="#f59e0b" />
           ) : (
-            <XCircle size={18} color="#f43f5e" />
+            <XCircle size={16} color="#f43f5e" />
           )}
           <span>{feedback.message}</span>
         </div>
       )}
-
-      <style>{`
-        @keyframes slideUp {
-          from { opacity: 0; transform: translateY(6px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-      `}</style>
     </div>
   );
 }

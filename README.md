@@ -193,3 +193,35 @@ Untuk menghasilkan bundel produksi teroptimasi:
 npm run build
 ```
 File hasil build akan berada di direktori `dist/` dan siap diunggah ke layanan hosting gratis mana pun (Vercel, Netlify, Render, Cloudflare Pages, atau Firebase Hosting).
+
+
+## Akun pemain dan leaderboard Best Score
+
+Project ini menggunakan Firebase Authentication (Email/Password) untuk login/register. Nickname akun disimpan pada `users/{uid}`. Leaderboard gabungan Singleplayer dan Multiplayer disimpan pada `leaderboard/{uid}` dan hanya menyimpan skor tertinggi akun tersebut.
+
+### Setup Firebase
+
+1. Pastikan Email/Password aktif pada Firebase Console → Authentication → Sign-in method.
+2. Pastikan Realtime Database sudah dibuat dan `.env.local` berisi konfigurasi Firebase dengan prefix `VITE_FIREBASE_`.
+3. Buka Firebase Console → Realtime Database → Rules. Salin isi `firebase-database.rules.template.json`, ganti `GANTI_DENGAN_EMAIL_ADMIN` dengan email admin project, lalu publish.
+4. Jalankan `npm install`, kemudian `npm run dev`.
+
+Leaderboard bersifat publik untuk dibaca. Setiap akun hanya dapat menulis profil dan skor pada UID miliknya sendiri. Skor Singleplayer dan Multiplayer masuk ke satu peringkat yang sama.
+
+
+## Perbaikan layar kosong setelah login dan akses leaderboard
+
+Jika layar kosong muncul setelah login, versi ini langsung membuka Beranda setelah Firebase Authentication mengonfirmasi akun. Jika pembacaan profil Realtime Database gagal, aplikasi menggunakan nickname dari Firebase Authentication sebagai fallback sehingga halaman tidak kosong.
+
+Jika leaderboard menampilkan `permission_denied`, berarti Realtime Database Rules di Firebase Console belum mengizinkan pembacaan `/leaderboard`. Terapkan isi `FIREBASE_RULES_FIX.json` melalui Firebase Console → Realtime Database → Rules → Publish. Rules tersebut mengizinkan pengguna yang sudah login membaca leaderboard gabungan, tetapi setiap akun hanya dapat menulis skor pada UID miliknya sendiri.
+
+Rules sudah menggunakan email admin yang dikonfigurasi pada project ini. Jika email admin berubah, sesuaikan kedua aturan adminOverrides dan imageOverrides sebelum Publish.
+
+
+## Background Music (BGM)
+
+Dua file musik yang diberikan sudah ditambahkan:
+- `src/assets/audio/lobby.mp3` untuk halaman non-gameplay seperti login, beranda, mode game, leaderboard, lobby room, dan hasil permainan.
+- `src/assets/audio/ingame.mp3` untuk seluruh layar gameplay (`game-solo`, `game-multi`, dan `game-story`).
+
+Kontrol musik berada di pojok kanan bawah. Pemain dapat memutar/mematikan musik dan mengatur volume. Browser dapat memblokir autoplay sebelum ada interaksi pengguna; jika itu terjadi, klik tombol "Putar musik" satu kali.

@@ -1,4 +1,4 @@
-import { ref, set, get, update, remove, onValue, off } from 'firebase/database';
+import { ref, set, get, update, remove, onValue, off, runTransaction } from 'firebase/database';
 import { db, isFirebaseConfigured } from './firebaseService.js';
 import { getGameQuestions } from '../data/people.js';
 import { syncPeopleOverridesFromFirebase } from './peopleOverridesService.js';
@@ -272,7 +272,17 @@ export async function startRoomGame(code, settings) {
   };
 
   if (isFirebaseConfigured && db) {
-    await update(ref(db, `rooms/${cleanCode}`), updates);
+    const roomRef = ref(db, `rooms/${cleanCode}`);
+    const roomSnapshot = await get(roomRef);
+    const playerUpdates = {};
+
+    // Setiap game baru dimulai dengan skor dan jawaban ronde yang bersih.
+    Object.keys(roomSnapshot.val()?.players || {}).forEach((pId) => {
+      playerUpdates[`players/${pId}/score`] = 0;
+      playerUpdates[`players/${pId}/roundAnswers`] = {};
+    });
+
+    await update(roomRef, { ...updates, ...playerUpdates });
   } else {
     const rooms = getLocalRooms();
     if (rooms[cleanCode]) {
@@ -298,18 +308,32 @@ export async function submitRoomAnswer(code, playerId, roundIndex, answerData) {
   const cleanCode = (code || '').trim().toUpperCase();
 
   if (isFirebaseConfigured && db) {
-    const playerAnswerRef = ref(db, `rooms/${cleanCode}/players/${playerId}/roundAnswers/${roundIndex}`);
-    await set(playerAnswerRef, answerData);
+    const playerAnswerRef = ref(
+      db,
+      `rooms/${cleanCode}/players/${playerId}/roundAnswers/${roundIndex}`
+    );
 
-    // If answer is correct, also increment total score atomically
-    if (answerData.isCorrect && answerData.score > 0) {
-      const playerRef = ref(db, `rooms/${cleanCode}/players/${playerId}`);
-      const snap = await get(playerRef);
-      if (snap.exists()) {
-        const curScore = snap.val().score || 0;
-        await update(playerRef, { score: curScore + answerData.score });
-      }
+    // Simpan jawaban satu kali per pemain per ronde. Transaksi mencegah
+    // skor terduplikasi ketika tombol diklik lebih dari sekali atau request diulang.
+    const answerTransaction = await runTransaction(playerAnswerRef, (current) => {
+      if (current !== null) return;
+      return answerData;
+    });
+
+    if (!answerTransaction.committed) return false;
+
+    if (answerData.isCorrect && Number(answerData.score) > 0) {
+      const scoreRef = ref(
+        db,
+        `rooms/${cleanCode}/players/${playerId}/score`
+      );
+
+      await runTransaction(scoreRef, (currentScore) => {
+        return (Number(currentScore) || 0) + Number(answerData.score);
+      });
     }
+
+    return true;
   } else {
     const rooms = getLocalRooms();
     const room = rooms[cleanCode];
@@ -323,8 +347,11 @@ export async function submitRoomAnswer(code, playerId, roundIndex, answerData) {
           room.players[playerId].score = (room.players[playerId].score || 0) + answerData.score;
         }
         saveLocalRooms(rooms);
+        return true;
       }
+      return false;
     }
+    return false;
   }
 }
 
@@ -394,7 +421,16 @@ export async function resetRoomToLobby(code) {
   };
 
   if (isFirebaseConfigured && db) {
-    await update(ref(db, `rooms/${cleanCode}`), resetData);
+    const roomRef = ref(db, `rooms/${cleanCode}`);
+    const roomSnapshot = await get(roomRef);
+    const playerUpdates = {};
+
+    Object.keys(roomSnapshot.val()?.players || {}).forEach((pId) => {
+      playerUpdates[`players/${pId}/score`] = 0;
+      playerUpdates[`players/${pId}/roundAnswers`] = {};
+    });
+
+    await update(roomRef, { ...resetData, ...playerUpdates });
   } else {
     const rooms = getLocalRooms();
     if (rooms[cleanCode]) {

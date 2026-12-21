@@ -1,20 +1,35 @@
 import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
 import confetti from 'canvas-confetti';
-import { Sparkles, Trophy, ArrowRight, CheckCircle2, XCircle, AlertCircle, Eye, LogOut } from 'lucide-react';
+import {
+  Trophy,
+  ArrowRight,
+  LogOut,
+  Volume2,
+  VolumeX
+} from 'lucide-react';
+
 import BlurImage from '../components/BlurImage.jsx';
 import Timer from '../components/Timer.jsx';
 import HintPanel from '../components/HintPanel.jsx';
 import AnswerInput from '../components/AnswerInput.jsx';
 import ScoreBoard from '../components/ScoreBoard.jsx';
 import Leaderboard from '../components/Leaderboard.jsx';
+import MascotGuide from '../components/MascotGuide.jsx';
+
 import { useGameTimer } from '../hooks/useGameTimer.js';
 import { validateAnswer } from '../services/answerValidator.js';
 import { calculateScore } from '../services/scoreCalculator.js';
 import { soundService } from '../services/soundService.js';
-import { submitRoomAnswer, revealRoomRound, nextRoomRound } from '../services/roomService.js';
+
+import {
+  submitRoomAnswer,
+  revealRoomRound,
+  nextRoomRound
+} from '../services/roomService.js';
 
 export default function Game({
-  mode = 'solo', // 'solo' or 'multi'
+  mode = 'solo',
+  accumulatedScore = 0,
   questions = [],
   currentRoundIndex = 0,
   roundDuration = 30,
@@ -22,25 +37,24 @@ export default function Game({
   room = null,
   playerId = null,
   onGameOver,
-  onLeaveGame
+  onLeaveGame,
+  enableConfetti = true
 }) {
   const currentPerson = questions[currentRoundIndex] || null;
   const isMultiplayer = mode === 'multi';
   const isHost = isMultiplayer && room?.hostId === playerId;
 
-  // Local round state
   const [isAnswered, setIsAnswered] = useState(false);
   const [isRevealed, setIsRevealed] = useState(false);
   const [feedback, setFeedback] = useState(null);
   const [soloScore, setSoloScore] = useState(0);
   const [lastAddedScore, setLastAddedScore] = useState(null);
-  const [roundStats, setRoundStats] = useState([]); // Array of stats per round
+  const [roundStats, setRoundStats] = useState([]);
+  const [isMuted, setIsMuted] = useState(false);
 
   const prevHintCountRef = useRef(0);
 
-  // Reset round state whenever currentRoundIndex changes
   useLayoutEffect(() => {
-    // Reset reveal/answer UI before the browser paints the next round.
     setIsAnswered(false);
     setIsRevealed(false);
     setFeedback(null);
@@ -48,38 +62,49 @@ export default function Game({
     prevHintCountRef.current = 0;
   }, [currentRoundIndex]);
 
-  // Synchronize state with multiplayer room status if in multi mode
   useEffect(() => {
     if (isMultiplayer && room) {
       if (room.status === 'round_reveal') {
         setIsRevealed(true);
       }
-      // Check if current player already answered this round
-      const myAnswer = room.players?.[playerId]?.roundAnswers?.[currentRoundIndex];
+
+      const myAnswer =
+        room.players?.[playerId]?.roundAnswers?.[currentRoundIndex];
+
       if (myAnswer) {
         setIsAnswered(true);
+
         if (!feedback) {
           setFeedback({
             isCorrect: myAnswer.isCorrect,
-            message: myAnswer.isCorrect ? `Jawaban Benar! (+${myAnswer.score} pts)` : 'Menyerah / Salah',
+            message: myAnswer.isCorrect
+              ? `Jawaban Benar! (+${myAnswer.score} pts)`
+              : 'Menyerah / Salah',
             similarity: myAnswer.isCorrect ? 1.0 : 0
           });
         }
       }
     }
-  }, [isMultiplayer, room, playerId, currentRoundIndex, feedback]);
+  }, [
+    isMultiplayer,
+    room,
+    playerId,
+    currentRoundIndex,
+    feedback
+  ]);
 
   const handleTimeUp = () => {
     setIsRevealed(true);
+
     if (!isAnswered) {
       soundService.playWrong();
+
       setFeedback({
         isCorrect: false,
         message: `Waktu Habis! Jawabannya adalah: ${currentPerson?.name}`,
         similarity: 0
       });
 
-      // Record 0 score round
       if (!isMultiplayer) {
         setRoundStats((prev) => [
           ...prev,
@@ -91,21 +116,29 @@ export default function Game({
           }
         ]);
       } else {
-        submitRoomAnswer(room.code, playerId, currentRoundIndex, {
-          isCorrect: false,
-          score: 0,
-          timeTaken: roundDuration,
-          guess: 'WAKTU_HABIS'
-        });
+        submitRoomAnswer(
+          room.code,
+          playerId,
+          currentRoundIndex,
+          {
+            isCorrect: false,
+            score: 0,
+            timeTaken: roundDuration,
+            guess: 'WAKTU_HABIS'
+          }
+        );
       }
     }
 
-    if (isMultiplayer && isHost && room?.status !== 'round_reveal') {
+    if (
+      isMultiplayer &&
+      isHost &&
+      room?.status !== 'round_reveal'
+    ) {
       revealRoomRound(room.code);
     }
   };
 
-  // Timer Hook
   const {
     remainingTime,
     elapsedTime,
@@ -121,38 +154,67 @@ export default function Game({
     onTimeUp: handleTimeUp
   });
 
-  // Sound chime when a new hint unlocks
-  useEffect(() => {
-    if (activeHintCount > prevHintCountRef.current && !isRevealed) {
-      soundService.playHint();
-      prevHintCountRef.current = activeHintCount;
-    }
-  }, [activeHintCount, isRevealed]);
+  const effectiveHintCount = (() => {
+    if (isRevealed) return 3;
 
-  // Handle Answer Submission
+    if (Number(roundDuration) <= 20) {
+      if (remainingTime <= 7) return 3;
+      if (remainingTime <= 13) return 2;
+      return 1;
+    }
+
+    return activeHintCount;
+  })();
+
+  useEffect(() => {
+    if (
+      effectiveHintCount > prevHintCountRef.current &&
+      !isRevealed
+    ) {
+      soundService.playHint();
+      prevHintCountRef.current = effectiveHintCount;
+    }
+  }, [effectiveHintCount, isRevealed]);
+
+  const handleToggleSound = () => {
+    const nextMuted = !isMuted;
+    setIsMuted(nextMuted);
+    if (typeof soundService.setMuted === 'function') {
+      soundService.setMuted(nextMuted);
+    }
+  };
+
   const handleSubmitAnswer = (userAnswer) => {
     if (isAnswered || isRevealed || !currentPerson) return;
 
     const validation = validateAnswer(userAnswer, currentPerson);
 
     if (validation.isCorrect) {
-      // Calculate speed points
-      const score = calculateScore(remainingTime, roundDuration, 1000);
+      const score = calculateScore(
+        remainingTime,
+        roundDuration,
+        1000
+      );
+
       const timeTaken = roundDuration - remainingTime;
 
       soundService.playCorrect();
-      try {
-        confetti({
-          particleCount: 75,
-          spread: 60,
-          origin: { y: 0.7 }
-        });
-      } catch {
-        // ignore
+
+      if (enableConfetti) {
+        try {
+          confetti({
+            particleCount: 75,
+            spread: 60,
+            origin: { y: 0.7 }
+          });
+        } catch {
+          // ignore
+        }
       }
 
       setIsAnswered(true);
       setLastAddedScore(score);
+
       setFeedback({
         isCorrect: true,
         message: `Tepat sekali! "${validation.matchedAnswer}" (+${score} pts)`,
@@ -161,6 +223,7 @@ export default function Game({
 
       if (!isMultiplayer) {
         setSoloScore((prev) => prev + score);
+
         setRoundStats((prev) => [
           ...prev,
           {
@@ -170,19 +233,24 @@ export default function Game({
             timeTaken
           }
         ]);
-        // Solo mode auto-reveals on correct guess so player can see true picture
+
         setIsRevealed(true);
       } else {
-        // Submit to multiplayer room
-        submitRoomAnswer(room.code, playerId, currentRoundIndex, {
-          isCorrect: true,
-          score,
-          timeTaken,
-          guess: userAnswer
-        });
+        submitRoomAnswer(
+          room.code,
+          playerId,
+          currentRoundIndex,
+          {
+            isCorrect: true,
+            score,
+            timeTaken,
+            guess: userAnswer
+          }
+        );
       }
     } else {
       soundService.playWrong();
+
       setFeedback({
         isCorrect: false,
         message: validation.feedback,
@@ -191,12 +259,14 @@ export default function Game({
     }
   };
 
-  // Handle Player Surrender (Solo mode only)
   const handleGiveUp = () => {
     if (isAnswered || isRevealed || !currentPerson) return;
+
     soundService.playWrong();
+
     setIsAnswered(true);
     setIsRevealed(true);
+
     setFeedback({
       isCorrect: false,
       message: `Menyerah! Jawabannya adalah: ${currentPerson.name}`,
@@ -214,14 +284,13 @@ export default function Game({
     ]);
   };
 
-  // Next Round Trigger
   const handleNextRound = () => {
     soundService.playTick();
+
     const nextIdx = currentRoundIndex + 1;
 
     if (!isMultiplayer) {
       if (nextIdx >= questions.length) {
-        // Solo game complete!
         onGameOver({
           totalScore: soloScore,
           rounds: roundStats,
@@ -229,7 +298,11 @@ export default function Game({
           totalQuestions: questions.length
         });
       } else {
-        onGameOver({ nextRoundIndex: nextIdx, currentSoloScore: soloScore, currentRoundStats: roundStats });
+        onGameOver({
+          nextRoundIndex: nextIdx,
+          currentSoloScore: soloScore,
+          currentRoundStats: roundStats
+        });
       }
     } else {
       if (isHost && room?.code) {
@@ -240,33 +313,58 @@ export default function Game({
 
   const isLastRound = currentRoundIndex >= questions.length - 1;
 
+  let mascotExpression = 'berpikir';
+  let mascotMessage = 'Perhatikan foto blur dan petunjuknya ya!';
+
+  if (feedback?.isCorrect) {
+    mascotExpression = 'bangga';
+    mascotMessage = 'Mantap! Tebakanmu benar!';
+  } else if (feedback && !feedback.isCorrect) {
+    mascotExpression = 'sedih';
+    mascotMessage = 'Yah, belum pas. Coba perhatikan lagi petunjuknya!';
+  } else if (!isRevealed && !isAnswered) {
+    if (remainingTime > 0 && remainingTime <= 5) {
+      mascotExpression = 'kaget';
+      mascotMessage = `Waktunya tinggal ${remainingTime} detik lagi!`;
+    } else if (effectiveHintCount > 0 && elapsedTime < 3) {
+      mascotExpression = 'kaget';
+      mascotMessage = 'Ada petunjuk baru muncul!';
+    } else if (elapsedTime < 2 && effectiveHintCount === 0) {
+      mascotExpression = 'senang';
+      mascotMessage = `Ronde ${currentRoundIndex + 1} dimulai! Ayo tebak!`;
+    } else {
+      mascotExpression = 'berpikir';
+      mascotMessage = 'Hmm... siapa tokoh ini ya?';
+    }
+  }
+
   if (!currentPerson) {
     return (
-      <div className="container" style={{ maxWidth: '760px', padding: '3rem 1rem', textAlign: 'center' }}>
-        <div className="glass-panel" style={{ padding: '2rem', borderRadius: 'var(--radius-xl)' }}>
-          <h2 style={{ marginBottom: '0.75rem' }}>Pertanyaan belum tersedia</h2>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: '1.25rem' }}>
-            Kategori ini belum memiliki cukup data tokoh untuk dimainkan. Pilih kategori lain atau kembali ke beranda.
+      <div className="container game-empty-page">
+        <div className="glass-panel game-empty-card">
+          <Trophy size={28} />
+          <h2>Pertanyaan belum tersedia</h2>
+          <p>
+            Kategori ini belum memiliki cukup data tokoh untuk dimainkan.
           </p>
-          <button onClick={onLeaveGame} className="btn btn-primary">Kembali</button>
+          <button onClick={onLeaveGame} className="btn btn-primary">
+            Kembali
+          </button>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="container" style={{
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '1.25rem',
-      maxWidth: '1050px',
-      padding: '1.25rem 1rem'
-    }}>
-      {/* Top Header Row: Scoreboard & Exit */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', width: '100%' }}>
-        <div style={{ flex: 1 }}>
+    <div className="container game-page">
+      <div className="game-topbar">
+        <div className="game-score-area">
           <ScoreBoard
-            score={isMultiplayer ? (room?.players?.[playerId]?.score || 0) : soloScore}
+            score={
+              isMultiplayer
+                ? (room?.players?.[playerId]?.score || 0)
+                : (Number(accumulatedScore) || 0) + soloScore
+            }
             currentRound={currentRoundIndex + 1}
             totalRounds={questions.length}
             categoryName={categoryName}
@@ -276,45 +374,35 @@ export default function Game({
 
         <button
           onClick={onLeaveGame}
-          className="btn btn-secondary"
-          style={{ padding: '0.65rem 1rem', fontSize: '0.85rem' }}
+          className="btn btn-secondary game-exit-button"
           title="Keluar dari permainan"
         >
-          <LogOut size={16} />
-          <span className="hide-mobile">Keluar</span>
+          <LogOut size={15} />
+          <span>Keluar</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={handleToggleSound}
+          className="btn btn-secondary btn-icon game-sound-button"
+          title={isMuted ? 'Nyalakan suara' : 'Matikan suara'}
+          aria-label={isMuted ? 'Nyalakan suara' : 'Matikan suara'}
+        >
+          {isMuted ? <VolumeX size={17} /> : <Volume2 size={17} />}
         </button>
       </div>
 
-      {/* Main Game Arena */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: isMultiplayer ? 'minmax(0, 1fr) 280px' : 'minmax(0, 1fr)',
-        gap: '1.5rem',
-        alignItems: 'start'
-      }}>
-        {/* Game Arena Center Card */}
-        <div className="glass-panel" style={{
-          padding: '1.5rem',
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '1.25rem',
-          borderRadius: 'var(--radius-xl)'
-        }}>
-          {/* Timer Bar */}
-          <Timer
-            remainingTime={remainingTime}
-            totalDuration={roundDuration}
-          />
+      <div className="game-arena-layout">
+        <div className="glass-panel game-main-card">
+          <div className="game-timer-area">
+            <Timer
+              remainingTime={remainingTime}
+              totalDuration={roundDuration}
+            />
+          </div>
 
-          {/* Center Content: Blur Image & Hints Grid */}
-          <div style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-            gap: '1.5rem',
-            alignItems: 'center'
-          }}>
-            {/* Left: Blur Photo Display */}
-            <div>
+          <div className="game-image-hints">
+            <div className="game-image-column">
               <BlurImage
                 src={currentPerson?.imageUrl}
                 alt={currentPerson?.name}
@@ -325,92 +413,79 @@ export default function Game({
               />
             </div>
 
-            {/* Right: Hints Panel */}
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-              <HintPanel
-                hints={currentPerson?.hints || []}
-                nationality={currentPerson?.nationality}
-                profession={currentPerson?.profession}
-                activeHintCount={activeHintCount}
-                elapsedTime={elapsedTime}
-                isRevealed={isRevealed}
-              />
+            <div className="game-hints-column">
+            <HintPanel
+              hints={currentPerson?.hints || []}
+              nationality={currentPerson?.nationality}
+              profession={currentPerson?.profession}
+              activeHintCount={effectiveHintCount}
+              elapsedTime={elapsedTime}
+              roundDuration={roundDuration}
+              isRevealed={isRevealed}
+            />
             </div>
           </div>
 
-          {/* Reveal Information Banner (When round completed/surrendered) */}
+          <div className="game-mascot-area">
+            <MascotGuide
+              expression={mascotExpression}
+              message={mascotMessage}
+              celebrate={enableConfetti && Boolean(feedback?.isCorrect)}
+            />
+          </div>
+
           {isRevealed && currentPerson && (
-            <div style={{
-              padding: '1.25rem',
-              borderRadius: 'var(--radius-md)',
-              background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(6, 182, 212, 0.15))',
-              border: '1px solid var(--accent-emerald)',
-              display: 'flex',
-              flexWrap: 'wrap',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: '1rem',
-              animation: 'fadeIn 0.35s ease-out'
-            }}>
-              <div>
-                <span style={{
-                  fontSize: '0.75rem',
-                  textTransform: 'uppercase',
-                  fontWeight: 800,
-                  color: 'var(--accent-emerald)',
-                  letterSpacing: '0.08em'
-                }}>
-                  Identitas Tokoh Terungkap:
+            <div className="game-reveal-banner">
+              <div className="game-reveal-info">
+                <span className="game-reveal-label">
+                  IDENTITAS TOKOH TERUNGKAP
                 </span>
-                <h3 style={{
-                  fontSize: '1.5rem',
-                  fontWeight: 900,
-                  color: '#ffffff',
-                  marginBottom: '0.2rem'
-                }}>
-                  {currentPerson.name}
-                </h3>
-                <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>
-                  {currentPerson.profession} • {currentPerson.nationality}
+                <h3>{currentPerson.name}</h3>
+                <p>
+                  {currentPerson.profession}
+                  {' • '}
+                  {currentPerson.nationality}
                 </p>
               </div>
 
-              {/* Next Round Button */}
               {(!isMultiplayer || isHost) && (
                 <button
                   onClick={handleNextRound}
-                  className="btn btn-primary"
-                  style={{ padding: '0.85rem 1.75rem', fontSize: '1rem' }}
+                  className="btn btn-primary game-next-button"
                 >
-                  <span>{isLastRound ? 'Lihat Hasil Akhir' : 'Ronde Berikutnya'}</span>
-                  <ArrowRight size={18} />
+                  <span>
+                    {isLastRound
+                      ? (mode === 'story' ? 'Selesaikan Zaman' : 'Lihat Hasil')
+                      : 'Ronde Berikutnya'}
+                  </span>
+                  <ArrowRight size={16} />
                 </button>
               )}
 
               {isMultiplayer && !isHost && (
-                <div style={{ fontSize: '0.85rem', color: 'var(--accent-cyan-light)', fontStyle: 'italic' }}>
+                <div className="game-waiting-message">
                   Menunggu host melanjutkan ke ronde berikutnya...
                 </div>
               )}
             </div>
           )}
 
-          {/* Answer Input Field (Active while not revealed) */}
           {!isRevealed && (
-            <AnswerInput
-              onSubmitAnswer={handleSubmitAnswer}
-              onGiveUp={!isMultiplayer ? handleGiveUp : null}
-              isAnswered={isAnswered}
-              isRevealed={isRevealed}
-              feedback={feedback}
-              placeholder="Ketik nama tokoh di sini..."
-            />
+            <div className="game-answer-area">
+              <AnswerInput
+                onSubmitAnswer={handleSubmitAnswer}
+                onGiveUp={!isMultiplayer ? handleGiveUp : null}
+                isAnswered={isAnswered}
+                isRevealed={isRevealed}
+                feedback={feedback}
+                placeholder="Ketik nama tokoh di sini..."
+              />
+            </div>
           )}
         </div>
 
-        {/* Right Sidebar: Real-time Leaderboard for Multiplayer */}
         {isMultiplayer && (
-          <div className="glass-panel" style={{ padding: '1.25rem', borderRadius: 'var(--radius-lg)' }}>
+          <div className="glass-panel game-leaderboard">
             <Leaderboard
               players={room?.players || {}}
               currentPlayerId={playerId}
