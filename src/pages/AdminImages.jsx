@@ -48,6 +48,17 @@ export default function AdminImages({ onNavigate }) {
   const [cloudReady, setCloudReady] = useState(false);
   const [cloudBusy, setCloudBusy] = useState(false);
   const [drafts, setDrafts] = useState(() => { try { return JSON.parse(localStorage.getItem('guesswho_people_overrides') || '{}'); } catch { return {}; } });
+  const [newPerson, setNewPerson] = useState({ name: '', category: 'other', nationality: '', profession: '', imageUrl: '', hints: '', acceptedAnswers: '' });
+  const [customPeople, setCustomPeople] = useState(() => { try { return JSON.parse(localStorage.getItem('guesswho_custom_people') || '[]'); } catch { return []; } });
+  const [addBusy, setAddBusy] = useState(false);
+  const addPerson = async (event) => {
+    event.preventDefault();
+    if (!newPerson.name.trim()) return;
+    const person = { id: `custom_${Date.now()}`, name: newPerson.name.trim(), category: newPerson.category, nationality: newPerson.nationality.trim() || 'Tidak diketahui', profession: newPerson.profession.trim() || 'Tokoh publik', wikiTitle: newPerson.name.trim().replace(/\s+/g, '_'), imageUrl: newPerson.imageUrl.trim(), imageSource: 'URL admin', hints: lineArray(newPerson.hints), acceptedAnswers: lineArray(newPerson.acceptedAnswers || newPerson.name) };
+    if (person.hints.length !== 3) { setSavedMessage('Isi tepat 3 petunjuk, satu per baris.'); return; }
+    const next = [...customPeople, person]; setAddBusy(true);
+    try { if (!db) throw new Error('Firebase Database belum terkonfigurasi.'); await set(ref(db, 'adminOverrides/customPeople'), next); setCustomPeople(next); localStorage.setItem('guesswho_custom_people', JSON.stringify(next)); setRevision(v => v + 1); setNewPerson({ name: '', category: 'other', nationality: '', profession: '', imageUrl: '', hints: '', acceptedAnswers: '' }); setSavedMessage('Tokoh baru berhasil disimpan ke Firebase.'); } catch (error) { setSavedMessage(`Gagal menambah tokoh: ${error.message}`); } finally { setAddBusy(false); }
+  };
 
   useEffect(() => {
     if (!db || !isAdmin) return undefined;
@@ -60,6 +71,8 @@ export default function AdminImages({ onNavigate }) {
       setRevision(v => v + 1); setCloudReady(true);
     }, (error) => { setSavedMessage(`Gagal membaca override Firebase: ${error.message}`); setCloudReady(true); });
   }, [isAdmin]);
+
+  useEffect(() => { if (!db || !isAdmin) return undefined; return onValue(ref(db, 'adminOverrides/customPeople'), snapshot => { const value = snapshot.val(); const list = Array.isArray(value) ? value : (value && typeof value === 'object' ? Object.values(value) : []); setCustomPeople(list); localStorage.setItem('guesswho_custom_people', JSON.stringify(list)); setRevision(v => v + 1); }); }, [isAdmin]);
 
   const updateDraft = (id, field, value) => setDrafts(prev => ({ ...prev, [id]: { ...(prev[id] || {}), [field]: value } }));
   // Keep textarea content as raw text while typing. Filtering blank lines on every keystroke
@@ -139,6 +152,19 @@ export default function AdminImages({ onNavigate }) {
       <button className="btn btn-primary" onClick={save} disabled={cloudBusy || !cloudReady}><Save size={16}/>{cloudBusy ? 'Menyimpan...' : 'Simpan semua'}</button><button className="btn btn-secondary" onClick={exportFiles}><Download size={16}/> Export people.js + people_new.js</button>
     </div>
     {savedMessage && <p>{savedMessage}</p>}
+    <form className="admin-add-form glass-panel" onSubmit={addPerson}>
+      <div className="admin-add-heading"><h2>Tambah Tokoh</h2><p>Data baru langsung disimpan ke Firebase dan tersedia di Solo maupun Multiplayer.</p></div>
+      <div className="admin-add-grid">
+        <label>Nama tokoh<input value={newPerson.name} onChange={e=>setNewPerson(v=>({...v,name:e.target.value}))} placeholder="Contoh: Taylor Swift" required /></label>
+        <label>Kategori<select value={newPerson.category} onChange={e=>setNewPerson(v=>({...v,category:e.target.value}))}><option value="leader">Presiden, Politikus & Pemimpin Negara</option><option value="singer">Penyanyi & Musisi</option><option value="actor">Aktor & Aktris</option><option value="athlete">Atlet & Olahragawan</option><option value="creator">Content Creator & Influencer</option><option value="history">Tokoh Sejarah, Ilmuwan & Penemu</option><option value="other">Tokoh Terkenal Lainnya</option></select></label>
+        <label>Negara<input value={newPerson.nationality} onChange={e=>setNewPerson(v=>({...v,nationality:e.target.value}))} placeholder="Negara" /></label>
+        <label>Profesi / dikenal sebagai<input value={newPerson.profession} onChange={e=>setNewPerson(v=>({...v,profession:e.target.value}))} placeholder="Penyanyi, aktor, atlet..." /></label>
+        <label className="admin-add-wide">URL foto langsung<input type="url" value={newPerson.imageUrl} onChange={e=>setNewPerson(v=>({...v,imageUrl:e.target.value}))} placeholder="https://..." /></label>
+        <label>3 petunjuk (satu per baris)<textarea rows="4" value={newPerson.hints} onChange={e=>setNewPerson(v=>({...v,hints:e.target.value}))} placeholder="Petunjuk sulit\nPetunjuk sedang\nPetunjuk mudah" required /></label>
+        <label>Jawaban alternatif (satu per baris)<textarea rows="4" value={newPerson.acceptedAnswers} onChange={e=>setNewPerson(v=>({...v,acceptedAnswers:e.target.value}))} placeholder="Nama panggilan\nNama lain" /></label>
+      </div>
+      <button className="btn btn-primary admin-add-submit" type="submit" disabled={addBusy || !cloudReady}><Save size={16}/>{addBusy ? 'Menyimpan...' : 'Tambahkan ke Firebase'}</button>
+    </form>
     <div className="admin-image-grid">
       {shown.map(p => { const url = urls[p.id] ?? p.imageUrl ?? ''; const handleAdminImageError = async () => {
         setLoaded(s=>({...s,[p.id]:false}));

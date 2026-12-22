@@ -80,7 +80,7 @@ export const newPeople = [
       "Tokoh Nahdlatul Ulama yang dikenal sebagai Gus Dur.",
       "Profesi atau kiprah utamanya adalah presiden ri ke-4."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdurrahman_Wahid.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/President_Abdurrahman_Wahid_-_Indonesia.jpg/960px-President_Abdurrahman_Wahid_-_Indonesia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Abdurrahman Wahid",
@@ -169,7 +169,7 @@ export const newPeople = [
       "Menulis karya politik berjudul Madilog.",
       "Profesi atau kiprah utamanya adalah pemikir dan pejuang kemerdekaan."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tan_Malaka.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/TanMalaka_DariPendjara_ed3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tan Malaka"
@@ -276,7 +276,7 @@ export const newPeople = [
       "Pernah memimpin Provinsi Jawa Tengah selama dua periode.",
       "Profesi atau kiprah utamanya adalah politikus dan mantan gubernur jawa tengah."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ganjar_Pranowo.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ganjar_Pranowo_Candidate_for_Indonesia%27s_President_in_2024.jpg/960px-Ganjar_Pranowo_Candidate_for_Indonesia%27s_President_in_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ganjar Pranowo",
@@ -344,7 +344,7 @@ export const newPeople = [
       "Memimpin Malaysia dalam dua periode yang terpisah.",
       "Profesi atau kiprah utamanya adalah perdana menteri malaysia."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahathir_Mohamad.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mahathir_Mohamad_13112018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mahathir Mohamad",
@@ -434,7 +434,7 @@ export const newPeople = [
       "Pemimpin monarki Inggris dengan masa pemerintahan lebih dari 70 tahun.",
       "Profesi atau kiprah utamanya adalah ratu britania raya."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratu_Elizabeth_II.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/34/12/63/3412636cebde1aa79ae647b76b491f4c.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ratu Elizabeth II",
@@ -568,7 +568,7 @@ export const newPeople = [
       "Memimpin Amerika Serikat selama sebagian besar Perang Dunia II.",
       "Profesi atau kiprah utamanya adalah presiden as ke-32."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin_D_Roosevelt.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/960px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Franklin D. Roosevelt",
@@ -702,7 +702,7 @@ export const newPeople = [
       "Telah menjadi figur utama politik Rusia sejak akhir 1990-an.",
       "Profesi atau kiprah utamanya adalah presiden rusia."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Putin.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/d2/7e/5e/d27e5e0dc52d1262e4af21329e6cc40f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Vladimir Putin",
@@ -747,7 +747,7 @@ export const newPeople = [
       "Sebelum menjadi presiden, ia dikenal sebagai aktor dan komedian.",
       "Profesi atau kiprah utamanya adalah presiden ukraina."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Volodymyr_Zelenskyy.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/27/cd/31/27cd31f3aefd6eeb3ff58d04f77dbec6.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Volodymyr Zelenskyy",
@@ -770,7 +770,7 @@ export const newPeople = [
       "Menjadi pemimpin tertinggi Partai Komunis Tiongkok pada 2012.",
       "Profesi atau kiprah utamanya adalah presiden tiongkok."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Xi_Jinping.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg/960px-Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Xi Jinping",
@@ -879,7 +879,7 @@ export const newPeople = [
       "Perempuan pertama yang menjabat sebagai perdana menteri India.",
       "Profesi atau kiprah utamanya adalah perdana menteri india."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Indira_Gandhi.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/5f/3e/f0/5f3ef09ef9f8583edd196a745a067220.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Indira Gandhi"
@@ -963,7 +963,7 @@ export const newPeople = [
       "Perempuan pertama yang menjabat Wakil Presiden Amerika Serikat.",
       "Profesi atau kiprah utamanya adalah wakil presiden as ke-49."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamala_Harris.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/12/db/76/12db76cef37d4298197361747ff60678.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kamala Harris"
@@ -984,7 +984,7 @@ export const newPeople = [
       "Berperan dalam pembebasan Nelson Mandela dan transisi demokrasi.",
       "Profesi atau kiprah utamanya adalah presiden terakhir era apartheid."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F_W_de_Klerk.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/F.W._de_Klerk_wait_to_speak_in_Philadelphia%2C_Pennsylvania_LCCN2011634246_%28cropped%29.tif/lossy-page1-330px-F.W._de_Klerk_wait_to_speak_in_Philadelphia%2C_Pennsylvania_LCCN2011634246_%28cropped%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "F. W. de Klerk",
@@ -1005,7 +1005,7 @@ export const newPeople = [
       "Perempuan pertama yang terpilih sebagai kepala negara di Afrika.",
       "Profesi atau kiprah utamanya adalah presiden liberia."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ellen_Johnson_Sirleaf.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ellen_Johnson-Sirleaf_%282022%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ellen Johnson Sirleaf"
@@ -1046,7 +1046,7 @@ export const newPeople = [
       "Paus pertama dari Amerika Latin.",
       "Profesi atau kiprah utamanya adalah paus gereja katolik."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paus_Fransiskus.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/68/a2/93/68a293774ac39289eed329711878b4a2.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Paus Fransiskus",
@@ -1068,7 +1068,7 @@ export const newPeople = [
       "Pernah menjadi wali kota Istanbul sebelum memimpin Turki.",
       "Profesi atau kiprah utamanya adalah presiden turki."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Recep_Tayyip_Erdo_an.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg/960px-Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Recep Tayyip Erdoğan",
@@ -1112,7 +1112,7 @@ export const newPeople = [
       "Dikenal lewat lagu Thank U, Next dan 7 Rings.",
       "Profesi atau kiprah utamanya adalah penyanyi pop."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ariana_Grande.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/f0/dd/42/f0dd42606962f0000fea3f0990280c7d.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ariana Grande",
@@ -1134,7 +1134,7 @@ export const newPeople = [
       "Merilis lagu populer Shape of You dan Perfect.",
       "Profesi atau kiprah utamanya adalah penyanyi dan penulis lagu."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed_Sheeran.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/ca/16/ac/ca16ac1cbd45840c6e1af4cf14f96b49.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ed Sheeran",
@@ -1157,7 +1157,7 @@ export const newPeople = [
       "Mantan anggota Destiny's Child yang merilis album Lemonade.",
       "Profesi atau kiprah utamanya adalah penyanyi dan performer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beyonc.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/94/15/18/941518be8459035d67d131e5d0a59161.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Beyoncé",
@@ -1180,7 +1180,7 @@ export const newPeople = [
       "Menyanyikan Umbrella dan mendirikan Fenty Beauty.",
       "Profesi atau kiprah utamanya adalah penyanyi dan pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rihanna.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/70/64/eb/7064eb92f12c225c0047eaf923b53601.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Rihanna",
@@ -1201,7 +1201,7 @@ export const newPeople = [
       "Dikenal lewat lagu Someone Like You dan Hello.",
       "Profesi atau kiprah utamanya adalah penyanyi soul dan pop."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adele.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/da/41/0d/da410dbf0168fe869406c0646a8fd73e.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Adele"
@@ -1222,7 +1222,7 @@ export const newPeople = [
       "Membawakan Uptown Funk dan Just the Way You Are.",
       "Profesi atau kiprah utamanya adalah penyanyi dan produser musik."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruno_Mars.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/04/35/70/0435709782c7bf7b6c0d5cbfa726836f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Bruno Mars",
@@ -1244,7 +1244,7 @@ export const newPeople = [
       "Ditemukan melalui video YouTube dan terkenal lewat Baby.",
       "Profesi atau kiprah utamanya adalah penyanyi pop."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Justin_Bieber.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/0a/da/01/0ada0192721ca1c25dc365b4c50ca963.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Justin Bieber",
@@ -1265,7 +1265,7 @@ export const newPeople = [
       "Melejit lewat lagu Bad Guy dan album When We All Fall Asleep, Where Do We Go?",
       "Profesi atau kiprah utamanya adalah penyanyi dan penulis lagu."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Billie_Eilish.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/bc/ff/d5/bcffd5480f59d4a5d8051ce3c69c6306.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Billie Eilish"
@@ -1285,7 +1285,7 @@ export const newPeople = [
       "Membawakan New Rules dan Levitating.",
       "Profesi atau kiprah utamanya adalah penyanyi pop."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dua_Lipa.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/0b/99/a1/0b99a163a62f11aa88d3cdb801ec5250.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Dua Lipa"
@@ -1306,7 +1306,7 @@ export const newPeople = [
       "Nama panggungnya dikenal lewat lagu Blinding Lights.",
       "Profesi atau kiprah utamanya adalah penyanyi dan produser musik."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Weeknd.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/33/37/6b/33376b9b5faab489d091e1ed56f71f33.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "The Weeknd",
@@ -1328,7 +1328,7 @@ export const newPeople = [
       "Membawakan Bad Romance dan Shallow.",
       "Profesi atau kiprah utamanya adalah penyanyi dan aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady_Gaga.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/5e/0c/56/5e0c567c5645714282ab068bacfde9af.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Lady Gaga",
@@ -1349,7 +1349,7 @@ export const newPeople = [
       "Dikenal lewat Firework dan Roar.",
       "Profesi atau kiprah utamanya adalah penyanyi pop."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katy_Perry.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/e3/f6/d1/e3f6d15acdc3bc5edac1af06b90cd89a.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Katy Perry"
@@ -1369,7 +1369,7 @@ export const newPeople = [
       "Membawakan Hips Don't Lie dan Waka Waka.",
       "Profesi atau kiprah utamanya adalah penyanyi dan penari."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakira.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/58/b9/f8/58b9f84d12deaceb6dfaaa02d9294697.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Shakira"
@@ -1389,7 +1389,7 @@ export const newPeople = [
       "Dijuluki Queen of Pop dan merilis Like a Prayer.",
       "Profesi atau kiprah utamanya adalah penyanyi dan entertainer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madonna.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/30/d5/42/30d54272ca2ce4dedfec0c43a32ea81f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Madonna"
@@ -1409,7 +1409,7 @@ export const newPeople = [
       "Membawakan Rocket Man dan Your Song.",
       "Profesi atau kiprah utamanya adalah penyanyi dan pianis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elton_John.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/a2/11/d1/a211d16893bb8bbdc0dc651618cac084.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Elton John"
@@ -1429,7 +1429,7 @@ export const newPeople = [
       "Menciptakan persona panggung Ziggy Stardust.",
       "Profesi atau kiprah utamanya adalah penyanyi dan musisi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Bowie.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/73/e0/bb/73e0bb993303926192f7e15c86f31ed4.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "David Bowie"
@@ -1450,7 +1450,7 @@ export const newPeople = [
       "Dijuluki King of Rock and Roll.",
       "Profesi atau kiprah utamanya adalah penyanyi dan aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis_Presley.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/46/d3/ca/46d3caa849f49fd88a18688ca0117669.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Elvis Presley",
@@ -1471,7 +1471,7 @@ export const newPeople = [
       "Mempopulerkan musik reggae lewat lagu One Love dan No Woman, No Cry.",
       "Profesi atau kiprah utamanya adalah musisi reggae."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob_Marley.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bob_Marley_circa_1976_%28cropped%29.jpg/960px-Bob_Marley_circa_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Bob Marley"
@@ -1491,7 +1491,7 @@ export const newPeople = [
       "Menulis Imagine dan menjadi anggota pendiri The Beatles.",
       "Profesi atau kiprah utamanya adalah musisi dan anggota the beatles."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Lennon.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/99/de/f8/99def86430827767e94d920d148ca6a6.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "John Lennon"
@@ -1511,7 +1511,7 @@ export const newPeople = [
       "Menulis banyak lagu The Beatles bersama John Lennon.",
       "Profesi atau kiprah utamanya adalah musisi dan anggota the beatles."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_McCartney.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/9c/0f/93/9c0f932635268e68eab665c835d95e1b.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Paul McCartney"
@@ -1531,7 +1531,7 @@ export const newPeople = [
       "Gitaris The Beatles yang menulis lagu Here Comes the Sun.",
       "Profesi atau kiprah utamanya adalah gitaris the beatles."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Harrison.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/ee/7d/c7/ee7dc745a5304c827431921e7eede4d0.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "George Harrison"
@@ -1551,7 +1551,7 @@ export const newPeople = [
       "Drummer The Beatles yang kemudian berkarier solo.",
       "Profesi atau kiprah utamanya adalah drummer the beatles."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ringo_Starr.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/dd/1a/89/dd1a892baeec0f7fd0ec16098bc61828.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ringo Starr"
@@ -1571,7 +1571,7 @@ export const newPeople = [
       "Vokalis Guns N' Roses dalam lagu Sweet Child o' Mine.",
       "Profesi atau kiprah utamanya adalah vokalis guns n' roses."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Axl_Rose.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/c9/c5/5b/c9c55bb80ea8c9a2c7e4aacb8c961a15.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Axl Rose"
@@ -1591,7 +1591,7 @@ export const newPeople = [
       "Ikon grunge dan vokalis Nirvana dalam lagu Smells Like Teen Spirit.",
       "Profesi atau kiprah utamanya adalah vokalis nirvana."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kurt_Cobain.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/e1/96/64/e19664c47fa8c1467a11f4029ffd8dc4.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kurt Cobain"
@@ -1611,7 +1611,7 @@ export const newPeople = [
       "Vokalis Coldplay yang membawakan Fix You dan Viva la Vida.",
       "Profesi atau kiprah utamanya adalah vokalis coldplay."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Martin.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/d0/22/bf/d022bfb6057bd8b181d814c5df90c5c0.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Chris Martin"
@@ -1632,7 +1632,7 @@ export const newPeople = [
       "Vokalis band U2 dan aktivis kemanusiaan.",
       "Profesi atau kiprah utamanya adalah vokalis u2."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bono.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/b8/27/08/b827080579d301a503eafd47bdeb02b7.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Bono",
@@ -1654,7 +1654,7 @@ export const newPeople = [
       "Mantan vokalis The Police yang menyanyikan Englishman in New York.",
       "Profesi atau kiprah utamanya adalah penyanyi dan bassis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sting.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/4a/52/55/4a52556105699a58fc2c673de72d6122.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Sting",
@@ -1675,7 +1675,7 @@ export const newPeople = [
       "Mantan anggota Genesis yang terkenal lewat In the Air Tonight.",
       "Profesi atau kiprah utamanya adalah penyanyi dan drummer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phil_Collins.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/80/4a/29/804a295da49bc24e63d1910cb884a8b0.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Phil Collins"
@@ -1695,7 +1695,7 @@ export const newPeople = [
       "Musisi tunanetra yang membawakan Isn't She Lovely.",
       "Profesi atau kiprah utamanya adalah penyanyi dan multi-instrumentalis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stevie_Wonder.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/04/9d/38/049d3822e79b5ca032f1775ffd8712ec.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Stevie Wonder"
@@ -1715,7 +1715,7 @@ export const newPeople = [
       "Dikenal lewat vokal kuat dalam I Will Always Love You.",
       "Profesi atau kiprah utamanya adalah penyanyi dan aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitney_Houston.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/cc/9f/32/cc9f32943270df0870cf3f91a7cb33c6.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Whitney Houston"
@@ -1735,7 +1735,7 @@ export const newPeople = [
       "Terkenal dengan kemampuan vokal dan lagu All I Want for Christmas Is You.",
       "Profesi atau kiprah utamanya adalah penyanyi dan penulis lagu."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariah_Carey.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/b9/1f/b5/b91fb5fe819b20a4ae7f21742732f112.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mariah Carey"
@@ -1755,7 +1755,7 @@ export const newPeople = [
       "Membawakan My Heart Will Go On untuk film Titanic.",
       "Profesi atau kiprah utamanya adalah penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Celine_Dion.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/a1/dd/6d/a1dd6d8c24cd83ac2edb22bb98cd835d.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Celine Dion"
@@ -1775,7 +1775,7 @@ export const newPeople = [
       "Dikenal lewat Chandelier dan sering tampil dengan wig yang menutupi wajah.",
       "Profesi atau kiprah utamanya adalah penyanyi dan penulis lagu."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sia.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/3f/49/7c/3f497cf4521f17efe9162c5f44f3efd8.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Sia"
@@ -1795,7 +1795,7 @@ export const newPeople = [
       "Dikenal lewat Video Games dan Summertime Sadness.",
       "Profesi atau kiprah utamanya adalah penyanyi dan penulis lagu."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lana_Del_Rey.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/e8/39/c8/e839c81b63b6d3606d6222429d43a560.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Lana Del Rey"
@@ -1815,7 +1815,7 @@ export const newPeople = [
       "Melejit lewat lagu Drivers License dan album Sour.",
       "Profesi atau kiprah utamanya adalah penyanyi dan aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Olivia_Rodrigo.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/31/db/00/31db004ad784851507111dd6b88c4ffd.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Olivia Rodrigo"
@@ -1835,7 +1835,7 @@ export const newPeople = [
       "Membawakan Espresso dan Please Please Please.",
       "Profesi atau kiprah utamanya adalah penyanyi dan aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sabrina_Carpenter.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/5b/cc/fa/5bccfa6db3a4ac97d06be7ab3dd65ccf.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Sabrina Carpenter"
@@ -1855,7 +1855,7 @@ export const newPeople = [
       "Mantan anggota One Direction yang merilis As It Was.",
       "Profesi atau kiprah utamanya adalah penyanyi dan aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Styles.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/85/21/77/852177a6ec5ecfc9dec7bc7af351e5fa.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Harry Styles"
@@ -1876,7 +1876,7 @@ export const newPeople = [
       "Mantan anggota One Direction yang merilis Pillowtalk.",
       "Profesi atau kiprah utamanya adalah penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zayn_Malik.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/da/73/ba/da73ba2254ccfbeae19281604d6c0726.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Zayn Malik",
@@ -1897,7 +1897,7 @@ export const newPeople = [
       "Mantan anggota One Direction yang merilis Slow Hands.",
       "Profesi atau kiprah utamanya adalah penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Niall_Horan.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/44/01/c4/4401c475c93b8d34bb8e4915df082879.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Niall Horan"
@@ -1917,7 +1917,7 @@ export const newPeople = [
       "Mantan anggota One Direction yang merilis Walls.",
       "Profesi atau kiprah utamanya adalah penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Tomlinson.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/3f/18/07/3f18072ef49785ead810917bf738a300.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Louis Tomlinson"
@@ -1938,7 +1938,7 @@ export const newPeople = [
       "Anggota termuda BTS yang merilis Seven.",
       "Profesi atau kiprah utamanya adalah penyanyi dan anggota bts."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jungkook.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png/960px-Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jungkook",
@@ -1960,7 +1960,7 @@ export const newPeople = [
       "Anggota BTS yang merilis lagu solo Like Crazy.",
       "Profesi atau kiprah utamanya adalah penyanyi dan anggota bts."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jimin.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jimin_on_the_way_to_SBS_Radio%2C_31_March_2023_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jimin",
@@ -1982,7 +1982,7 @@ export const newPeople = [
       "Anggota BTS yang merilis album solo Layover.",
       "Profesi atau kiprah utamanya adalah penyanyi dan anggota bts."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/V.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/81/c4/1e/81c41ea0dd69ca8864426a19cb0dee4f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "V",
@@ -2004,7 +2004,7 @@ export const newPeople = [
       "Pemimpin BTS yang juga dikenal sebagai penulis lirik.",
       "Profesi atau kiprah utamanya adalah rapper dan pemimpin bts."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RM.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/31/c5/3f/31c53ff99e0a7a6cf57ad76743dc836f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "RM",
@@ -2026,7 +2026,7 @@ export const newPeople = [
       "Penyanyi Korea yang membawakan Good Day dan Blueming.",
       "Profesi atau kiprah utamanya adalah penyanyi dan aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IU.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/da/9a/b0/da9ab061a0137cc1c866cbceb737095c.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "IU",
@@ -2048,7 +2048,7 @@ export const newPeople = [
       "Ikon K-pop dan pemimpin grup BIGBANG.",
       "Profesi atau kiprah utamanya adalah rapper dan anggota bigbang."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/G_Dragon.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/e1/83/2b/e1832bfcb1d944f152b8f03eea8be9c9.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "G-Dragon",
@@ -2070,7 +2070,7 @@ export const newPeople = [
       "Penyanyi Indonesia yang berkolaborasi dengan musisi internasional.",
       "Profesi atau kiprah utamanya adalah penyanyi dan aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnez_Mo.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/bd/e5/c5/bde5c539036ba2acb3f5ea8b93fd22d3.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Agnez Mo",
@@ -2092,7 +2092,7 @@ export const newPeople = [
       "Dikenal lewat lagu Monokrom dan Hati-Hati di Jalan.",
       "Profesi atau kiprah utamanya adalah penyanyi dan penulis lagu."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tulus.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/0b/32/60/0b326001cd4366ac3a5336deb5d0651b.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tulus",
@@ -2113,7 +2113,7 @@ export const newPeople = [
       "Musisi lulusan Royal College of Music yang membawakan Tetap Dalam Jiwa.",
       "Profesi atau kiprah utamanya adalah penyanyi dan komposer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isyana_Sarasvati.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/94/33/ff/9433fffe18846cd57f96b80119fb652a.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Isyana Sarasvati"
@@ -2133,7 +2133,7 @@ export const newPeople = [
       "Gitaris grup Gigi yang dikenal dengan karya instrumental.",
       "Profesi atau kiprah utamanya adalah gitaris dan komponis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dewa_Budjana.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/92/38/66/92386644c569c1a7b91dfd133b820474.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Dewa Budjana"
@@ -2154,7 +2154,7 @@ export const newPeople = [
       "Dikenal sebagai Rangga dalam film Ada Apa dengan Cinta?",
       "Profesi atau kiprah utamanya adalah aktor film."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicholas_Saputra.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/d6/76/22/d67622ec512a3a19f54214f835a4cb36.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Nicholas Saputra",
@@ -2176,7 +2176,7 @@ export const newPeople = [
       "Memerankan Cinta dalam Ada Apa dengan Cinta?",
       "Profesi atau kiprah utamanya adalah aktris dan produser."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dian_Sastrowardoyo.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/da/4e/dd/da4edd3ba6753f2c4518d507640c8de9.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Dian Sastrowardoyo",
@@ -2197,7 +2197,7 @@ export const newPeople = [
       "Membintangi Pengabdi Setan dan Perempuan Tanah Jahanam.",
       "Profesi atau kiprah utamanya adalah aktris film."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tara_Basro.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/d1/1c/6d/d11c6df622c93931154acae00bd609bd.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tara Basro"
@@ -2238,7 +2238,7 @@ export const newPeople = [
       "Memerankan Karmen dalam Ada Apa dengan Cinta?",
       "Profesi atau kiprah utamanya adalah aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adinia_Wirasti.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Adinia_Wirasti_on_Interview_Di_Mata_Perempuan_Narasi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Adinia Wirasti",
@@ -2259,7 +2259,7 @@ export const newPeople = [
       "Membintangi film Sang Pencerah dan berbagai drama Indonesia.",
       "Profesi atau kiprah utamanya adalah aktor dan sutradara."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lukman_Sardi.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lukman_Sardi_monologue_during_2019_Indonesian_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Lukman Sardi"
@@ -2280,7 +2280,7 @@ export const newPeople = [
       "Membintangi Warkop DKI Reborn dan Buya Hamka.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vino_G_Bastian.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Vino_G._Bastian_in_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Vino G. Bastian",
@@ -2301,7 +2301,7 @@ export const newPeople = [
       "Aktris Indonesia yang dikenal sejak era sinetron 1990-an.",
       "Profesi atau kiprah utamanya adalah aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dian_Nitami.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Anjasmara%2C_Minum_Susu%2C_Rahasia_Anjasmara_Supaya_Tetap_Sehat_-_Sarah_Sechan_29_Agustus_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Dian Nitami"
@@ -2321,7 +2321,7 @@ export const newPeople = [
       "Dikenal lewat film Arisan! dan serial komedi.",
       "Profesi atau kiprah utamanya adalah aktor dan komedian."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tora_Sudiro.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/a0/6e/7e/a06e7e72fc1c93bd3c669655ee9e48ff.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tora Sudiro"
@@ -2341,7 +2341,7 @@ export const newPeople = [
       "Membintangi Dear Nathan dan Jakarta vs Everybody.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jefri_Nichol.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Jefri_Nichol_in_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jefri Nichol"
@@ -2362,7 +2362,7 @@ export const newPeople = [
       "Memerankan Dilan dalam film Dilan 1990.",
       "Profesi atau kiprah utamanya adalah aktor dan musisi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iqbaal_Ramadhan.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/53/a5/91/53a5912d81b08ef411e39e63ea66dd65.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Iqbaal Ramadhan",
@@ -2384,7 +2384,7 @@ export const newPeople = [
       "Membintangi film Danur dan serial Ganteng-Ganteng Serigala.",
       "Profesi atau kiprah utamanya adalah aktris dan produser."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prilly_Latuconsina.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/11/7f/0c/117f0c358c23a905dff62c0ddb554c71.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Prilly Latuconsina",
@@ -2405,7 +2405,7 @@ export const newPeople = [
       "Membintangi Perahu Kertas dan dikenal sebagai lulusan universitas ternama.",
       "Profesi atau kiprah utamanya adalah aktris dan penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maudy_Ayunda.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/4a/f7/c8/4af7c8a4eaa139ec995fd7c24761edc9.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Maudy Ayunda"
@@ -2425,7 +2425,7 @@ export const newPeople = [
       "Membintangi film Rudy Habibie dan serial Tira.",
       "Profesi atau kiprah utamanya adalah aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chelsea_Islan.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/3f/2a/57/3f2a577f6b6bc7e301e0f4382ce8fed5.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Chelsea Islan"
@@ -2446,7 +2446,7 @@ export const newPeople = [
       "Membintangi film Habibie & Ainun.",
       "Profesi atau kiprah utamanya adalah aktris dan penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bunga_Citra_Lestari.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/4a/00/6b/4a006b4c8f59799019c4baaebdcbf91c.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Bunga Citra Lestari",
@@ -2467,7 +2467,7 @@ export const newPeople = [
       "Membintangi The Raid dan film Fast & Furious 6.",
       "Profesi atau kiprah utamanya adalah aktor dan atlet bela diri."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Taslim.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Joe_Taslim_at_the_2025_Toronto_International_Film_Festival.jpg/960px-Joe_Taslim_at_the_2025_Toronto_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Joe Taslim"
@@ -2487,7 +2487,7 @@ export const newPeople = [
       "Dikenal lewat film The Raid dan Merantau.",
       "Profesi atau kiprah utamanya adalah aktor dan koreografer laga."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iko_Uwais.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Iko_Uwais_2016.jpg/960px-Iko_Uwais_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Iko Uwais"
@@ -2507,7 +2507,7 @@ export const newPeople = [
       "Memerankan Mad Dog dalam film The Raid.",
       "Profesi atau kiprah utamanya adalah aktor dan koreografer laga."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yayan_Ruhian.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Yayan_Ruhian_at_the_2025_Toronto_International_Film_Festival._02.jpg/960px-Yayan_Ruhian_at_the_2025_Toronto_International_Film_Festival._02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Yayan Ruhian"
@@ -2527,7 +2527,7 @@ export const newPeople = [
       "Memerankan ibu dalam film Pengabdi Setan.",
       "Profesi atau kiprah utamanya adalah aktris dan penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayu_Laksmi.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/55/fb/e1/55fbe1f0ef32d3448a31441e0f1bb2f4.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ayu Laksmi"
@@ -2548,7 +2548,7 @@ export const newPeople = [
       "Memerankan Tony Stark atau Iron Man dalam Marvel Cinematic Universe.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Downey_Jr.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/20/74/18/2074185b888f56884f0224c4895bf884.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Robert Downey Jr.",
@@ -2569,7 +2569,7 @@ export const newPeople = [
       "Memerankan Steve Rogers atau Captain America.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Evans.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/7b/7a/65/7b7a6512573be74b5e4ae53b003900d2.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Chris Evans"
@@ -2589,7 +2589,7 @@ export const newPeople = [
       "Memerankan Thor dalam Marvel Cinematic Universe.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Hemsworth.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/85/0c/12/850c12a84f899db20a3fadec58bb4083.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Chris Hemsworth"
@@ -2609,7 +2609,7 @@ export const newPeople = [
       "Memerankan Natasha Romanoff atau Black Widow.",
       "Profesi atau kiprah utamanya adalah aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlett_Johansson.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/0c/26/95/0c26952a438b170c71d5e00af9e40a9a.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Scarlett Johansson"
@@ -2629,7 +2629,7 @@ export const newPeople = [
       "Memerankan Bruce Banner atau Hulk.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Ruffalo.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/4e/f5/07/4ef5077a6ad7f8ecdb2382c66dfd0db0.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mark Ruffalo"
@@ -2649,7 +2649,7 @@ export const newPeople = [
       "Memerankan Loki dalam Marvel Cinematic Universe.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Hiddleston.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/35/35/aa/3535aaba588bb976a5dd238f1da19bbc.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tom Hiddleston"
@@ -2669,7 +2669,7 @@ export const newPeople = [
       "Memerankan Doctor Strange dan Sherlock Holmes.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedict_Cumberbatch.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/10/7c/ea/107cea1fcc5b1b60689f5a761e55766f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Benedict Cumberbatch"
@@ -2689,7 +2689,7 @@ export const newPeople = [
       "Memerankan Batman dan Edward Cullen dalam Twilight.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Pattinson.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/fe/33/7f/fe337f6944ecb7044d339b00f26ee942.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Robert Pattinson"
@@ -2709,7 +2709,7 @@ export const newPeople = [
       "Memerankan Bella Swan dalam serial film Twilight.",
       "Profesi atau kiprah utamanya adalah aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kristen_Stewart.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/5b/ff/13/5bff13e95a388d4e8d3410de638dcea6.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kristen Stewart"
@@ -2729,7 +2729,7 @@ export const newPeople = [
       "Terkenal sebagai pemeran Harry Potter.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Radcliffe.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/11/89/89/118989f092e62022e6f8b28b306801aa.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Daniel Radcliffe"
@@ -2749,7 +2749,7 @@ export const newPeople = [
       "Memerankan Hermione Granger dalam film Harry Potter.",
       "Profesi atau kiprah utamanya adalah aktris dan aktivis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma_Watson.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/d8/6d/a3/d86da3719727b36ca853e411980c6a79.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Emma Watson"
@@ -2769,7 +2769,7 @@ export const newPeople = [
       "Memerankan Ron Weasley dalam film Harry Potter.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rupert_Grint.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/e1/ea/bf/e1eabff7a824ca8c1058991c23804a48.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Rupert Grint"
@@ -2789,7 +2789,7 @@ export const newPeople = [
       "Memerankan Peter Parker atau Spider-Man di MCU.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Holland.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/f5/cb/5d/f5cb5d6bbac289335f746fe635663a08.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tom Holland"
@@ -2809,7 +2809,7 @@ export const newPeople = [
       "Membintangi Euphoria dan film Spider-Man sebagai MJ.",
       "Profesi atau kiprah utamanya adalah aktris dan penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zendaya.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/3e/f5/bf/3ef5bf20b4902f22f8c2a58aeebd6d40.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Zendaya"
@@ -2830,7 +2830,7 @@ export const newPeople = [
       "Memerankan Paul Atreides dalam film Dune.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Timoth_e_Chalamet.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/8d/e2/7e/8de27e5402d8a6416d1eac40ca398fd0.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Timothée Chalamet",
@@ -2851,7 +2851,7 @@ export const newPeople = [
       "Membintangi Little Women dan Black Widow.",
       "Profesi atau kiprah utamanya adalah aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Florence_Pugh.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/43/38/f7/4338f774068e54468d0380a6590a1d74.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Florence Pugh"
@@ -2871,7 +2871,7 @@ export const newPeople = [
       "Memerankan Barbie dan Harley Quinn.",
       "Profesi atau kiprah utamanya adalah aktris dan produser."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Margot_Robbie.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/55/55/80/5555800a4e5e8613bd6319e6786f6978.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Margot Robbie"
@@ -2891,7 +2891,7 @@ export const newPeople = [
       "Membintangi La La Land dan memerankan Ken dalam Barbie.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan_Gosling.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/cc/0a/5c/cc0a5c486ccb37ec99b669e8f3513d09.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ryan Gosling"
@@ -2911,7 +2911,7 @@ export const newPeople = [
       "Memerankan tokoh Deadpool.",
       "Profesi atau kiprah utamanya adalah aktor dan pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan_Reynolds.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/b6/6e/56/b66e5651ef65b625e69747791f32f32c.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ryan Reynolds"
@@ -2931,7 +2931,7 @@ export const newPeople = [
       "Dikenal sebagai pemeran Wolverine dalam X-Men.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugh_Jackman.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/83/fb/43/83fb434923c0fd605c6a4cfca76b1d15.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Hugh Jackman"
@@ -2951,7 +2951,7 @@ export const newPeople = [
       "Membintangi The Devil Wears Prada dan Sophie's Choice.",
       "Profesi atau kiprah utamanya adalah aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meryl_Streep.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/236x/02/c9/69/02c969799556e86c3834b69258009dc1.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Meryl Streep"
@@ -2971,7 +2971,7 @@ export const newPeople = [
       "Membintangi Forrest Gump dan menyuarakan Woody dalam Toy Story.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Hanks.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/4e/b2/82/4eb28251ed3535307049737cf89fe722.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tom Hanks"
@@ -2991,7 +2991,7 @@ export const newPeople = [
       "Membintangi Training Day dan Glory.",
       "Profesi atau kiprah utamanya adalah aktor dan sutradara."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denzel_Washington.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/90/ac/14/90ac148dec0d04ae193c656f321e8e21.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Denzel Washington"
@@ -3011,7 +3011,7 @@ export const newPeople = [
       "Dikenal lewat The Shawshank Redemption dan suaranya yang khas.",
       "Profesi atau kiprah utamanya adalah aktor dan narator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Morgan_Freeman.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/e7/e3/f9/e7e3f96d3bab0334018e26ac2f4b2a0d.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Morgan Freeman"
@@ -3031,7 +3031,7 @@ export const newPeople = [
       "Terkenal karena melakukan banyak adegan aksi sendiri.",
       "Profesi atau kiprah utamanya adalah aktor dan ahli bela diri."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackie_Chan.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/53/1d/7f/531d7f14401be3e53fd8c6c32b9d6138.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jackie Chan"
@@ -3071,7 +3071,7 @@ export const newPeople = [
       "Memerankan Ip Man dalam serial film bela diri.",
       "Profesi atau kiprah utamanya adalah aktor dan koreografer laga."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Donnie_Yen.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Donnie_Yen_20250323.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Donnie Yen"
@@ -3093,7 +3093,7 @@ export const newPeople = [
       "Bintang Bollywood yang membintangi Dilwale Dulhania Le Jayenge.",
       "Profesi atau kiprah utamanya adalah aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shah_Rukh_Khan.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/ae/69/7c/ae697c3075820c3863638342d2deb99f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Shah Rukh Khan",
@@ -3155,7 +3155,7 @@ export const newPeople = [
       "Dikenal lewat kiprahnya di film, sinetron, dan produksi teater Indonesia.",
       "Profesi atau kiprah utamanya adalah aktris dan produser teater."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Happy_Salma.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/JOZZ0136_edited1.jpg/960px-JOZZ0136_edited1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Happy Salma"
@@ -3176,7 +3176,7 @@ export const newPeople = [
       "Dijuluki Raja Tanah Liat dan memenangkan banyak gelar French Open.",
       "Profesi atau kiprah utamanya adalah petenis profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael_Nadal.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/0d/3b/9f/0d3b9f6408ccf99aeabcb398a80ba59f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Rafael Nadal",
@@ -3198,7 +3198,7 @@ export const newPeople = [
       "Memenangkan 20 gelar Grand Slam tunggal putra.",
       "Profesi atau kiprah utamanya adalah petenis profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Federer.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/4d/1c/b5/4d1cb57e313c0ddfb8ad0281d853f4f3.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Roger Federer",
@@ -3220,7 +3220,7 @@ export const newPeople = [
       "Pemegang rekor gelar Grand Slam tunggal putra terbanyak.",
       "Profesi atau kiprah utamanya adalah petenis profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Novak_Djokovic.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/da/aa/05/daaa0539adf07acf313b012cfa06701c.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Novak Djokovic",
@@ -3241,7 +3241,7 @@ export const newPeople = [
       "Memenangkan 23 gelar Grand Slam tunggal.",
       "Profesi atau kiprah utamanya adalah petenis profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serena_Williams.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/16/ff/1a/16ff1a4fadfd06a5d056a04f5dff3894.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Serena Williams"
@@ -3281,7 +3281,7 @@ export const newPeople = [
       "Juara Grand Slam yang pernah mewakili Jepang di Olimpiade.",
       "Profesi atau kiprah utamanya adalah petenis profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Naomi_Osaka.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Naomi_Osaka_%282025_DC_Open%29_01_%28cropped%29.jpg/960px-Naomi_Osaka_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Naomi Osaka"
@@ -3341,7 +3341,7 @@ export const newPeople = [
       "Meraih dua medali emas Olimpiade tunggal putra.",
       "Profesi atau kiprah utamanya adalah petenis profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy_Murray.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/3e/86/22/3e8622650f42a2a36700110920ea3cf0.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Andy Murray"
@@ -3361,7 +3361,7 @@ export const newPeople = [
       "Mencapai Golden Slam pada 1988.",
       "Profesi atau kiprah utamanya adalah petenis profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Steffi_Graf.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Steffi_Graf_in_Hamburg_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Steffi Graf"
@@ -3381,7 +3381,7 @@ export const newPeople = [
       "Dikenal sebagai King James dan memegang rekor poin terbanyak NBA.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LeBron_James.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/be/30/b3/be30b3962006f548feeeb4c3d173c34e.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "LeBron James"
@@ -3402,7 +3402,7 @@ export const newPeople = [
       "Legenda Los Angeles Lakers dengan lima gelar NBA.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kobe_Bryant.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/8c/38/2c/8c382ce7f8bf1281c081f5a029fcd7df.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kobe Bryant",
@@ -3424,7 +3424,7 @@ export const newPeople = [
       "Dikenal karena kemampuan tembakan tiga angka.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_Curry.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/69/a0/78/69a078bfb3553b829bd68ed06d8b685f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Stephen Curry",
@@ -3446,7 +3446,7 @@ export const newPeople = [
       "Center dominan yang meraih empat gelar NBA.",
       "Profesi atau kiprah utamanya adalah pemain bola basket dan analis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaquille_O_Neal.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/f5/18/50/f51850ebd21ea01cae95638d6da98396.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Shaquille O'Neal",
@@ -3467,7 +3467,7 @@ export const newPeople = [
       "Terkenal dengan teknik skyhook dan enam gelar NBA.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kareem_Abdul_Jabbar.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/83/3d/4d/833d4d9f1ddd284d92eaa55af1a25ccf.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kareem Abdul-Jabbar"
@@ -3487,7 +3487,7 @@ export const newPeople = [
       "Legenda point guard Los Angeles Lakers era Showtime.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Magic_Johnson.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/c4/b2/e7/c4b2e7d3d46fc13dd1ccfb7b8212f98d.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Magic Johnson"
@@ -3507,7 +3507,7 @@ export const newPeople = [
       "Legenda Boston Celtics dan rival Magic Johnson.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry_Bird.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/ad/13/5c/ad135c6a8413bbb687c76e2ad258449f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Larry Bird"
@@ -3528,7 +3528,7 @@ export const newPeople = [
       "Membawa Milwaukee Bucks menjadi juara NBA 2021.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giannis_Antetokounmpo.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/89/8a/b8/898ab8238f9c2db58eedf0b86ffed37f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Giannis Antetokounmpo",
@@ -3550,7 +3550,7 @@ export const newPeople = [
       "Peraih dua gelar NBA Finals bersama Golden State Warriors.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin_Durant.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/80/d4/ae/80d4ae06ec0012f6a353b66ab9811206.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kevin Durant",
@@ -3572,7 +3572,7 @@ export const newPeople = [
       "Bintang basket Slovenia yang bermain di NBA.",
       "Profesi atau kiprah utamanya adalah pemain bola basket nba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luka_Don_i.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/03/1c/98/031c9835bb55e7feae6eb0cbea9daee3.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Luka Dončić",
@@ -3594,7 +3594,7 @@ export const newPeople = [
       "Pernah membela Barcelona dan Paris Saint-Germain.",
       "Profesi atau kiprah utamanya adalah pesepakbola profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Neymar_Jr.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/ea/44/6f/ea446f498a7db940aae608ae02f9c4f5.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Neymar Jr.",
@@ -3616,7 +3616,7 @@ export const newPeople = [
       "Menjadi juara Piala Dunia bersama Prancis pada 2018.",
       "Profesi atau kiprah utamanya adalah pesepakbola profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kylian_Mbapp.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/da/2e/3b/da2e3be3c72a1dfd753cad3b3a7b5bdf.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kylian Mbappé",
@@ -3638,7 +3638,7 @@ export const newPeople = [
       "Mencetak dua gol di final Piala Dunia 1998.",
       "Profesi atau kiprah utamanya adalah mantan pesepakbola dan pelatih."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zinedine_Zidane.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/bf/0e/07/bf0e0761d5e96ad1aa7a2cf88c4351af.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Zinedine Zidane",
@@ -3659,7 +3659,7 @@ export const newPeople = [
       "Dikenal dengan skill elastico dan pernah bermain untuk Barcelona.",
       "Profesi atau kiprah utamanya adalah mantan pesepakbola."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ronaldinho.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/80/39/be/8039be00441927f8281022942f47cdb1.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ronaldinho"
@@ -3681,7 +3681,7 @@ export const newPeople = [
       "Striker Brasil yang dijuluki Fenômeno.",
       "Profesi atau kiprah utamanya adalah mantan pesepakbola."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ronaldo_Naz_rio.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/e3/30/bd/e330bddcc5a440aeb3b788e06b6c192b.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ronaldo Nazário",
@@ -3704,7 +3704,7 @@ export const newPeople = [
       "Satu-satunya pemain yang memenangkan tiga Piala Dunia sebagai pemain.",
       "Profesi atau kiprah utamanya adalah mantan pesepakbola."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pel.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/0c/8d/9b/0c8d9bcbaf0eee2f7fe6f2a1b940b4ac.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Pelé",
@@ -3725,7 +3725,7 @@ export const newPeople = [
       "Mencetak gol Hand of God pada Piala Dunia 1986.",
       "Profesi atau kiprah utamanya adalah mantan pesepakbola."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_Maradona.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/46/d2/72/46d272a1bc8f0420712206f089e5486c.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Diego Maradona"
@@ -3745,7 +3745,7 @@ export const newPeople = [
       "Terkenal dengan tendangan bebas dan pernah membela Manchester United.",
       "Profesi atau kiprah utamanya adalah mantan pesepakbola."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Beckham.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/2b/54/d8/2b54d832a06f172651327065c38c54c6.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "David Beckham"
@@ -3765,7 +3765,7 @@ export const newPeople = [
       "Pencetak gol terbanyak Manchester United selama bertahun-tahun.",
       "Profesi atau kiprah utamanya adalah mantan pesepakbola dan pelatih."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wayne_Rooney.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/02/29/b7/0229b7db63060be369f3053fea3416a2.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Wayne Rooney"
@@ -3786,7 +3786,7 @@ export const newPeople = [
       "Bintang Liverpool yang dikenal dengan julukan Egyptian King.",
       "Profesi atau kiprah utamanya adalah pesepakbola profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed_Salah.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/86/e8/fa/86e8fa82e9e2708002794254d4a78b31.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mohamed Salah",
@@ -3807,7 +3807,7 @@ export const newPeople = [
       "Striker Manchester City dengan catatan gol yang produktif.",
       "Profesi atau kiprah utamanya adalah pesepakbola profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erling_Haaland.jpg?width=800",
+    "imageUrl": "https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/bltc1d04771b39041fb/6998c88fe1ba006d9a98dc3c/erling-haaland-soccer.jpg?branch=production",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Erling Haaland"
@@ -3828,7 +3828,7 @@ export const newPeople = [
       "Memenangkan Ballon d'Or 2018 dan membawa Kroasia ke final Piala Dunia.",
       "Profesi atau kiprah utamanya adalah pesepakbola profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luka_Modri.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/e5/88/9b/e5889b8942246b58e30b6d4cd0fe2908.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Luka Modrić",
@@ -3850,7 +3850,7 @@ export const newPeople = [
       "Mantan pemain Liverpool yang dikenal atas kegiatan sosial di Senegal.",
       "Profesi atau kiprah utamanya adalah pesepakbola profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sadio_Man.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg/960px-Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Sadio Mané",
@@ -3872,7 +3872,7 @@ export const newPeople = [
       "Ikon sepak bola wanita Brasil dan peraih banyak penghargaan.",
       "Profesi atau kiprah utamanya adalah pesepakbola profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marta.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/70/88/5d/70885d1abf8cb886dce9e09541816b36.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Marta",
@@ -3913,7 +3913,7 @@ export const newPeople = [
       "Pelopor popularitas sepak bola wanita di Amerika Serikat.",
       "Profesi atau kiprah utamanya adalah mantan pesepakbola."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mia_Hamm.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mia_Hamm_corner_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mia Hamm"
@@ -3933,7 +3933,7 @@ export const newPeople = [
       "Pesenam dengan banyak gerakan yang dinamai sesuai namanya.",
       "Profesi atau kiprah utamanya adalah pesenam artistik."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone_Biles.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/ca/6e/18/ca6e18d983c9741d56e7e72025d2459a.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Simone Biles"
@@ -3954,7 +3954,7 @@ export const newPeople = [
       "Meraih nilai sempurna 10 pertama dalam sejarah Olimpiade senam.",
       "Profesi atau kiprah utamanya adalah mantan pesenam artistik."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nadia_Com_neci.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/de/3e/c3/de3ec362e3c53559ff44a692e24574b7.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Nadia Comăneci",
@@ -3975,7 +3975,7 @@ export const newPeople = [
       "Atlet Olimpiade dengan total 28 medali.",
       "Profesi atau kiprah utamanya adalah perenang."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Phelps.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/cb/ca/8f/cbca8f3a6dc15514dbdb1f32b4034b56.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Michael Phelps"
@@ -3995,7 +3995,7 @@ export const newPeople = [
       "Spesialis gaya bebas jarak jauh dengan banyak medali Olimpiade.",
       "Profesi atau kiprah utamanya adalah perenang."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katie_Ledecky.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/b3/56/0b/b3560bd6ec850dead4b189ab0e4db01e.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Katie Ledecky"
@@ -4015,7 +4015,7 @@ export const newPeople = [
       "Meraih sembilan medali emas Olimpiade di cabang atletik.",
       "Profesi atau kiprah utamanya adalah mantan atlet atletik."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Lewis.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/99/6d/ce/996dce1fe375b4480a6448a76318c19d.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Carl Lewis"
@@ -4035,7 +4035,7 @@ export const newPeople = [
       "Pelari yang memecahkan batas dua jam dalam maraton pada tantangan khusus.",
       "Profesi atau kiprah utamanya adalah pelari maraton."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliud_Kipchoge.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/01/49/52/01495282305103cf83fd2b2444913958.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Eliud Kipchoge"
@@ -4055,7 +4055,7 @@ export const newPeople = [
       "Salah satu sprinter wanita tercepat dalam sejarah.",
       "Profesi atau kiprah utamanya adalah sprinter."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelly_Ann_Fraser_Pryce.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Women%27s_100_m-_Beijing_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Shelly-Ann Fraser-Pryce"
@@ -4076,7 +4076,7 @@ export const newPeople = [
       "Dijuluki The Greatest dan dikenal dengan slogan float like a butterfly.",
       "Profesi atau kiprah utamanya adalah petinju profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Ali.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/b8/88/84/b88884864b5b1deac970d94b3c876b02.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Muhammad Ali",
@@ -4098,7 +4098,7 @@ export const newPeople = [
       "Menjadi juara dunia tinju kelas berat termuda.",
       "Profesi atau kiprah utamanya adalah mantan petinju profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Tyson.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/cf/5f/fd/cf5ffd6fa72eafbcf667f499063d2750.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mike Tyson",
@@ -4120,7 +4120,7 @@ export const newPeople = [
       "Juara dunia tinju dalam delapan kelas berbeda.",
       "Profesi atau kiprah utamanya adalah petinju dan politikus."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Manny_Pacquiao.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/c5/77/81/c57781b41eefe5a704be106de923fe11.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Manny Pacquiao",
@@ -4141,7 +4141,7 @@ export const newPeople = [
       "Pensiun dengan rekor profesional tak terkalahkan.",
       "Profesi atau kiprah utamanya adalah mantan petinju profesional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Floyd_Mayweather_Jr.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/30/30/af/3030afc2cf2571b60d52218704743b14.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Floyd Mayweather Jr."
@@ -4161,7 +4161,7 @@ export const newPeople = [
       "Juara kelas berat UFC dan mantan juara kelas berat ringan.",
       "Profesi atau kiprah utamanya adalah petarung mma."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon_Jones.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/1f/f1/b5/1ff1b565b58075fc7790771409775ad9.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jon Jones"
@@ -4182,7 +4182,7 @@ export const newPeople = [
       "Pensiun dari UFC dengan rekor tak terkalahkan 29-0.",
       "Profesi atau kiprah utamanya adalah mantan petarung mma."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Khabib_Nurmagomedov.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/d3/ee/dc/d3eedcb165a72e1ce734d92d162c8f8b.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Khabib Nurmagomedov",
@@ -4204,7 +4204,7 @@ export const newPeople = [
       "Legendaris MotoGP dengan sembilan gelar juara dunia.",
       "Profesi atau kiprah utamanya adalah mantan pembalap motogp."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Valentino_Rossi.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/60/2e/a7/602ea7cb8fb67d8884bba31108120393.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Valentino Rossi",
@@ -4226,7 +4226,7 @@ export const newPeople = [
       "Dikenal lewat kanal AH dan jargon Ashiaaap.",
       "Profesi atau kiprah utamanya adalah youtuber dan pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Atta_Halilintar.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Atta_Halilintar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Atta Halilintar",
@@ -4248,7 +4248,7 @@ export const newPeople = [
       "Aktif sebagai figur publik dan kreator digital.",
       "Profesi atau kiprah utamanya adalah penyanyi dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aurel_Hermansyah.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/7c/d2/98/7cd298c980522a0a2d7545148e888780.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Aurel Hermansyah",
@@ -4270,7 +4270,7 @@ export const newPeople = [
       "Dikenal lewat konten squishy dan kanal Ricis Official.",
       "Profesi atau kiprah utamanya adalah youtuber dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ria_Ricis.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/f0/03/30/f00330441741ae423e93673f19edbf18.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ria Ricis",
@@ -4292,7 +4292,7 @@ export const newPeople = [
       "Dikenal sebagai kreator gaming Mobile Legends.",
       "Profesi atau kiprah utamanya adalah youtuber dan gamer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jess_No_Limit.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/fc/63/00/fc630072ef0735cb7eb8fb53070d0a7c.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jess No Limit",
@@ -4314,7 +4314,7 @@ export const newPeople = [
       "Sering membuat konten Minecraft dan game lainnya.",
       "Profesi atau kiprah utamanya adalah youtuber gaming."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frost_Diamond.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/39/3b/ad/393bad9ce7e56c60f7b0bf57d707be5a.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Frost Diamond",
@@ -4336,7 +4336,7 @@ export const newPeople = [
       "Dikenal lewat video gameplay dengan komentar khas.",
       "Profesi atau kiprah utamanya adalah youtuber gaming."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MiawAug.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/70/9a/3a/709a3a8942f2b46e4a239d63efc2604f.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "MiawAug",
@@ -4358,7 +4358,7 @@ export const newPeople = [
       "Salah satu figur awal komunitas gaming YouTube Indonesia.",
       "Profesi atau kiprah utamanya adalah streamer dan musisi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reza_Arap.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/4f/0b/ff/4f0bffa2d9d02e48566d69766d7d098e.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Reza Arap",
@@ -4379,7 +4379,7 @@ export const newPeople = [
       "Dikenal lewat konten cerita dan penelusuran horor.",
       "Profesi atau kiprah utamanya adalah youtuber horor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ewing_HD.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/87/5d/41/875d412381bdedf381e808aec0993829.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ewing HD"
@@ -4400,7 +4400,7 @@ export const newPeople = [
       "Membahas teori misteri dan cerita kriminal dalam segmen NERROR.",
       "Profesi atau kiprah utamanya adalah youtuber dan podcaster."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nessie_Judge.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/46/1c/01/461c0173e70e3cb4be71c37e6b6a697e.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Nessie Judge",
@@ -4421,7 +4421,7 @@ export const newPeople = [
       "Membuat konten komedi dengan bahasa Jawa.",
       "Profesi atau kiprah utamanya adalah youtuber dan aktor."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayu_Skak.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/09/1b/98/091b98d7c97e77fe9c58e3b14a87c4de.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Bayu Skak"
@@ -4441,7 +4441,7 @@ export const newPeople = [
       "Membuat konten sosial dan kanal Baim Paula.",
       "Profesi atau kiprah utamanya adalah aktor dan youtuber."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baim_Wong.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Baim_Wong_on_Ini_Talkshow_Netmediatama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Baim Wong"
@@ -4481,7 +4481,7 @@ export const newPeople = [
       "Aktif di dunia hiburan sejak usia muda.",
       "Profesi atau kiprah utamanya adalah aktor dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiesha_Alvaro.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/fd/4d/42/fd4d422095714fd03141b64fc8a2f78c.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kiesha Alvaro"
@@ -4501,7 +4501,7 @@ export const newPeople = [
       "Membentuk duo komedi bersama Coki Pardede.",
       "Profesi atau kiprah utamanya adalah komika dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tretan_Muslim.jpg?width=800",
+    "imageUrl": "https://prod-icecore-s3stack-bucketarticle3e3dae4c-vf0wr3lj0kzr.s3.ap-southeast-1.amazonaws.com/67172_gaya_tretan_muslim_pakai_sarung_instagramattretanmuslim_eef0c4aa81.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tretan Muslim"
@@ -4521,7 +4521,7 @@ export const newPeople = [
       "Dikenal sebagai bagian dari duo Majelis Lucu Indonesia.",
       "Profesi atau kiprah utamanya adalah komika dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coki_Pardede.jpg?width=800",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxSx1Fke0gpdUCTIvG8exolVGeM3f7Pjlro6DYO9Jvaa83FDCaa-a_o2lY&s=10",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Coki Pardede"
@@ -4562,7 +4562,7 @@ export const newPeople = [
       "Dikenal dengan rambut poni dan perhatian pada perlindungan anak.",
       "Profesi atau kiprah utamanya adalah psikolog dan figur edukasi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kak_Seto.jpg?width=800",
+    "imageUrl": "https://www.satuceritauntukindonesia.id/images/people/kak-seto-2025-06-25-10-04-54.png",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kak Seto",
@@ -4584,7 +4584,7 @@ export const newPeople = [
       "Membuat konten pendidikan dan kehidupan di Jerman.",
       "Profesi atau kiprah utamanya adalah penulis dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gita_Savitri_Devi.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/19/a2/fd/19a2fd7a2201f6bf434827d239510976.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Gita Savitri Devi",
@@ -4605,7 +4605,7 @@ export const newPeople = [
       "Dikenal lewat konten matematika dan kanal Nihongo Mantappu.",
       "Profesi atau kiprah utamanya adalah youtuber edukasi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerome_Polin.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/e6/a7/f2/e6a7f21744419012337bca773b6a44e1.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jerome Polin"
@@ -4625,7 +4625,7 @@ export const newPeople = [
       "Dikenal luas lewat video ekspresi sedih yang viral.",
       "Profesi atau kiprah utamanya adalah figur internet dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fajar_Sadboy.jpg?width=800",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhP6qWmd1oXZiH3xi57laa2DBTP-LPbssBKIPcqdYYziB9xaBGcBMhbVj5&s=10",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Fajar Sadboy"
@@ -4645,7 +4645,7 @@ export const newPeople = [
       "Mendirikan merek kosmetik Kylie Cosmetics.",
       "Profesi atau kiprah utamanya adalah influencer dan pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kylie_Jenner.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kylie_Jenner2_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kylie Jenner"
@@ -4685,7 +4685,7 @@ export const newPeople = [
       "Berkarier sebagai model internasional.",
       "Profesi atau kiprah utamanya adalah model dan influencer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kendall_Jenner.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kendall_Jenner_Venice_Film_Festival_2_%28cropped%29.jpg/960px-Kendall_Jenner_Venice_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kendall Jenner"
@@ -4705,7 +4705,7 @@ export const newPeople = [
       "Mendirikan merek minuman Prime dan tampil di WWE.",
       "Profesi atau kiprah utamanya adalah youtuber dan pegulat."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logan_Paul.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Logan_Paul_in_2026_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Logan Paul"
@@ -4725,7 +4725,7 @@ export const newPeople = [
       "Beralih dari konten digital ke dunia tinju profesional.",
       "Profesi atau kiprah utamanya adalah youtuber dan petinju."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jake_Paul.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/00/ce/80/00ce80bab566c426ba9a6143e6e1ef1a.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jake Paul"
@@ -4746,7 +4746,7 @@ export const newPeople = [
       "Terkenal lewat konten gaming dan komentar internet.",
       "Profesi atau kiprah utamanya adalah youtuber."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PewDiePie.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pewdiepie_head_shot_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "PewDiePie",
@@ -4768,7 +4768,7 @@ export const newPeople = [
       "Dikenal lewat video Let's Play game horor.",
       "Profesi atau kiprah utamanya adalah youtuber dan streamer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Markiplier.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/31/41/d4/3141d487558826ea987556a5c4272697.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Markiplier",
@@ -4812,7 +4812,7 @@ export const newPeople = [
       "Streamer yang terkenal lewat Fortnite.",
       "Profesi atau kiprah utamanya adalah streamer dan gamer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ninja.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Krystalogy%2C_Jess%2C_Ninja%2C_and_Typical_Gamer_relaxing_in_the_State_Farm_Gamerhood_%2852899874282%29_%283x4_cropped_on_Ninja_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ninja",
@@ -4834,7 +4834,7 @@ export const newPeople = [
       "Salah satu streamer wanita populer di Twitch.",
       "Profesi atau kiprah utamanya adalah streamer dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pokimane.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Pokimane_at_the_Creator_Economy_Caucus_launch%2C_2025_%28cropped%29_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Pokimane",
@@ -4856,7 +4856,7 @@ export const newPeople = [
       "Terkenal dengan reaksi energik dan konten sepak bola.",
       "Profesi atau kiprah utamanya adalah streamer dan youtuber."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IShowSpeed.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg/960px-IShowSpeed_at_Chinatown_%28Portrait%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "IShowSpeed",
@@ -4877,7 +4877,7 @@ export const newPeople = [
       "Streamer Twitch yang dikenal lewat siaran maraton dan kolaborasi.",
       "Profesi atau kiprah utamanya adalah streamer dan kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kai_Cenat.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kai_Cenat_July_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Kai Cenat"
@@ -4898,7 +4898,7 @@ export const newPeople = [
       "Membuat ulasan teknologi dan wawancara tokoh teknologi.",
       "Profesi atau kiprah utamanya adalah youtuber teknologi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marques_Brownlee.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Marques_Brownlee_cropped.jpg/960px-Marques_Brownlee_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Marques Brownlee",
@@ -4920,7 +4920,7 @@ export const newPeople = [
       "Mendirikan kanal teknologi Linus Tech Tips.",
       "Profesi atau kiprah utamanya adalah youtuber teknologi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Linus_Sebastian.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Linus_Sebastian_Seated_Portrait.jpg/960px-Linus_Sebastian_Seated_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Linus Sebastian",
@@ -4942,7 +4942,7 @@ export const newPeople = [
       "Dikenal lewat ulasan dan perbandingan smartphone.",
       "Profesi atau kiprah utamanya adalah youtuber teknologi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mrwhosetheboss.jpg?width=800",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnQWCBB3Ufs0hHud-y-A8jIk5l1eighXJcQddmXTKdwg&s=10",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mrwhosetheboss",
@@ -4983,7 +4983,7 @@ export const newPeople = [
       "Dikenal dengan gaya vlog kasual dan merek kopi Chamberlain Coffee.",
       "Profesi atau kiprah utamanya adalah youtuber dan pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma_Chamberlain.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Emma_Chamberlain_for_Chamberlain_Coffee%2C_2020_%281%29.png/960px-Emma_Chamberlain_for_Chamberlain_Coffee%2C_2020_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Emma Chamberlain"
@@ -5004,7 +5004,7 @@ export const newPeople = [
       "Membuat sketsa komedi dan pernah menjadi pembawa acara televisi.",
       "Profesi atau kiprah utamanya adalah youtuber dan presenter."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilly_Singh.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2024-03-08_SXSW-2024_Variety-comedy-awards_04707_%28cropped%29.jpg/960px-2024-03-08_SXSW-2024_Variety-comedy-awards_04707_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Lilly Singh",
@@ -5026,7 +5026,7 @@ export const newPeople = [
       "Terkenal lewat sketsa komedi YouTube.",
       "Profesi atau kiprah utamanya adalah youtuber dan komedian."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan_Higa.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ryan_Higa_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ryan Higa",
@@ -5047,7 +5047,7 @@ export const newPeople = [
       "Grup yang terkenal dengan trick shot dan tantangan olahraga.",
       "Profesi atau kiprah utamanya adalah grup kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dude_Perfect.jpg?width=800",
+    "imageUrl": "https://www.sportspro.com/wp-content/uploads/2024/04/Group_Studio_H3__1v.jpg?x55309",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Dude Perfect"
@@ -5067,7 +5067,7 @@ export const newPeople = [
       "Membuat video mencoba berbagai pengalaman dan tantangan.",
       "Profesi atau kiprah utamanya adalah grup kreator."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Try_Guys.jpg?width=800",
+    "imageUrl": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2019/06/20190605175406-php03A3t7-crop.jpeg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "The Try Guys"
@@ -5087,7 +5087,7 @@ export const newPeople = [
       "Terkenal dengan video edit ilusi visual berdurasi singkat.",
       "Profesi atau kiprah utamanya adalah kreator video ilusi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zach_King.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Zach_King_Photo.jpg/960px-Zach_King_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Zach King"
@@ -5107,7 +5107,7 @@ export const newPeople = [
       "Viral lewat reaksi tanpa kata terhadap life hack yang rumit.",
       "Profesi atau kiprah utamanya adalah kreator video pendek."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Khaby_Lame.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Khaby_Lame%2C_Nov_2025_%28cropped1%29.jpg/960px-Khaby_Lame%2C_Nov_2025_%28cropped1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Khaby Lame"
@@ -5147,7 +5147,7 @@ export const newPeople = [
       "Salah satu kreator TikTok dengan pengikut terbesar.",
       "Profesi atau kiprah utamanya adalah kreator tiktok."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charli_D_Amelio.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Charli_D%27Amelio_at_KCA_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Charli D'Amelio"
@@ -5167,7 +5167,7 @@ export const newPeople = [
       "Viral lewat video sinkronisasi bibir di TikTok.",
       "Profesi atau kiprah utamanya adalah kreator dan penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bella_Poarch.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Bella_Poarch_-_Pink_Aura_Tour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Bella Poarch"
@@ -5187,7 +5187,7 @@ export const newPeople = [
       "Kakak Charli D'Amelio yang juga berkarier sebagai penyanyi.",
       "Profesi atau kiprah utamanya adalah kreator dan penyanyi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dixie_D_Amelio.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Dixie_D%27Amelio_Performing_in_Chicago.jpg/960px-Dixie_D%27Amelio_Performing_in_Chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Dixie D'Amelio"
@@ -5207,7 +5207,7 @@ export const newPeople = [
       "Dikenal lewat sketsa komedi dan video YouTube.",
       "Profesi atau kiprah utamanya adalah kreator dan aktris."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Liza_Koshy.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Pachanga_to_the_Polls_event_for_the_Kamala_Harris_for_President_campaign_at_Ocotillo_in_Phoenix%2C_Arizona_on_3_November_2024_-_46_%28cropped%29.jpg/960px-Pachanga_to_the_Polls_event_for_the_Kamala_Harris_for_President_campaign_at_Ocotillo_in_Phoenix%2C_Arizona_on_3_November_2024_-_46_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Liza Koshy"
@@ -5227,7 +5227,7 @@ export const newPeople = [
       "Mendirikan merek kosmetik Huda Beauty.",
       "Profesi atau kiprah utamanya adalah beauty influencer dan pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Huda_Kattan.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/HudaKattan.jpg/960px-HudaKattan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Huda Kattan"
@@ -5270,7 +5270,7 @@ export const newPeople = [
       "Memimpin perlawanan besar terhadap kolonial Belanda pada 1825-1830.",
       "Profesi atau kiprah utamanya adalah pemimpin perang jawa."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pangeran_Diponegoro.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Diponegoro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Pangeran Diponegoro",
@@ -5374,7 +5374,7 @@ export const newPeople = [
       "Dikenal sebagai guru politik sejumlah tokoh pergerakan.",
       "Profesi atau kiprah utamanya adalah tokoh pergerakan nasional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/H_O_S_Tjokroaminoto.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/HOS_Tjokroaminoto%2C_20_Mei_Pelopor_17_Agustus%2C_p43.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "H.O.S. Tjokroaminoto",
@@ -5396,7 +5396,7 @@ export const newPeople = [
       "Salah satu pendiri Indische Partij bersama Ki Hajar Dewantara dan Tjipto Mangoenkoesoemo.",
       "Profesi atau kiprah utamanya adalah tokoh pergerakan nasional."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Douwes_Dekker.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/E.F.E_Douwes_Dekker%2C_Lukisan_Revolusi_Rakjat_Indonesia_%281949%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Douwes Dekker",
@@ -5417,7 +5417,7 @@ export const newPeople = [
       "Menciptakan lagu Indonesia Raya.",
       "Profesi atau kiprah utamanya adalah pencipta lagu kebangsaan."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/W_R_Supratman.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Wage_Rudolf_Supratman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "W.R. Supratman"
@@ -5559,7 +5559,7 @@ export const newPeople = [
       "Menjadi menteri perempuan pertama di Indonesia.",
       "Profesi atau kiprah utamanya adalah wartawati dan pejuang kemerdekaan."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S_K_Trimurti.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/S_K_Trimurti_12_July_1947_KR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "S.K. Trimurti"
@@ -5579,7 +5579,7 @@ export const newPeople = [
       "Mengusulkan gagasan persatuan dalam Kongres Pemuda.",
       "Profesi atau kiprah utamanya adalah sastrawan dan perumus dasar negara."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohammad_Yamin.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mohammad_Yamin%2C_Kami_Perkenalkan_%281954%29%2C_p31.jpg/960px-Mohammad_Yamin%2C_Kami_Perkenalkan_%281954%29%2C_p31.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mohammad Yamin"
@@ -5639,7 +5639,7 @@ export const newPeople = [
       "Murid Plato yang menulis tentang logika, etika, dan ilmu alam.",
       "Profesi atau kiprah utamanya adalah filsuf dan ilmuwan."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aristoteles.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/ad/d7/21/add7219250314ba5db6e02ae39578794.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Aristoteles"
@@ -5659,7 +5659,7 @@ export const newPeople = [
       "Mendirikan Akademi di Athena dan menulis Republik.",
       "Profesi atau kiprah utamanya adalah filsuf."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Plato.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/71/50/57/7150571ca4acd59fab49ffc81ce9970d.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Plato"
@@ -5679,7 +5679,7 @@ export const newPeople = [
       "Dikenal dengan metode tanya jawab untuk menguji gagasan.",
       "Profesi atau kiprah utamanya adalah filsuf."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Socrates.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/9b/81/48/9b8148e88a8f9251e62154272a9e40de.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Socrates"
@@ -5700,7 +5700,7 @@ export const newPeople = [
       "Ajarannya menekankan etika, keluarga, dan tata pemerintahan.",
       "Profesi atau kiprah utamanya adalah filsuf dan guru."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Confucius.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/bb/e0/d6/bbe0d62798f10f92f9603ee1185b0c52.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Confucius",
@@ -5721,7 +5721,7 @@ export const newPeople = [
       "Dikaitkan dengan karya strategi perang The Art of War.",
       "Profesi atau kiprah utamanya adalah ahli strategi militer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sun_Tzu.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Sun Tzu"
@@ -5742,7 +5742,7 @@ export const newPeople = [
       "Penguasa dinasti Ptolemaik yang berhubungan dengan Julius Caesar dan Mark Antony.",
       "Profesi atau kiprah utamanya adalah ratu mesir."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleopatra.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/fc/a7/81/fca7818a8b3427ba4dbde32800b6a9d0.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Cleopatra",
@@ -5763,7 +5763,7 @@ export const newPeople = [
       "Dibunuh pada Ides of March tahun 44 SM.",
       "Profesi atau kiprah utamanya adalah jenderal dan diktator romawi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Julius_Caesar.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/ba/51/0d/ba510d7358d80952c61ac1df71f5f952.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Julius Caesar"
@@ -5784,7 +5784,7 @@ export const newPeople = [
       "Mengawali era Kekaisaran Romawi setelah mengalahkan Mark Antony.",
       "Profesi atau kiprah utamanya adalah kaisar romawi pertama."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustus.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/00/1b/c0/001bc0b360f4f0cf56b702faa65e2e20.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Augustus",
@@ -5806,7 +5806,7 @@ export const newPeople = [
       "Membangun kekaisaran luas hingga Mesir dan India.",
       "Profesi atau kiprah utamanya adalah raja dan penakluk."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Agung.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/ef/6d/3c/ef6d3c2cd7d5397b3d184d47365ec300.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Alexander Agung",
@@ -5828,7 +5828,7 @@ export const newPeople = [
       "Memimpin pasukan Prancis dalam Perang Seratus Tahun.",
       "Profesi atau kiprah utamanya adalah pahlawan nasional prancis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joan_of_Arc.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/b6/08/75/b60875bd568ff4046be4ba69528e8dd4.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Joan of Arc",
@@ -5849,7 +5849,7 @@ export const newPeople = [
       "Menulis Hamlet, Macbeth, dan Romeo and Juliet.",
       "Profesi atau kiprah utamanya adalah dramawan dan penyair."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Shakespeare.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/48/86/64/4886645b132f7a7d323213c8b6a9a806.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "William Shakespeare"
@@ -5869,7 +5869,7 @@ export const newPeople = [
       "Melukis Mona Lisa dan merancang berbagai mesin.",
       "Profesi atau kiprah utamanya adalah seniman dan ilmuwan."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/79/1a/4c/791a4c39a7ec9511883000a78ef7c556.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Leonardo da Vinci"
@@ -6029,7 +6029,7 @@ export const newPeople = [
       "Menemukan penisilin pada 1928.",
       "Profesi atau kiprah utamanya adalah dokter dan mikrobiolog."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Fleming.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Synthetic_Production_of_Penicillin_TR1468.jpg/960px-Synthetic_Production_of_Penicillin_TR1468.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Alexander Fleming"
@@ -6049,7 +6049,7 @@ export const newPeople = [
       "Foto difraksi sinar-X miliknya membantu mengungkap struktur DNA.",
       "Profesi atau kiprah utamanya adalah kimiawan dan ahli kristalografi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosalind_Franklin.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/0f/2a/25/0f2a25ed9668821c6a4642937a236c80.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Rosalind Franklin"
@@ -6069,7 +6069,7 @@ export const newPeople = [
       "Menulis algoritma untuk mesin analitik Charles Babbage.",
       "Profesi atau kiprah utamanya adalah matematikawan."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ada_Lovelace.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/1200x/1d/1d/5d/1d1d5d34b8e79b1e6fcfce753d8e4f32.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ada Lovelace"
@@ -6089,7 +6089,7 @@ export const newPeople = [
       "Membantu memecahkan kode Enigma dan menjadi pelopor ilmu komputer.",
       "Profesi atau kiprah utamanya adalah matematikawan dan ilmuwan komputer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Turing.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/236x/7f/ef/f0/7feff0c7581dbe20033fd755da48f7d7.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Alan Turing"
@@ -6109,7 +6109,7 @@ export const newPeople = [
       "Perhitungan orbitnya mendukung penerbangan antariksa berawak Amerika.",
       "Profesi atau kiprah utamanya adalah matematikawan nasa."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katherine_Johnson.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Katherine_Johnson_1983.jpg/960px-Katherine_Johnson_1983.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Katherine Johnson"
@@ -6129,7 +6129,7 @@ export const newPeople = [
       "Menciptakan World Wide Web.",
       "Profesi atau kiprah utamanya adalah ilmuwan komputer."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim_Berners_Lee.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg/960px-Tim_Berners-Lee_at_the_2025_Web_Summit_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tim Berners-Lee"
@@ -6169,7 +6169,7 @@ export const newPeople = [
       "Meneliti lubang hitam dan menulis A Brief History of Time.",
       "Profesi atau kiprah utamanya adalah fisikawan teoretis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_Hawking.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/736x/01/cc/84/01cc84ecd1c40a931e86277b93942919.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Stephen Hawking"
@@ -6189,7 +6189,7 @@ export const newPeople = [
       "Dikenal lewat diagram Feynman dan kontribusi pada elektrodinamika kuantum.",
       "Profesi atau kiprah utamanya adalah fisikawan teoretis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Feynman.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/en/4/42/Richard_Feynman_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Richard Feynman"
@@ -6209,7 +6209,7 @@ export const newPeople = [
       "Melakukan penelitian panjang tentang simpanse di Tanzania.",
       "Profesi atau kiprah utamanya adalah primatolog dan antropolog."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Goodall.jpg?width=800",
+    "imageUrl": "https://i.pinimg.com/236x/e3/a1/85/e3a185ccbb6dbd4523c5f2d35ad206e4.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jane Goodall"
@@ -6229,7 +6229,7 @@ export const newPeople = [
       "Memandu serial dokumenter Cosmos.",
       "Profesi atau kiprah utamanya adalah astronom dan komunikator sains."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Sagan.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Carl_Sagan_Planetary_Society.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Carl Sagan"
@@ -6250,7 +6250,7 @@ export const newPeople = [
       "Dikenal sebagai diplomat ulung dan pernah menjadi Menteri Luar Negeri Indonesia.",
       "Profesi atau kiprah utamanya adalah diplomat dan pejuang kemerdekaan."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Haji_Agus_Salim.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Haji_A._Salim.jpg/960px-Haji_A._Salim.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Haji Agus Salim",
@@ -6272,7 +6272,7 @@ export const newPeople = [
       "Menulis novel Tenggelamnya Kapal Van der Wijck dan pernah menjadi Ketua MUI.",
       "Profesi atau kiprah utamanya adalah ulama, sastrawan, dan filsuf."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Buya_Hamka.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Buya_hamka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Buya Hamka",
@@ -6294,7 +6294,7 @@ export const newPeople = [
       "Memimpin perusahaan investasi Berkshire Hathaway.",
       "Profesi atau kiprah utamanya adalah investor dan filantropis."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Warren Buffett",
@@ -6375,7 +6375,7 @@ export const newPeople = [
       "Mendirikan Google bersama Larry Page.",
       "Profesi atau kiprah utamanya adalah pendiri google."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergey_Brin.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sergey_Brin_DC_Summit_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Sergey Brin"
@@ -6395,7 +6395,7 @@ export const newPeople = [
       "Mendirikan perusahaan e-commerce Alibaba.",
       "Profesi atau kiprah utamanya adalah pendiri alibaba."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack_Ma.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/20th_Anniversary_Schwab_Foundation_Gala_Dinner_%2844887783681%29_%28cropped%29.jpg/960px-20th_Anniversary_Schwab_Foundation_Gala_Dinner_%2844887783681%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jack Ma"
@@ -6475,7 +6475,7 @@ export const newPeople = [
       "Mendirikan Nike bersama Bill Bowerman.",
       "Profesi atau kiprah utamanya adalah pendiri nike."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phil_Knight.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Phil_Knight_at_White_House_event_1996_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Phil Knight"
@@ -6495,7 +6495,7 @@ export const newPeople = [
       "Mendirikan perusahaan mode yang menaungi merek Zara.",
       "Profesi atau kiprah utamanya adalah pendiri inditex."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amancio_Ortega.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Maeztu_Lleons_2015_02.jpg/960px-Maeztu_Lleons_2015_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Amancio Ortega"
@@ -6515,7 +6515,7 @@ export const newPeople = [
       "Mendirikan perusahaan furnitur IKEA.",
       "Profesi atau kiprah utamanya adalah pendiri ikea."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingvar_Kamprad.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ingvar_Kamprad_Haparanda_June_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ingvar Kamprad"
@@ -6575,7 +6575,7 @@ export const newPeople = [
       "Menjadi salah satu pemimpin penting dalam perkembangan Google dan YouTube.",
       "Profesi atau kiprah utamanya adalah mantan ceo youtube."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Susan_Wojcicki.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Susan_Wojcicki_%2829393944130%29.jpg/960px-Susan_Wojcicki_%2829393944130%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Susan Wojcicki"
@@ -6635,7 +6635,7 @@ export const newPeople = [
       "Memimpin perusahaan chip grafis yang berperan besar dalam AI.",
       "Profesi atau kiprah utamanya adalah pendiri dan ceo nvidia."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jensen_Huang.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Jensen Huang"
@@ -6675,7 +6675,7 @@ export const newPeople = [
       "Menjadi CEO OpenAI dan tokoh dalam perkembangan AI generatif.",
       "Profesi atau kiprah utamanya adalah pengusaha teknologi."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam_Altman.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Meeting_with_Masayoshi_Son_and_Sam_Altman_%28February_3%2C_2025%29_%283x4_cropped_on_Altman%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Sam Altman"
@@ -6875,7 +6875,7 @@ export const newPeople = [
       "Dikenal sebagai tokoh besar industri properti Indonesia.",
       "Profesi atau kiprah utamanya adalah pengusaha dan pengembang properti."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciputra.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Chairman_of_Jaya_Raya_Foundation%2C_Ciputra_in_the_inauguration_of_the_PB_Jaya_Raya_Sports_Building_%282016%29.jpg/960px-Chairman_of_Jaya_Raya_Foundation%2C_Ciputra_in_the_inauguration_of_the_PB_Jaya_Raya_Sports_Building_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Ciputra"
@@ -6895,7 +6895,7 @@ export const newPeople = [
       "Mendirikan grup bisnis Royal Golden Eagle.",
       "Profesi atau kiprah utamanya adalah pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukanto_Tanoto.jpg?width=800",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOuJ398eJfY1OQ7uMrnQYNK11uaoDyG2Dzum34PcaKdQ&s=10",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Sukanto Tanoto"
@@ -6957,7 +6957,7 @@ export const newPeople = [
       "Dikenal lewat buku Mimpi Sejuta Dolar.",
       "Profesi atau kiprah utamanya adalah motivator dan pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Merry_Riana.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Merry_Riana_in_2023.jpg/960px-Merry_Riana_in_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Merry Riana"
@@ -6977,7 +6977,7 @@ export const newPeople = [
       "Mendirikan perusahaan air minum dalam kemasan Aqua.",
       "Profesi atau kiprah utamanya adalah pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tirto_Utomo.jpg?width=800",
+    "imageUrl": "https://www.biografiku.com/wp-content/uploads/2013/03/Biografi-Tirto-Utomo-1.jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Tirto Utomo"
@@ -6997,7 +6997,7 @@ export const newPeople = [
       "Dikenal dengan gaya santai dan bisnis Kem Chicks.",
       "Profesi atau kiprah utamanya adalah pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob_Sadino.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bob_sadino.jpg?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Bob Sadino"
@@ -7017,7 +7017,7 @@ export const newPeople = [
       "Membangun kelompok usaha Lippo.",
       "Profesi atau kiprah utamanya adalah pengusaha dan pendiri lippo group."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mochtar_Riady.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mochtar_Riady%2C_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Mochtar Riady"
@@ -7038,7 +7038,7 @@ export const newPeople = [
       "Salah satu pemilik grup usaha Djarum.",
       "Profesi atau kiprah utamanya adalah pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Djarum_Budi_Hartono.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Robert-budi-hartono.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Djarum Budi Hartono",
@@ -7059,7 +7059,7 @@ export const newPeople = [
       "Bersama saudaranya mengembangkan Djarum dan investasi lainnya.",
       "Profesi atau kiprah utamanya adalah pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Bambang_Hartono.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/Michael_Bambang_Hartono.jpeg/250px-Michael_Bambang_Hartono.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Michael Bambang Hartono"
@@ -7141,7 +7141,7 @@ export const newPeople = [
       "Dikenal dalam bisnis otomotif mewah dan investasi.",
       "Profesi atau kiprah utamanya adalah pengusaha."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudy_Salim.jpg?width=800",
+    "imageUrl": "https://img-highend.okezone.com/library/images/Rudy%20Salim%20(2).jpg",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Rudy Salim"
@@ -7162,7 +7162,7 @@ export const newPeople = [
       "Pernah menjalankan bisnis kuliner sebelum menjadi Wali Kota Solo.",
       "Profesi atau kiprah utamanya adalah pengusaha dan politikus."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gibran_Rakabuming_Raka.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Gibran_Rakabuming_2024_official_portrait.jpg/960px-Gibran_Rakabuming_2024_official_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Gibran Rakabuming Raka",
@@ -7183,7 +7183,7 @@ export const newPeople = [
       "Mendirikan perusahaan perlengkapan outdoor Patagonia.",
       "Profesi atau kiprah utamanya adalah pendiri patagonia."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yvon_Chouinard.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Yvon_Chouinard_by_Tom_Frost.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Yvon Chouinard"
@@ -7223,7 +7223,7 @@ export const newPeople = [
       "Mendirikan perusahaan kosmetik Estée Lauder.",
       "Profesi atau kiprah utamanya adalah pendiri perusahaan kosmetik."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Est_e_Lauder.jpg?width=800",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3xWJmh3Fm5j17tprLkixMvFjKCu2-_WS3PJq_ROxvYOa1pkh3eeg7TnlC&s=10",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Estée Lauder"
@@ -7244,7 +7244,7 @@ export const newPeople = [
       "Mendirikan rumah mode Chanel dan mempopulerkan little black dress.",
       "Profesi atau kiprah utamanya adalah perancang busana."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coco_Chanel.jpg?width=800",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Coco_Chanel_in_Los_Angeles%2C_1931_%28cropped%29.jpg?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Coco Chanel",
@@ -7265,7 +7265,7 @@ export const newPeople = [
       "Mendirikan rumah mode Armani.",
       "Profesi atau kiprah utamanya adalah perancang busana."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio_Armani.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Guido_Crosetto_foto_ufficiale_%28cropped%29.jpg/960px-Guido_Crosetto_foto_ufficiale_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Giorgio Armani"
@@ -7285,10 +7285,1901 @@ export const newPeople = [
       "Mendirikan Off-White dan menjadi direktur artistik Louis Vuitton pria.",
       "Profesi atau kiprah utamanya adalah desainer dan direktur artistik."
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgil_Abloh.jpg?width=800",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Virgil_Abloh_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg/960px-Virgil_Abloh_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (tautan berkas perlu diverifikasi)",
     "acceptedAnswers": [
       "Virgil Abloh"
+    ]
+  },
+  {
+    "id": "person_1001",
+    "name": "SZA",
+    "aliases": [
+      "SZA"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah SZA."
+    ],
+    "wikiTitle": "SZA",
+    "imageUrl": "https://i.pinimg.com/736x/d2/ac/8d/d2ac8db3b6bf839e16d450a013d7aaa2.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "SZA"
+    ]
+  },
+  {
+    "id": "person_1002",
+    "name": "Laufey",
+    "aliases": [
+      "Laufey"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Laufey."
+    ],
+    "wikiTitle": "Laufey",
+    "imageUrl": "https://i.pinimg.com/736x/17/ce/fe/17cefe9831287ea7a98380ec086c6455.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Laufey"
+    ]
+  },
+  {
+    "id": "person_1003",
+    "name": "Rex Orange County",
+    "aliases": [
+      "Rex Orange County"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Rex Orange County."
+    ],
+    "wikiTitle": "Rex_Orange_County",
+    "imageUrl": "https://i.pinimg.com/736x/42/cc/cb/42cccb55c85dbd3af92ea42bddf2338c.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Rex Orange County"
+    ]
+  },
+  {
+    "id": "person_1004",
+    "name": "Rich Brian",
+    "aliases": [
+      "Rich Brian"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Rich Brian."
+    ],
+    "wikiTitle": "Rich_Brian",
+    "imageUrl": "https://i.pinimg.com/1200x/f0/5c/b1/f05cb1e0c15c9e858cf398c563b64e21.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Rich Brian"
+    ]
+  },
+  {
+    "id": "person_1005",
+    "name": "Madison Beer",
+    "aliases": [
+      "Madison Beer"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Madison Beer."
+    ],
+    "wikiTitle": "Madison_Beer",
+    "imageUrl": "https://i.pinimg.com/736x/c0/ad/25/c0ad25e4cf942fdb8526066294dcc5c4.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Madison Beer"
+    ]
+  },
+  {
+    "id": "person_1006",
+    "name": "Miley Cyrus",
+    "aliases": [
+      "Miley Cyrus"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Miley Cyrus."
+    ],
+    "wikiTitle": "Miley_Cyrus",
+    "imageUrl": "https://i.pinimg.com/1200x/a1/36/dc/a136dc6ad6f58c23f71ab076fae2fbd2.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Miley Cyrus"
+    ]
+  },
+  {
+    "id": "person_1007",
+    "name": "Camila Cabello",
+    "aliases": [
+      "Camila Cabello"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Camila Cabello."
+    ],
+    "wikiTitle": "Camila_Cabello",
+    "imageUrl": "https://i.pinimg.com/736x/20/0e/a7/200ea79659d65a8c20877465b254e48e.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Camila Cabello"
+    ]
+  },
+  {
+    "id": "person_1008",
+    "name": "Shawn Mendes",
+    "aliases": [
+      "Shawn Mendes"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Shawn Mendes."
+    ],
+    "wikiTitle": "Shawn_Mendes",
+    "imageUrl": "https://i.pinimg.com/736x/5f/00/ab/5f00ab87c01ed83a9ca0eca2f1cc37b1.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Shawn Mendes"
+    ]
+  },
+  {
+    "id": "person_1009",
+    "name": "Charlie Puth",
+    "aliases": [
+      "Charlie Puth"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Charlie Puth."
+    ],
+    "wikiTitle": "Charlie_Puth",
+    "imageUrl": "https://i.pinimg.com/1200x/c8/57/df/c857df08238fbd7d22c0a74a3949100a.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Charlie Puth"
+    ]
+  },
+  {
+    "id": "person_1010",
+    "name": "Pharrell Williams",
+    "aliases": [
+      "Pharrell Williams"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Pharrell Williams."
+    ],
+    "wikiTitle": "Pharrell_Williams",
+    "imageUrl": "https://i.pinimg.com/1200x/7e/cc/38/7ecc3846c1224bf012455b4ffce2fb21.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Pharrell Williams"
+    ]
+  },
+  {
+    "id": "person_1011",
+    "name": "Demi Lovato",
+    "aliases": [
+      "Demi Lovato"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Demi Lovato."
+    ],
+    "wikiTitle": "Demi_Lovato",
+    "imageUrl": "https://i.pinimg.com/1200x/57/ed/25/57ed25057ea0f4d61fac0a298d11650a.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Demi Lovato"
+    ]
+  },
+  {
+    "id": "person_1012",
+    "name": "Naykila",
+    "aliases": [
+      "Naykila"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Naykila."
+    ],
+    "wikiTitle": "Naykila",
+    "imageUrl": "https://i.pinimg.com/736x/b1/b5/1c/b1b51c2c8dcdc160d70fb30989730a34.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Naykila"
+    ]
+  },
+  {
+    "id": "person_1013",
+    "name": "Afgan",
+    "aliases": [
+      "Afgan"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Afgan."
+    ],
+    "wikiTitle": "Afgan",
+    "imageUrl": "https://i.pinimg.com/236x/b1/60/36/b160363150ae72e7a20d82cae65de78a.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Afgan"
+    ]
+  },
+  {
+    "id": "person_1014",
+    "name": "Judika",
+    "aliases": [
+      "Judika"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Judika."
+    ],
+    "wikiTitle": "Judika",
+    "imageUrl": "https://i.pinimg.com/1200x/f5/c6/1e/f5c61ea2209caf092f2b4c3ce4c20200.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Judika"
+    ]
+  },
+  {
+    "id": "person_1015",
+    "name": "Jaz",
+    "aliases": [
+      "Jaz"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Jaz."
+    ],
+    "wikiTitle": "Jaz",
+    "imageUrl": "https://i.pinimg.com/236x/23/b3/51/23b351ab4801ba3853518cdf4fc3b8c0.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Jaz"
+    ]
+  },
+  {
+    "id": "person_1016",
+    "name": "Glenn Fredly",
+    "aliases": [
+      "Glenn Fredly"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Glenn Fredly."
+    ],
+    "wikiTitle": "Glenn_Fredly",
+    "imageUrl": "https://i.pinimg.com/1200x/09/a0/9f/09a09f9d022b7566e5a1f1df26565c09.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Glenn Fredly"
+    ]
+  },
+  {
+    "id": "person_1017",
+    "name": "Cakra Khan",
+    "aliases": [
+      "Cakra Khan"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Cakra Khan."
+    ],
+    "wikiTitle": "Cakra_Khan",
+    "imageUrl": "https://i.pinimg.com/736x/c1/c3/3e/c1c33eba1b3bb45a1692420248f4be05.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Cakra Khan"
+    ]
+  },
+  {
+    "id": "person_1018",
+    "name": "Baskara Putra",
+    "aliases": [
+      "Baskara Putra"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Baskara Putra."
+    ],
+    "wikiTitle": "Baskara_Putra",
+    "imageUrl": "https://i.pinimg.com/736x/1b/e0/4f/1be04fdf9b675612c96135d312bf2beb.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Baskara Putra"
+    ]
+  },
+  {
+    "id": "person_1019",
+    "name": "Vidi Aldiano",
+    "aliases": [
+      "Vidi Aldiano"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Vidi Aldiano."
+    ],
+    "wikiTitle": "Vidi_Aldiano",
+    "imageUrl": "https://i.pinimg.com/1200x/ae/2f/da/ae2fdae37b5b11cdad50970fefbc94a4.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Vidi Aldiano"
+    ]
+  },
+  {
+    "id": "person_1020",
+    "name": "Rossa",
+    "aliases": [
+      "Rossa"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Rossa."
+    ],
+    "wikiTitle": "Rossa",
+    "imageUrl": "https://i.pinimg.com/1200x/35/be/f4/35bef4e14db1797ce0b772ce6d168f76.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Rossa"
+    ]
+  },
+  {
+    "id": "person_1021",
+    "name": "Meghan Trainor",
+    "aliases": [
+      "Meghan Trainor"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Meghan Trainor."
+    ],
+    "wikiTitle": "Meghan_Trainor",
+    "imageUrl": "https://i.pinimg.com/1200x/c6/f8/8a/c6f88add6f647dfc2f3a60b5ee262a03.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Meghan Trainor"
+    ]
+  },
+  {
+    "id": "person_1022",
+    "name": "Zaskia Gotik",
+    "aliases": [
+      "Zaskia Gotik"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Zaskia Gotik."
+    ],
+    "wikiTitle": "Zaskia_Gotik",
+    "imageUrl": "https://i.pinimg.com/1200x/7f/e2/3d/7fe23d77a91638466ef90c8aa360f3e3.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Zaskia Gotik"
+    ]
+  },
+  {
+    "id": "person_1023",
+    "name": "Julia Perez",
+    "aliases": [
+      "Julia Perez"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Julia Perez."
+    ],
+    "wikiTitle": "Julia_Perez",
+    "imageUrl": "https://i.pinimg.com/1200x/c3/71/0b/c3710b69cc12a777b836d202525e904e.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Julia Perez"
+    ]
+  },
+  {
+    "id": "person_1024",
+    "name": "Lil Nas X",
+    "aliases": [
+      "Lil Nas X"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Lil Nas X."
+    ],
+    "wikiTitle": "Lil_Nas_X",
+    "imageUrl": "https://i.pinimg.com/1200x/3f/51/03/3f51030dd031b09f769b4ee3405c56e0.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Lil Nas X"
+    ]
+  },
+  {
+    "id": "person_1025",
+    "name": "Alan Walker",
+    "aliases": [
+      "Alan Walker"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Alan Walker."
+    ],
+    "wikiTitle": "Alan_Walker",
+    "imageUrl": "https://i.pinimg.com/1200x/f5/dc/9b/f5dc9bd07a3dd12f5d4393974ce05774.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Alan Walker"
+    ]
+  },
+  {
+    "id": "person_1026",
+    "name": "Marshmello",
+    "aliases": [
+      "Marshmello"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Marshmello."
+    ],
+    "wikiTitle": "Marshmello",
+    "imageUrl": "https://i.pinimg.com/736x/8c/cd/1e/8ccd1e9c1a149a3f410ac4ac23a74729.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Marshmello"
+    ]
+  },
+  {
+    "id": "person_1027",
+    "name": "BoyWithUke",
+    "aliases": [
+      "BoyWithUke"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah BoyWithUke."
+    ],
+    "wikiTitle": "BoyWithUke",
+    "imageUrl": "https://i.pinimg.com/1200x/9e/d0/15/9ed0159bfd0807728a241fdf8e787d41.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "BoyWithUke"
+    ]
+  },
+  {
+    "id": "person_1028",
+    "name": "Saykoji",
+    "aliases": [
+      "Saykoji"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Saykoji."
+    ],
+    "wikiTitle": "Saykoji",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn0xDlZMqMJDoqQVq0j5_i6RMKuOOP5FqAhWnA4iNOImyObaSNJqnND4kq&s=10",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Saykoji"
+    ]
+  },
+  {
+    "id": "person_1029",
+    "name": "Tenxi",
+    "aliases": [
+      "Tenxi"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Tenxi."
+    ],
+    "wikiTitle": "Tenxi",
+    "imageUrl": "https://i.pinimg.com/736x/09/28/2f/09282f21e734ce6721ab039cd1ad576c.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Tenxi"
+    ]
+  },
+  {
+    "id": "person_1030",
+    "name": "Lewis Capaldi",
+    "aliases": [
+      "Lewis Capaldi"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Lewis Capaldi."
+    ],
+    "wikiTitle": "Lewis_Capaldi",
+    "imageUrl": "https://i.pinimg.com/1200x/b7/db/17/b7db177005fa5e74d647a3ac38745e87.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Lewis Capaldi"
+    ]
+  },
+  {
+    "id": "person_1031",
+    "name": "James Arthur",
+    "aliases": [
+      "James Arthur"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah James Arthur."
+    ],
+    "wikiTitle": "James_Arthur",
+    "imageUrl": "https://i.pinimg.com/1200x/06/ec/65/06ec656507b1bf2250640fbee47e46ee.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "James Arthur"
+    ]
+  },
+  {
+    "id": "person_1032",
+    "name": "Sal Priadi",
+    "aliases": [
+      "Sal Priadi"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Sal Priadi."
+    ],
+    "wikiTitle": "Sal_Priadi",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLdxZqubWMXzMUqBV2aO5kU9whiwHgbWOfHoM0hrGtBkgSgFo8lhN2mmo&s=10",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Sal Priadi"
+    ]
+  },
+  {
+    "id": "person_1033",
+    "name": "Bernadya",
+    "aliases": [
+      "Bernadya"
+    ],
+    "category": "singer",
+    "nationality": "Indonesia",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Bernadya."
+    ],
+    "wikiTitle": "Bernadya",
+    "imageUrl": "https://i.pinimg.com/1200x/16/7e/24/167e24da798d19d5cba93dcd325fe1b1.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Bernadya"
+    ]
+  },
+  {
+    "id": "person_1034",
+    "name": "Michael Bublé",
+    "aliases": [
+      "Michael Bublé"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Michael Bublé."
+    ],
+    "wikiTitle": "Michael_Bublé",
+    "imageUrl": "https://i.pinimg.com/236x/6a/a2/20/6aa2207dc65d3ae066c434978d80b779.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Michael Bublé"
+    ]
+  },
+  {
+    "id": "person_1035",
+    "name": "NIKI",
+    "aliases": [
+      "NIKI"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah NIKI."
+    ],
+    "wikiTitle": "NIKI",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/NIKI_%40_Greek_Theatre_10_11_2024_%2854228345297%29_%28cropped%29.jpg/960px-NIKI_%40_Greek_Theatre_10_11_2024_%2854228345297%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "NIKI"
+    ]
+  },
+  {
+    "id": "person_1036",
+    "name": "Yura Yunita",
+    "aliases": [
+      "Yura Yunita"
+    ],
+    "category": "singer",
+    "nationality": "Internasional",
+    "profession": "Penyanyi dan musisi",
+    "hints": [
+      "Tokoh ini dikenal di bidang penyanyi dan musisi.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Yura Yunita."
+    ],
+    "wikiTitle": "Yura_Yunita",
+    "imageUrl": "https://i.pinimg.com/1200x/d9/57/b4/d957b4f6803168be7562694a9f4c33e2.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Yura Yunita"
+    ]
+  },
+  {
+    "id": "person_1037",
+    "name": "Andrew Garfield",
+    "aliases": [
+      "Andrew Garfield"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Andrew Garfield."
+    ],
+    "wikiTitle": "Andrew_Garfield",
+    "imageUrl": "https://i.pinimg.com/736x/dc/98/4e/dc984e8b6dc5db5ff393bfae98ce8648.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Andrew Garfield"
+    ]
+  },
+  {
+    "id": "person_1038",
+    "name": "Tobey Maguire",
+    "aliases": [
+      "Tobey Maguire"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Tobey Maguire."
+    ],
+    "wikiTitle": "Tobey_Maguire",
+    "imageUrl": "https://i.pinimg.com/736x/48/02/4c/48024c8e7a1a208702d8cd1bb7270e26.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Tobey Maguire"
+    ]
+  },
+  {
+    "id": "person_1039",
+    "name": "Brad Pitt",
+    "aliases": [
+      "Brad Pitt"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Brad Pitt."
+    ],
+    "wikiTitle": "Brad_Pitt",
+    "imageUrl": "https://i.pinimg.com/736x/0a/db/50/0adb507ad47825335e6a5e2184595e11.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Brad Pitt"
+    ]
+  },
+  {
+    "id": "person_1040",
+    "name": "Pedro Pascal",
+    "aliases": [
+      "Pedro Pascal"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Pedro Pascal."
+    ],
+    "wikiTitle": "Pedro_Pascal",
+    "imageUrl": "https://i.pinimg.com/736x/d6/eb/ce/d6ebce9ab02ab65c482dc47ed1f15d6d.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Pedro Pascal"
+    ]
+  },
+  {
+    "id": "person_1041",
+    "name": "Dwayne Johnson",
+    "aliases": [
+      "Dwayne Johnson"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Dwayne Johnson."
+    ],
+    "wikiTitle": "Dwayne_Johnson",
+    "imageUrl": "https://i.pinimg.com/736x/2c/0d/d9/2c0dd90838c29a28bd50a689c6b867ef.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Dwayne Johnson"
+    ]
+  },
+  {
+    "id": "person_1042",
+    "name": "Jason Statham",
+    "aliases": [
+      "Jason Statham"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Jason Statham."
+    ],
+    "wikiTitle": "Jason_Statham",
+    "imageUrl": "https://i.pinimg.com/736x/db/11/ef/db11ef22759edc61956182d49a4cfc42.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Jason Statham"
+    ]
+  },
+  {
+    "id": "person_1043",
+    "name": "Emma Stone",
+    "aliases": [
+      "Emma Stone"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Emma Stone."
+    ],
+    "wikiTitle": "Emma_Stone",
+    "imageUrl": "https://i.pinimg.com/736x/a0/80/90/a08090820e89dff3daed963fdfbedb08.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Emma Stone"
+    ]
+  },
+  {
+    "id": "person_1044",
+    "name": "Jennifer Lawrence",
+    "aliases": [
+      "Jennifer Lawrence"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Jennifer Lawrence."
+    ],
+    "wikiTitle": "Jennifer_Lawrence",
+    "imageUrl": "https://i.pinimg.com/1200x/b1/08/95/b10895804d41ac4707c2bd57501d2b18.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Jennifer Lawrence"
+    ]
+  },
+  {
+    "id": "person_1045",
+    "name": "Sadie Sink",
+    "aliases": [
+      "Sadie Sink"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Sadie Sink."
+    ],
+    "wikiTitle": "Sadie_Sink",
+    "imageUrl": "https://i.pinimg.com/736x/09/f9/86/09f9866c2df83c7c5f3a38de668f9957.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Sadie Sink"
+    ]
+  },
+  {
+    "id": "person_1046",
+    "name": "Henry Cavill",
+    "aliases": [
+      "Henry Cavill"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Henry Cavill."
+    ],
+    "wikiTitle": "Henry_Cavill",
+    "imageUrl": "https://i.pinimg.com/1200x/80/ef/f0/80eff05170b97c8dd6a484dd5afbcb43.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Henry Cavill"
+    ]
+  },
+  {
+    "id": "person_1047",
+    "name": "Vanessa Kirby",
+    "aliases": [
+      "Vanessa Kirby"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Vanessa Kirby."
+    ],
+    "wikiTitle": "Vanessa_Kirby",
+    "imageUrl": "https://i.pinimg.com/736x/77/a5/b3/77a5b39fbf87bf60270ebd68e12228fc.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Vanessa Kirby"
+    ]
+  },
+  {
+    "id": "person_1048",
+    "name": "Elizabeth Olsen",
+    "aliases": [
+      "Elizabeth Olsen"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Elizabeth Olsen."
+    ],
+    "wikiTitle": "Elizabeth_Olsen",
+    "imageUrl": "https://i.pinimg.com/1200x/09/54/2c/09542cca978e99857edb6ebe90e6e9a7.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Elizabeth Olsen"
+    ]
+  },
+  {
+    "id": "person_1049",
+    "name": "Chadwick Boseman",
+    "aliases": [
+      "Chadwick Boseman"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Chadwick Boseman."
+    ],
+    "wikiTitle": "Chadwick_Boseman",
+    "imageUrl": "https://i.pinimg.com/736x/af/e2/51/afe251c6c40fbee19ec7be4171a81b6b.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Chadwick Boseman"
+    ]
+  },
+  {
+    "id": "person_1050",
+    "name": "Christian Bale",
+    "aliases": [
+      "Christian Bale"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Christian Bale."
+    ],
+    "wikiTitle": "Christian_Bale",
+    "imageUrl": "https://i.pinimg.com/736x/7e/29/ad/7e29ad3dc9ad6f006e402ccf21dfe7dd.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Christian Bale"
+    ]
+  },
+  {
+    "id": "person_1051",
+    "name": "Heath Ledger",
+    "aliases": [
+      "Heath Ledger"
+    ],
+    "category": "actor",
+    "nationality": "Internasional",
+    "profession": "Aktor dan aktris film",
+    "hints": [
+      "Tokoh ini dikenal di bidang aktor dan aktris film.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Heath Ledger."
+    ],
+    "wikiTitle": "Heath_Ledger",
+    "imageUrl": "https://i.pinimg.com/1200x/39/bd/de/39bddebd88d2f42cf1b8943cc0b7dac7.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Heath Ledger"
+    ]
+  },
+  {
+    "id": "person_1052",
+    "name": "Max Verstappen",
+    "aliases": [
+      "Max Verstappen"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Max Verstappen."
+    ],
+    "wikiTitle": "Max_Verstappen",
+    "imageUrl": "https://i.pinimg.com/736x/1f/38/d5/1f38d5d92d7500b4e70323f82282188e.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Max Verstappen"
+    ]
+  },
+  {
+    "id": "person_1053",
+    "name": "Anthony Sinisuka Ginting",
+    "aliases": [
+      "Anthony Sinisuka Ginting"
+    ],
+    "category": "athlete",
+    "nationality": "Indonesia",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Anthony Sinisuka Ginting."
+    ],
+    "wikiTitle": "Anthony_Sinisuka_Ginting",
+    "imageUrl": "https://i.pinimg.com/1200x/a3/9a/65/a39a650f13e689a67a285bd50a081807.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Anthony Sinisuka Ginting"
+    ]
+  },
+  {
+    "id": "person_1054",
+    "name": "Kevin Sanjaya Sukamuljo",
+    "aliases": [
+      "Kevin Sanjaya Sukamuljo"
+    ],
+    "category": "athlete",
+    "nationality": "Indonesia",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Kevin Sanjaya Sukamuljo."
+    ],
+    "wikiTitle": "Kevin_Sanjaya_Sukamuljo",
+    "imageUrl": "https://i.pinimg.com/1200x/05/57/ed/0557ed4a5e659db7ab1c47b9ca903710.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Kevin Sanjaya Sukamuljo"
+    ]
+  },
+  {
+    "id": "person_1055",
+    "name": "Marcus Fernaldi Gideon",
+    "aliases": [
+      "Marcus Fernaldi Gideon"
+    ],
+    "category": "athlete",
+    "nationality": "Indonesia",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Marcus Fernaldi Gideon."
+    ],
+    "wikiTitle": "Marcus_Fernaldi_Gideon",
+    "imageUrl": "https://i.pinimg.com/1200x/28/e8/89/28e8895952169eccbf82202994f2c955.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Marcus Fernaldi Gideon"
+    ]
+  },
+  {
+    "id": "person_1056",
+    "name": "Jonatan Christie",
+    "aliases": [
+      "Jonatan Christie"
+    ],
+    "category": "athlete",
+    "nationality": "Indonesia",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Jonatan Christie."
+    ],
+    "wikiTitle": "Jonatan_Christie",
+    "imageUrl": "https://i.pinimg.com/1200x/fc/e4/6f/fce46fb578e35b130c064ce82ebb6ab2.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Jonatan Christie"
+    ]
+  },
+  {
+    "id": "person_1057",
+    "name": "Lewis Hamilton",
+    "aliases": [
+      "Lewis Hamilton"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Lewis Hamilton."
+    ],
+    "wikiTitle": "Lewis_Hamilton",
+    "imageUrl": "https://i.pinimg.com/736x/ab/ff/7f/abff7f2181d05f1d6026a6e76f334268.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Lewis Hamilton"
+    ]
+  },
+  {
+    "id": "person_1058",
+    "name": "Charles Leclerc",
+    "aliases": [
+      "Charles Leclerc"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Charles Leclerc."
+    ],
+    "wikiTitle": "Charles_Leclerc",
+    "imageUrl": "https://i.pinimg.com/736x/d7/51/55/d75155dd99417c458583b3320b4bc68b.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Charles Leclerc"
+    ]
+  },
+  {
+    "id": "person_1059",
+    "name": "Marc Márquez",
+    "aliases": [
+      "Marc Márquez"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Marc Márquez."
+    ],
+    "wikiTitle": "Marc_Márquez",
+    "imageUrl": "https://i.pinimg.com/1200x/b1/2c/81/b12c815e8fefb4949515ba7cb17e6053.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Marc Márquez"
+    ]
+  },
+  {
+    "id": "person_1060",
+    "name": "Conor McGregor",
+    "aliases": [
+      "Conor McGregor"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Conor McGregor."
+    ],
+    "wikiTitle": "Conor_McGregor",
+    "imageUrl": "https://i.pinimg.com/1200x/c7/99/41/c799419239ba2fc04e826a3b78d8f32e.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Conor McGregor"
+    ]
+  },
+  {
+    "id": "person_1061",
+    "name": "Jude Bellingham",
+    "aliases": [
+      "Jude Bellingham"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Jude Bellingham."
+    ],
+    "wikiTitle": "Jude_Bellingham",
+    "imageUrl": "https://i.pinimg.com/736x/b5/4f/47/b54f476b6889ef9c13dbe9c2695bc819.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Jude Bellingham"
+    ]
+  },
+  {
+    "id": "person_1062",
+    "name": "George Russell",
+    "aliases": [
+      "George Russell"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah George Russell."
+    ],
+    "wikiTitle": "George_Russell",
+    "imageUrl": "https://i.pinimg.com/736x/a5/c1/d5/a5c1d5e770fb2b14464957c2b2c1aa57.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "George Russell"
+    ]
+  },
+  {
+    "id": "person_1063",
+    "name": "Tiger Woods",
+    "aliases": [
+      "Tiger Woods"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Tiger Woods."
+    ],
+    "wikiTitle": "Tiger_Woods",
+    "imageUrl": "https://i.pinimg.com/736x/37/60/ca/3760caede4f84c506c6a0ce255c54b09.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Tiger Woods"
+    ]
+  },
+  {
+    "id": "person_1064",
+    "name": "Scottie Scheffler",
+    "aliases": [
+      "Scottie Scheffler"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Scottie Scheffler."
+    ],
+    "wikiTitle": "Scottie_Scheffler",
+    "imageUrl": "https://i.pinimg.com/1200x/9f/98/13/9f981303087cdcc952149a03f3ae6ef6.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Scottie Scheffler"
+    ]
+  },
+  {
+    "id": "person_1065",
+    "name": "Magnus Carlsen",
+    "aliases": [
+      "Magnus Carlsen"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Magnus Carlsen."
+    ],
+    "wikiTitle": "Magnus_Carlsen",
+    "imageUrl": "https://i.pinimg.com/1200x/77/e1/bc/77e1bc9203218a4cd1104c31d19bcbbf.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Magnus Carlsen"
+    ]
+  },
+  {
+    "id": "person_1066",
+    "name": "Hikaru Nakamura",
+    "aliases": [
+      "Hikaru Nakamura"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Hikaru Nakamura."
+    ],
+    "wikiTitle": "Hikaru_Nakamura",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5hR9xi7tBh4FKz16kYTJO_T1X1fQcRcFpW4IYJ4CCPA&s=10",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Hikaru Nakamura"
+    ]
+  },
+  {
+    "id": "person_1067",
+    "name": "Dani Pedrosa",
+    "aliases": [
+      "Dani Pedrosa"
+    ],
+    "category": "athlete",
+    "nationality": "Internasional",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Dani Pedrosa."
+    ],
+    "wikiTitle": "Dani_Pedrosa",
+    "imageUrl": "https://i.pinimg.com/736x/0f/c7/d9/0fc7d985b331df7cb49bf15d0aab8235.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Dani Pedrosa"
+    ]
+  },
+  {
+    "id": "person_1068",
+    "name": "Bambang Pamungkas",
+    "aliases": [
+      "Bambang Pamungkas"
+    ],
+    "category": "athlete",
+    "nationality": "Indonesia",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Bambang Pamungkas."
+    ],
+    "wikiTitle": "Bambang_Pamungkas",
+    "imageUrl": "https://i.pinimg.com/736x/77/30/66/7730667fb6b97cdeaa8808ddaa920cbc.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Bambang Pamungkas"
+    ]
+  },
+  {
+    "id": "person_1069",
+    "name": "Boaz Solossa",
+    "aliases": [
+      "Boaz Solossa"
+    ],
+    "category": "athlete",
+    "nationality": "Indonesia",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Boaz Solossa."
+    ],
+    "wikiTitle": "Boaz_Solossa",
+    "imageUrl": "https://assets.goal.com/images/v3/blta49b28f042b90740/0c479c2d92c8462c9ff616d9a434d138ca3a2d86.jpg?auto=webp&format=pjpg&width=3840&quality=60",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Boaz Solossa"
+    ]
+  },
+  {
+    "id": "person_1070",
+    "name": "Chris John",
+    "aliases": [
+      "Chris John"
+    ],
+    "category": "athlete",
+    "nationality": "Indonesia",
+    "profession": "Atlet dan olahragawan",
+    "hints": [
+      "Tokoh ini dikenal di bidang atlet dan olahragawan.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Chris John."
+    ],
+    "wikiTitle": "Chris_John",
+    "imageUrl": "https://i.pinimg.com/736x/fa/18/6b/fa186b8e41c001229ed132b05e646e93.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Chris John"
+    ]
+  },
+  {
+    "id": "person_1071",
+    "name": "Andovi da Lopez",
+    "aliases": [
+      "Andovi da Lopez"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Andovi da Lopez."
+    ],
+    "wikiTitle": "Andovi_da_Lopez",
+    "imageUrl": "https://kliklegal.com/wp-content/uploads/2026/11/16625610702134996109-andovi-da-lopez.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Andovi da Lopez"
+    ]
+  },
+  {
+    "id": "person_1072",
+    "name": "Denny Sumargo",
+    "aliases": [
+      "Denny Sumargo"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Denny Sumargo."
+    ],
+    "wikiTitle": "Denny_Sumargo",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Denny_Sumargo_Interview_on_Media_Indonesia.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Denny Sumargo"
+    ]
+  },
+  {
+    "id": "person_1073",
+    "name": "Praz Teguh",
+    "aliases": [
+      "Praz Teguh"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Praz Teguh."
+    ],
+    "wikiTitle": "Praz_Teguh",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMk8-B4EvlF1Cb91TUK24t-CibBJF89aY02iQK9yocFwXVUCELip3clb8&s=10",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Praz Teguh"
+    ]
+  },
+  {
+    "id": "person_1074",
+    "name": "Bobon Santoso",
+    "aliases": [
+      "Bobon Santoso"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Bobon Santoso."
+    ],
+    "wikiTitle": "Bobon_Santoso",
+    "imageUrl": "https://yt3.googleusercontent.com/bFxjYMTKp8uBcBHnduXoJapAv_MrrxHrlyCXk0qogWFtqjC2ULCGYkbEBvw_OA5ibiPHdM21=s900-c-k-c0x00ffffff-no-rj",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Bobon Santoso"
+    ]
+  },
+  {
+    "id": "person_1075",
+    "name": "Tanboy Kun",
+    "aliases": [
+      "Tanboy Kun"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Tanboy Kun."
+    ],
+    "wikiTitle": "Tanboy_Kun",
+    "imageUrl": "https://img-highend.okezone.com/okz/900/pictureArticle/images_ZT2h9d46_x24I5U.jpeg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Tanboy Kun"
+    ]
+  },
+  {
+    "id": "person_1076",
+    "name": "Ferry Irwandi",
+    "aliases": [
+      "Ferry Irwandi"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Ferry Irwandi."
+    ],
+    "wikiTitle": "Ferry_Irwandi",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUhAGQCYkbWCuGZSTePa1zGIXOQesxMX3C9nBNKZCOHoYy2a-_naadMpmx&s=10",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Ferry Irwandi"
+    ]
+  },
+  {
+    "id": "person_1077",
+    "name": "Tara Arts",
+    "aliases": [
+      "Tara Arts"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Tara Arts."
+    ],
+    "wikiTitle": "Tara_Arts",
+    "imageUrl": "https://api.duniagames.co.id/api/content/upload/file/1311794791577435649.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Tara Arts"
+    ]
+  },
+  {
+    "id": "person_1078",
+    "name": "Mister Aloy",
+    "aliases": [
+      "Mister Aloy"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten komedi.",
+      "Dia juga memiliki karir di musik, yaitu sebagai DJ.",
+      "Namanya mulai dikenal luas dari stream temannya yaitu Reza Arap."
+    ],
+    "wikiTitle": "Mister_Aloy",
+    "imageUrl": "https://i.pinimg.com/736x/b3/7e/d3/b37ed3abeaddce7bffaf0adb1e720ce7.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Mister Aloy",
+      "Aloy"
+    ]
+  },
+  {
+    "id": "person_1079",
+    "name": "Panji Petualang",
+    "aliases": [
+      "Panji Petualang"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Panji Petualang."
+    ],
+    "wikiTitle": "Panji_Petualang",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT5cmrDXS_toONOR720nNX6ALEPWrcnqY4xOtXVmwsewzOF9L4oDT5kEU&s=10",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Panji Petualang"
+    ]
+  },
+  {
+    "id": "person_1080",
+    "name": "Luthfi Halimawan",
+    "aliases": [
+      "Luthfi Halimawan"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Luthfi Halimawan."
+    ],
+    "wikiTitle": "Luthfi_Halimawan",
+    "imageUrl": "https://i.pinimg.com/736x/28/5d/08/285d089e1554acf0770c5b7a4ec07224.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Luthfi Halimawan"
+    ]
+  },
+  {
+    "id": "person_1081",
+    "name": "Sule",
+    "aliases": [
+      "Sule"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Sule."
+    ],
+    "wikiTitle": "Sule",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sule_Sutisna%2C_Ini_Talk_Show%2C_07.21.jpg/250px-Sule_Sutisna%2C_Ini_Talk_Show%2C_07.21.jpg?utm_source=id.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Sule"
+    ]
+  },
+  {
+    "id": "person_1082",
+    "name": "Andre Taulany",
+    "aliases": [
+      "Andre Taulany"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Andre Taulany."
+    ],
+    "wikiTitle": "Andre_Taulany",
+    "imageUrl": "https://cloud.jpnn.com/photo/arsip/normal/2023/08/03/andre-taulany-kembali-tampil-di-layar-kaca-net-dalam-program-t75i.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Andre Taulany"
+    ]
+  },
+  {
+    "id": "person_1083",
+    "name": "Mark Rober",
+    "aliases": [
+      "Mark Rober"
+    ],
+    "category": "creator",
+    "nationality": "Internasional",
+    "profession": "Kreator konten dan figur digital",
+    "hints": [
+      "Tokoh ini dikenal di bidang kreator konten dan figur digital.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Mark Rober."
+    ],
+    "wikiTitle": "Mark_Rober",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mark_Rober_2020.jpg/1280px-Mark_Rober_2020.jpg?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Mark Rober"
+    ]
+  },
+  {
+    "id": "person_1084",
+    "name": "Alexander the Great",
+    "aliases": [
+      "Alexander the Great"
+    ],
+    "category": "history",
+    "nationality": "Internasional",
+    "profession": "Tokoh sejarah dan peradaban",
+    "hints": [
+      "Tokoh ini dikenal di bidang tokoh sejarah dan peradaban.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Alexander the Great."
+    ],
+    "wikiTitle": "Alexander_the_Great",
+    "imageUrl": "https://i.pinimg.com/736x/d8/c3/3a/d8c33a86441bbe1478b7fbd03ffa983f.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Alexander the Great"
+    ]
+  },
+  {
+    "id": "person_1085",
+    "name": "Genghis Khan",
+    "aliases": [
+      "Genghis Khan"
+    ],
+    "category": "history",
+    "nationality": "Internasional",
+    "profession": "Tokoh sejarah dan peradaban",
+    "hints": [
+      "Tokoh ini dikenal di bidang tokoh sejarah dan peradaban.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Genghis Khan."
+    ],
+    "wikiTitle": "Genghis_Khan",
+    "imageUrl": "https://i.pinimg.com/1200x/51/c6/46/51c64679c6179feed686244d527c4960.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Genghis Khan"
+    ]
+  },
+  {
+    "id": "person_1086",
+    "name": "Ahmad Yani",
+    "aliases": [
+      "Ahmad Yani"
+    ],
+    "category": "history",
+    "nationality": "Indonesia",
+    "profession": "Tokoh sejarah dan peradaban",
+    "hints": [
+      "Tokoh ini dikenal di bidang tokoh sejarah dan peradaban.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Ahmad Yani."
+    ],
+    "wikiTitle": "Ahmad_Yani",
+    "imageUrl": "https://i.pinimg.com/1200x/32/2f/67/322f679b073a317636297c4c20f27f2c.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Ahmad Yani"
+    ]
+  },
+  {
+    "id": "person_1087",
+    "name": "Vincent van Gogh",
+    "aliases": [
+      "Vincent van Gogh"
+    ],
+    "category": "history",
+    "nationality": "Internasional",
+    "profession": "Tokoh sejarah dan peradaban",
+    "hints": [
+      "Tokoh ini dikenal di bidang tokoh sejarah dan peradaban.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Vincent van Gogh."
+    ],
+    "wikiTitle": "Vincent_van_Gogh",
+    "imageUrl": "https://i.pinimg.com/736x/0f/a3/bf/0fa3bff41361653cd852bbced256ce58.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Vincent van Gogh"
+    ]
+  },
+  {
+    "id": "person_1088",
+    "name": "Pablo Picasso",
+    "aliases": [
+      "Pablo Picasso"
+    ],
+    "category": "history",
+    "nationality": "Internasional",
+    "profession": "Tokoh sejarah dan peradaban",
+    "hints": [
+      "Tokoh ini dikenal di bidang tokoh sejarah dan peradaban.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Pablo Picasso."
+    ],
+    "wikiTitle": "Pablo_Picasso",
+    "imageUrl": "https://i.pinimg.com/1200x/22/ea/ea/22eaeaed79de20677ac2474da2ccabc9.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Pablo Picasso"
+    ]
+  },
+  {
+    "id": "person_1089",
+    "name": "Christopher Columbus",
+    "aliases": [
+      "Christopher Columbus"
+    ],
+    "category": "history",
+    "nationality": "Internasional",
+    "profession": "Tokoh sejarah dan peradaban",
+    "hints": [
+      "Tokoh ini dikenal di bidang tokoh sejarah dan peradaban.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Christopher Columbus."
+    ],
+    "wikiTitle": "Christopher_Columbus",
+    "imageUrl": "https://i.pinimg.com/736x/08/8b/2b/088b2bfe124026e5f92b8863f9c34519.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Christopher Columbus"
+    ]
+  },
+  {
+    "id": "person_1090",
+    "name": "Gajah Mada",
+    "aliases": [
+      "Gajah Mada"
+    ],
+    "category": "history",
+    "nationality": "Indonesia",
+    "profession": "Tokoh sejarah dan peradaban",
+    "hints": [
+      "Tokoh ini dikenal di bidang tokoh sejarah dan peradaban.",
+      "Namanya dikenal luas melalui kiprah dan karya di bidang tersebut.",
+      "Nama tokoh yang harus ditebak adalah Gajah Mada."
+    ],
+    "wikiTitle": "Gajah_Mada",
+    "imageUrl": "https://img.inews.id/media/1050/files/inews_new/2021/04/02/ilustrasi_patih_gajah_mada_foto_wikipedia.jpg",
+    "imageSource": "Wikipedia API fallback",
+    "acceptedAnswers": [
+      "Gajah Mada"
     ]
   }
 ];

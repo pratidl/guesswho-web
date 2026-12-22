@@ -322,7 +322,7 @@ export const FAMOUS_PEOPLE = [
       "Albumnya yang dirilis tahun 1982 menjadi album musik terlaris sepanjang sejarah dunia.",
       "Sosok berjuluk \"King of Pop\" pelantun hits abadi \"Thriller\", \"Billie Jean\", dan \"Beat It\"."
     ],
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/960px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageUrl": "https://media.newyorker.com/photos/5b86ded37b50300447d167eb/master/pass/StFelix-Michael-Jackson.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Michael Jackson",
@@ -365,7 +365,7 @@ export const FAMOUS_PEOPLE = [
       "Merupakan penyanyi wanita solo pertama di Indonesia yang sukses menggelar konser tunggal di Stadion Utama Gelora Bung Karno.",
       "Penyanyi bersuara merdu pelantun lagu \"Mantan Terindah\", \"Kali Kedua\", dan \"Jatuh Hati\"."
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Raisa_at_LA_Lights_Music_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageUrl": "https://cdn.tatlerasia.com/tatlerasia/i/2026/07/09005802-raissa_cover_1280x1600.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Raisa",
@@ -386,7 +386,7 @@ export const FAMOUS_PEOPLE = [
       "Sangat piawai dalam memerankan berbagai karakter biopik dan drama secara totalitas.",
       "Aktor pemeran B.J. Habibie dalam \"Habibie & Ainun\" serta Bossman dalam \"My Stupid Boss\"."
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Reza_Rahadian_Actor_of_the_Year_ICA_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageUrl": "https://assets.promediateknologi.id/crop/0x0:0x0/1200x0/webp/photo/2022/06/29/1911985857.jpeg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Reza Rahadian",
@@ -408,7 +408,7 @@ export const FAMOUS_PEOPLE = [
       "Dikenal juga sebagai aktivis lingkungan dan pelindung satwa liar dunia.",
       "Memenangkan Academy Award (Oscar) lewat film \"The Revenant\" dan membintangi film epik \"Titanic\" serta \"Inception\"."
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageUrl": "https://cdn.britannica.com/65/227665-050-D74A477E/American-actor-Leonardo-DiCaprio-2016.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Leonardo DiCaprio",
@@ -431,7 +431,7 @@ export const FAMOUS_PEOPLE = [
       "Memerankan karakter Neo yang dapat menghindari peluru di dunia virtual film sci-fi legendaris The Matrix.",
       "Pemeran pembunuh bayaran legendaris pencinta anjing dalam waralaba film aksi \"John Wick\"."
     ],
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg/960px-Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageUrl": "https://i.guim.co.uk/img/media/d080da48fee755dd1d201685c07694e8b3cd189c/0_268_2800_3395/master/2800.jpg?width=700&quality=85&auto=format&fit=max&s=b0f79b69fc1e04b81278fa4ccb7f11be",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Keanu Reeves",
@@ -475,7 +475,7 @@ export const FAMOUS_PEOPLE = [
       "Identik dengan nomor punggung 7 dan selebrasi gol khas melompat sambil berteriak \"Siuuu!\".",
       "Kapten timnas Portugal pencetak gol internasional terbanyak yang pernah membela MU, Real Madrid, dan Juventus."
     ],
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/960px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageUrl": "https://i.pinimg.com/1200x/3b/af/79/3baf7973f227e007e6b3d18c7aec6e22.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Cristiano Ronaldo",
@@ -500,7 +500,7 @@ export const FAMOUS_PEOPLE = [
       "Memegang rekor dunia pemenang penghargaan Ballon d'Or terbanyak sepanjang sejarah yaitu 8 kali.",
       "Kapten tim nasional Argentina yang berhasil mengangkat trofi Juara Piala Dunia FIFA 2022 di Qatar."
     ],
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageUrl": "https://i.pinimg.com/736x/c7/b2/4e/c7b24efe2effb692793ff42466e0273d.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Lionel Messi",
@@ -523,7 +523,7 @@ export const FAMOUS_PEOPLE = [
       "Pernah meraih gelar Juara Dunia IBF dan juara Indonesia Open sebanyak 6 kali.",
       "Legenda bulu tangkis Indonesia peraih Medali Emas Olimpiade Athena 2004."
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Badminton-taufik_hidayat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageUrl": "https://i.pinimg.com/736x/b3/14/8e/b3148efc0117fb39493a1807d9d00b9b.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Taufik Hidayat",
@@ -545,7 +545,7 @@ export const FAMOUS_PEOPLE = [
       "Meraih 8 medali emas Olimpiade dan mendominasi nomor lari 100 meter dan 200 meter.",
       "Manusia tercepat di bumi pemegang rekor dunia lari 100 meter dengan waktu 9,58 detik."
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Usain_Bolt_smiling_Berlin_2009.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageUrl": "https://i.pinimg.com/1200x/45/b5/d1/45b5d16bf2a2d67cf519ca206fc8d28d.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Usain Bolt",
@@ -568,7 +568,7 @@ export const FAMOUS_PEOPLE = [
       "Identik dengan nomor jersey 23 dan sepatu legendaris berlogo orang melompat.",
       "Pemain basket terhebat sepanjang masa yang dijuluki \"Air Jordan\"."
     ],
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Michael_jordan_admad_rashad_%2851276390562%29_%28cropped%29.jpg/960px-Michael_jordan_admad_rashad_%2851276390562%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageUrl": "https://i.pinimg.com/736x/e4/84/61/e48461d17f807a374d35c9150ceee099.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "Michael Jordan",
@@ -615,7 +615,7 @@ export const FAMOUS_PEOPLE = [
       "Menggagas proyek lingkungan berskala global seperti Team Trees dan Team Seas.",
       "Kreator individu dengan jumlah subscriber YouTube terbanyak di dunia bernama asli Jimmy Donaldson."
     ],
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/MrBeast_in_2026_%28cropped_4%29.png/960px-MrBeast_in_2026_%28cropped_4%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageUrl": "https://i.pinimg.com/736x/3d/e0/0f/3de00f29fded86644361fad7e78e0162.jpg",
     "imageSource": "Wikimedia Commons",
     "acceptedAnswers": [
       "MrBeast",

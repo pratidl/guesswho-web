@@ -75,7 +75,7 @@ assert(ranked[0].name === 'Bob' && ranked[0].rank === 1, 'Player ranking correct
 
 console.log('\n=== TEST 4: Dataset Integrity ===');
 assert(FAMOUS_PEOPLE.length >= 30, `Dataset has ${FAMOUS_PEOPLE.length} figures (minimum 30 required)`);
-assert(CATEGORIES.length >= 10, `Has all required categories (${CATEGORIES.length})`);
+assert(CATEGORIES.length === 8, `Keeps the 8 category cards from the approved UI (${CATEGORIES.length})`);
 
 const ids = new Set();
 let duplicates = 0;
@@ -85,12 +85,12 @@ for (const person of FAMOUS_PEOPLE) {
   if (ids.has(person.id)) duplicates++;
   ids.add(person.id);
 
-  if (!person.id || !person.name || !person.category || !person.nationality || !person.profession || !person.hints || person.hints.length < 3 || !person.imageUrl) {
+  if (!person.id || !person.name || !person.category || !person.nationality || !person.profession || !person.hints || person.hints.length < 3 || (!person.imageUrl && !person.wikiTitle)) {
     missingFields++;
   }
 }
 assert(duplicates === 0, 'All person IDs are unique');
-assert(missingFields === 0, 'All persons have complete structured fields & at least 3 hints');
+assert(missingFields === 0, 'All persons have complete fields, 3 hints, and an image URL or Wikipedia lookup title');
 
 const randomized5 = getGameQuestions('all', 5);
 assert(randomized5.length === 5, 'Can fetch 5 randomized questions');

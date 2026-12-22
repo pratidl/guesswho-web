@@ -180,6 +180,17 @@ export default function App() {
     );
   }, []);
 
+  // Sync custom admin-added people to every client.
+  useEffect(() => {
+    if (!db) return undefined;
+    return onValue(ref(db, 'adminOverrides/customPeople'), (snapshot) => {
+      const value = snapshot.val();
+      const list = Array.isArray(value) ? value : (value && typeof value === 'object' ? Object.values(value) : []);
+      localStorage.setItem('guesswho_custom_people', JSON.stringify(list));
+      window.dispatchEvent(new Event('guesswho-overrides-updated'));
+    });
+  }, []);
+
   // Subscribe to multiplayer room updates
   useEffect(() => {
     if (!roomCode) return;
