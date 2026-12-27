@@ -64,9 +64,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Proklamator & Presiden RI ke-1",
     "hints": [
-      "Tokoh ini dikenal dengan sebutan \"Bung Karno\".",
-      "Merupakan Proklamator Kemerdekaan Indonesia pada 17 Agustus 1945.",
-      "Presiden pertama Republik Indonesia yang menggagas ideologi Pancasila."
+      "Ia belajar teknik sipil di Bandung pada masa kolonial.",
+      "Pidatonya pada 1 Juni 1945 memperkenalkan istilah Pancasila.",
+      "Presiden pertama RI ini membacakan teks Proklamasi bersama Hatta."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Presiden_Sukarno.jpg/960px-Presiden_Sukarno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (Public Domain)",
@@ -89,9 +89,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Presiden RI ke-7",
     "hints": [
-      "Pernah menjabat sebagai Wali Kota Surakarta dan Gubernur DKI Jakarta.",
-      "Identik dengan gaya kepemimpinan \"blusukan\" dan kemeja putih.",
-      "Presiden Republik Indonesia yang menjabat selama dua periode (2014-2024)."
+      "Ia pernah mengekspor mebel dari Jawa Tengah.",
+      "Dari kursi Wali Kota Solo, ia beralih memimpin Jakarta.",
+      "Presiden ketujuh RI ini sering blusukan dengan kemeja putih."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Joko_Widodo_2019_official_portrait.jpg/960px-Joko_Widodo_2019_official_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (Official Presidential Portrait)",
@@ -113,9 +113,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Insinyur Dirgantara & Presiden RI ke-3",
     "hints": [
-      "Dikenal sebagai \"Mr. Crack\" berkat penemuan rumus faktor keretakan pada sayap pesawat terbang.",
-      "Mantan Menteri Riset dan Teknologi yang memimpin pembuatan pesawat N-250 Gatotkaca.",
-      "Presiden ke-3 Republik Indonesia yang kisahnya diabadikan dalam film Habibie & Ainun."
+      "Ia pernah merancang pesawat terbang di Jerman.",
+      "Ia memimpin pengembangan pesawat N-250 Gatotkaca di Bandung.",
+      "Kisah cinta presiden ketiga RI ini dengan Ainun diangkat ke layar lebar."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/B._J._Habibie%2C_President_of_Indonesia_portrait.jpg/960px-B._J._Habibie%2C_President_of_Indonesia_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -137,9 +137,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Presiden AS ke-44",
     "hints": [
-      "Pernah menghabiskan masa kecilnya bersekolah di daerah Menteng, Jakarta.",
-      "Dikenal dengan slogan kampanye ikonik \"Yes We Can\".",
-      "Presiden Afrika-Amerika pertama dalam sejarah Amerika Serikat dan penerima Nobel Perdamaian."
+      "Ia pernah tinggal di Menteng saat masih SD.",
+      "Senator asal Illinois ini berkampanye dengan slogan “Yes We Can”.",
+      "Ia menjadi presiden kulit hitam pertama Amerika Serikat."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/960px-President_Barack_Obama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (White House Official)",
@@ -160,9 +160,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Presiden AS ke-16",
     "hints": [
-      "Memimpin negaranya melewati Perang Saudara Amerika (American Civil War).",
-      "Menyampaikan pidato bersejarah Gettysburg Address yang menggemakan prinsip demokrasi.",
-      "Presiden Amerika Serikat yang berhasil menghapuskan perbudakan melalui Emancipation Proclamation."
+      "Ia pernah bekerja sebagai pengacara di Illinois.",
+      "Ia menyampaikan pidato singkat di Gettysburg saat Perang Saudara.",
+      "Presiden AS yang mengeluarkan Proklamasi Emansipasi ini tampil di uang lima dolar."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (Library of Congress)",
@@ -183,9 +183,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Afrika Selatan",
     "profession": "Pejuang Anti-Apartheid & Presiden Afrika Selatan",
     "hints": [
-      "Menghabiskan 27 tahun masa hidupnya dipenjara di Pulau Robben demi memperjuangkan kesetaraan.",
-      "Dianugerahi Nobel Perdamaian pada tahun 1993 atas perjuangannya meruntuhkan rezim apartheid.",
-      "Presiden berkulit hitam pertama Afrika Selatan yang dipanggil secara terhormat \"Madiba\"."
+      "Ia membuka kantor hukum bersama Oliver Tambo di Johannesburg.",
+      "Ia menjalani sebagian dari 27 tahun masa tahanannya di Pulau Robben.",
+      "Pejuang antiapartheid ini menjadi presiden kulit hitam pertama Afrika Selatan."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/960px-Nelson_Mandela_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -206,9 +206,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Ekonom & Menteri Keuangan RI",
     "hints": [
-      "Pernah menjabat sebagai Direktur Pelaksana (Managing Director) di Bank Dunia (World Bank).",
-      "Kerap dinobatkan sebagai Menteri Keuangan Terbaik di Asia Pasifik oleh berbagai majalah internasional.",
-      "Menteri Keuangan Republik Indonesia yang memimpin berbagai reformasi perpajakan dan keuangan negara."
+      "Ekonom kelahiran Bandar Lampung ini meraih gelar doktor di Illinois.",
+      "Ia pernah menjabat direktur pelaksana Bank Dunia.",
+      "Ia mengelola APBN sebagai menteri keuangan di era SBY dan Jokowi."
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Sri_Mulyani%2C_Menteri_Keuangan_%282021%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (Kemenkeu RI)",
@@ -229,9 +229,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Inggris (Britania Raya)",
     "profession": "Perdana Menteri Britania Raya",
     "hints": [
-      "Dikenal dengan pidato-pidato bersemangatnya seperti \"We shall fight on the beaches\".",
-      "Pernah memenangkan Hadiah Nobel Kesusastraan pada tahun 1953.",
-      "Perdana Menteri legendaris Inggris yang memimpin Sekutu memenangkan Perang Dunia II."
+      "Buku dan pidatonya mengantarkannya meraih Nobel Sastra 1953.",
+      "Ia sering difoto dengan cerutu dan dua jari membentuk huruf V.",
+      "Perdana Menteri Inggris ini memimpin negaranya melawan Hitler pada Perang Dunia II."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/960px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons (Library and Archives Canada)",
@@ -251,9 +251,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Jerman",
     "profession": "Kanselir Jerman (2005-2021)",
     "hints": [
-      "Berlatar belakang doktor ilmu fisika kuantum sebelum terjun penuh ke dunia politik.",
-      "Diberi julukan \"Pemimpin De Facto Uni Eropa\" dan \"Iron Chancellor Wanita\".",
-      "Kanselir wanita pertama Jerman yang memimpin negaranya selama 16 tahun berturut-turut."
+      "Ia meneliti kimia kuantum sebelum terjun ke politik.",
+      "Kedua tangannya kerap membentuk belah ketupat saat berfoto.",
+      "Kanselir perempuan pertama Jerman ini menjabat selama 16 tahun."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Angela_Merkel_2019_cropped.jpg/960px-Angela_Merkel_2019_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -273,9 +273,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Musisi & Penyanyi Balada Legendaris",
     "hints": [
-      "Memiliki basis penggemar fanatik bernama \"OI\".",
-      "Lagu-lagunya sarat kritik sosial, seperti \"Surat Buat Wakil Rakyat\" dan \"Bongkar\".",
-      "Legenda musik Indonesia yang membawakan lagu abadi \"Bento\" dan \"Ibu\"."
+      "Ia pernah mengamen dan tampil di acara hajatan.",
+      "Para penggemarnya membentuk organisasi bernama Orang Indonesia atau Oi.",
+      "Penyanyi bersuara berat ini membawakan “Bento” dan “Bongkar” bersama Swami."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Iwan_Fals%2C_2015_%28cropped%29.jpg/960px-Iwan_Fals%2C_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -295,9 +295,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Inggris (Britania Raya)",
     "profession": "Vokalis Band Legendaris Queen",
     "hints": [
-      "Dikenal dengan rentang vokal 4 oktaf yang spektakuler dan aksi panggung teatrikal.",
-      "Penampilannya pada konser Live Aid 1985 di Stadion Wembley dinobatkan sebagai salah satu konser rock terbaik sepanjang masa.",
-      "Vokalis utama Queen yang menciptakan lagu mahakarya \"Bohemian Rhapsody\" dan \"We Are the Champions\"."
+      "Ia lahir di Zanzibar dan pernah bersekolah di India.",
+      "Di Live Aid 1985, ia mengajak penonton Wembley berbalas vokal.",
+      "Vokalis Queen ini menulis dan menyanyikan “Bohemian Rhapsody”."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg/960px-Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -318,9 +318,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Penyanyi, Penari & \"King of Pop\"",
     "hints": [
-      "Mempopulerkan gerakan tari ikonik \"Moonwalk\" dan sarung tangan putih berhias kristal.",
-      "Albumnya yang dirilis tahun 1982 menjadi album musik terlaris sepanjang sejarah dunia.",
-      "Sosok berjuluk \"King of Pop\" pelantun hits abadi \"Thriller\", \"Billie Jean\", dan \"Beat It\"."
+      "Ia memulai karier di panggung bersama empat kakaknya.",
+      "Video musik “Thriller” menampilkan koreografi bersama sekelompok zombi.",
+      "Pelantun “Billie Jean” ini identik dengan moonwalk dan satu sarung tangan putih."
     ],
     "imageUrl": "https://media.newyorker.com/photos/5b86ded37b50300447d167eb/master/pass/StFelix-Michael-Jackson.jpg",
     "imageSource": "Wikimedia Commons",
@@ -340,9 +340,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Penyanyi & Pencipta Lagu Papan Atas",
     "hints": [
-      "Memulai karier musik dari genre country sebelum bertransisi menjadi mega popstar global.",
-      "Memecahkan rekor konser dunia lewat \"The Eras Tour\" dan menjadi musisi wanita dengan rekor Grammy terbanyak kategori Album of the Year.",
-      "Penyanyi lagu hits \"Blank Space\", \"Shake It Off\", dan \"Cruel Summer\" dengan sebutan fans \"Swifties\"."
+      "Saat remaja, ia pindah ke Tennessee untuk mengejar karier musik country.",
+      "Ia memberi judul salah satu albumnya sesuai tahun kelahirannya, 1989.",
+      "Pelantun “Love Story” dan “Blank Space” ini menggelar The Eras Tour."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/960px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -361,9 +361,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Penyanyi Pop R&B Indonesia",
     "hints": [
-      "Melejit lewat single perdananya \"Serba Salah\" pada tahun 2011.",
-      "Merupakan penyanyi wanita solo pertama di Indonesia yang sukses menggelar konser tunggal di Stadion Utama Gelora Bung Karno.",
-      "Penyanyi bersuara merdu pelantun lagu \"Mantan Terindah\", \"Kali Kedua\", dan \"Jatuh Hati\"."
+      "Ia pernah menjadi vokalis band yang kemudian dikenal sebagai Vierratale.",
+      "Ia berduet dengan Isyana Sarasvati dalam “Anganku Anganmu”.",
+      "Pelantun “Serba Salah” dan “Kali Kedua” ini menggelar konser tunggal di GBK."
     ],
     "imageUrl": "https://cdn.tatlerasia.com/tatlerasia/i/2026/07/09005802-raissa_cover_1280x1600.jpg",
     "imageSource": "Wikimedia Commons",
@@ -382,9 +382,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Aktor Film & Teater",
     "hints": [
-      "Salah satu aktor dengan koleksi Piala Citra Festival Film Indonesia (FFI) terbanyak.",
-      "Sangat piawai dalam memerankan berbagai karakter biopik dan drama secara totalitas.",
-      "Aktor pemeran B.J. Habibie dalam \"Habibie & Ainun\" serta Bossman dalam \"My Stupid Boss\"."
+      "Ia memerankan seniman Betawi dalam film Benyamin Biang Kerok.",
+      "Karakter bos bernama Bossman ia mainkan dalam My Stupid Boss.",
+      "Di film Habibie & Ainun, ia memerankan presiden ketiga RI bersama Bunga Citra Lestari."
     ],
     "imageUrl": "https://assets.promediateknologi.id/crop/0x0:0x0/1200x0/webp/photo/2022/06/29/1911985857.jpeg",
     "imageSource": "Wikimedia Commons",
@@ -404,9 +404,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Aktor Film Hollywood",
     "hints": [
-      "Meraih kepopuleran global luar biasa lewat perannya sebagai Jack Dawson di kapal mewah legendaris.",
-      "Dikenal juga sebagai aktivis lingkungan dan pelindung satwa liar dunia.",
-      "Memenangkan Academy Award (Oscar) lewat film \"The Revenant\" dan membintangi film epik \"Titanic\" serta \"Inception\"."
+      "Ia pernah memerankan penipu muda dalam Catch Me If You Can.",
+      "Perannya sebagai penyintas serangan beruang di The Revenant membuahkan Oscar.",
+      "Ia memerankan Jack, penumpang kapal yang jatuh cinta pada Rose di Titanic."
     ],
     "imageUrl": "https://cdn.britannica.com/65/227665-050-D74A477E/American-actor-Leonardo-DiCaprio-2016.jpg",
     "imageSource": "Wikimedia Commons",
@@ -427,9 +427,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Kanada",
     "profession": "Aktor Film Aksi",
     "hints": [
-      "Dikenal luas di kalangan penggemar karena sifatnya yang sangat ramah, rendah hati, dan dermawan.",
-      "Memerankan karakter Neo yang dapat menghindari peluru di dunia virtual film sci-fi legendaris The Matrix.",
-      "Pemeran pembunuh bayaran legendaris pencinta anjing dalam waralaba film aksi \"John Wick\"."
+      "Aktor kelahiran Beirut ini juga bermain bas di band Dogstar.",
+      "Sebagai Neo, ia harus memilih pil merah atau biru.",
+      "Ia memerankan pembunuh bayaran pencinta anjing dalam seri John Wick."
     ],
     "imageUrl": "https://i.guim.co.uk/img/media/d080da48fee755dd1d201685c07694e8b3cd189c/0_268_2800_3395/master/2800.jpg?width=700&quality=85&auto=format&fit=max&s=b0f79b69fc1e04b81278fa4ccb7f11be",
     "imageSource": "Wikimedia Commons",
@@ -448,9 +448,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Aktor & Produser Film Laga",
     "hints": [
-      "Terkemuka karena selalu melakukan aksi berbahaya (stunt) sendiri tanpa pemeran pengganti.",
-      "Membintangi film pilot jet tempur legendaris \"Top Gun\" dan sekuelnya Maverick.",
-      "Pemeran agen rahasia Ethan Hunt dalam serial film aksi spektakuler \"Mission: Impossible\"."
+      "Ia pernah berperan sebagai agen olahraga dalam Jerry Maguire.",
+      "Ia menerbangkan jet tempur di layar sebagai Maverick dalam Top Gun.",
+      "Sebagai Ethan Hunt di Mission: Impossible, ia kerap melakukan sendiri adegan berbahaya."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg/960px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -471,9 +471,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Portugal",
     "profession": "Pesepakbola Profesional",
     "hints": [
-      "Memenangkan 5 penghargaan Ballon d'Or dan 5 trofi Liga Champions UEFA.",
-      "Identik dengan nomor punggung 7 dan selebrasi gol khas melompat sambil berteriak \"Siuuu!\".",
-      "Kapten timnas Portugal pencetak gol internasional terbanyak yang pernah membela MU, Real Madrid, dan Juventus."
+      "Ia mengawali karier profesional bersama Sporting CP di Portugal.",
+      "Ia meraih Ballon d’Or bersama Manchester United dan Real Madrid.",
+      "Kapten Portugal bernomor tujuh ini merayakan gol dengan teriakan “Siuuu!”."
     ],
     "imageUrl": "https://i.pinimg.com/1200x/3b/af/79/3baf7973f227e007e6b3d18c7aec6e22.jpg",
     "imageSource": "Wikimedia Commons",
@@ -496,9 +496,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Argentina",
     "profession": "Pesepakbola Profesional",
     "hints": [
-      "Mendapatkan julukan \"La Pulga\" (Si Kutu) karena postur tubuhnya yang lincah dan dribbling magis.",
-      "Memegang rekor dunia pemenang penghargaan Ballon d'Or terbanyak sepanjang sejarah yaitu 8 kali.",
-      "Kapten tim nasional Argentina yang berhasil mengangkat trofi Juara Piala Dunia FIFA 2022 di Qatar."
+      "Ia lahir di Rosario dan bermain untuk tim junior Newell’s Old Boys.",
+      "Di Barcelona, ia membentuk trio penyerang bersama Suárez dan Neymar.",
+      "Kapten Argentina bernomor sepuluh ini mengangkat trofi Piala Dunia 2022."
     ],
     "imageUrl": "https://i.pinimg.com/736x/c7/b2/4e/c7b24efe2effb692793ff42466e0273d.jpg",
     "imageSource": "Wikimedia Commons",
@@ -519,9 +519,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Pemain Bulu Tangkis (Tunggal Putra)",
     "hints": [
-      "Terkenal di dunia bulu tangkis dengan pukulan \"backhand smash\" tercepat yang sangat mematikan.",
-      "Pernah meraih gelar Juara Dunia IBF dan juara Indonesia Open sebanyak 6 kali.",
-      "Legenda bulu tangkis Indonesia peraih Medali Emas Olimpiade Athena 2004."
+      "Ia menaklukkan Lin Dan di final Kejuaraan Dunia 2005.",
+      "Pemain tunggal putra ini terkenal dengan pukulan smes backhand.",
+      "Ia membawa pulang emas bulu tangkis Indonesia dari Olimpiade Athena 2004."
     ],
     "imageUrl": "https://i.pinimg.com/736x/b3/14/8e/b3148efc0117fb39493a1807d9d00b9b.jpg",
     "imageSource": "Wikimedia Commons",
@@ -541,9 +541,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Jamaika",
     "profession": "Pelari Cepat (Sprinter)",
     "hints": [
-      "Dijuluki \"Lightning Bolt\" dan terkenal dengan pose selebrasi kilat menunjuk ke angkasa.",
-      "Meraih 8 medali emas Olimpiade dan mendominasi nomor lari 100 meter dan 200 meter.",
-      "Manusia tercepat di bumi pemegang rekor dunia lari 100 meter dengan waktu 9,58 detik."
+      "Saat kecil di Jamaika, ia gemar bermain kriket.",
+      "Di Berlin, ia menuntaskan lari 100 meter dalam 9,58 detik.",
+      "Sprinter Jamaika ini berpose seperti pemanah usai melewati garis finis."
     ],
     "imageUrl": "https://i.pinimg.com/1200x/45/b5/d1/45b5d16bf2a2d67cf519ca206fc8d28d.jpg",
     "imageSource": "Wikimedia Commons",
@@ -564,9 +564,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Pemain Bola Basket Legendaris",
     "hints": [
-      "Menghantarkan Chicago Bulls meraih 6 kali kejuaraan NBA pada era 1990-an.",
-      "Identik dengan nomor jersey 23 dan sepatu legendaris berlogo orang melompat.",
-      "Pemain basket terhebat sepanjang masa yang dijuluki \"Air Jordan\"."
+      "Ia membawa tim kampus North Carolina menjuarai NCAA pada 1982.",
+      "Ia sempat meninggalkan NBA untuk bermain bisbol profesional.",
+      "Bintang Chicago Bulls bernomor 23 ini meraih enam cincin juara NBA."
     ],
     "imageUrl": "https://i.pinimg.com/736x/e4/84/61/e48461d17f807a374d35c9150ceee099.jpg",
     "imageSource": "Wikimedia Commons",
@@ -588,9 +588,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Podcaster, Presenter & Mantan Mentalis",
     "hints": [
-      "Mengawali karier di dunia hiburan sebagai pesulap mentalis ternama di Indonesia.",
-      "Pernah menjadi pembawa acara talkshow televisi \"Hitam Putih\" selama bertahun-tahun.",
-      "Pemilik siniar YouTube raksasa \"Close The Door\" dengan tagline \"5, 4, 3, 2, 1, and Close The Door\"."
+      "Ia pernah memperkenalkan metode diet yang disingkat OCD.",
+      "Sebelum fokus di YouTube, mentalis ini memandu acara Hitam Putih.",
+      "Podcaster berkepala plontos ini membuka obrolan dengan “Close the Door”."
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Deddy_Corbuzier%2C_Netmediatama%2C_03.38.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons",
@@ -611,9 +611,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "YouTuber & Filantropis",
     "hints": [
-      "Dikenal dengan video tantangan bernilai jutaan dolar, donasi besar-besaran, dan membuat replika Squid Game di dunia nyata.",
-      "Menggagas proyek lingkungan berskala global seperti Team Trees dan Team Seas.",
-      "Kreator individu dengan jumlah subscriber YouTube terbanyak di dunia bernama asli Jimmy Donaldson."
+      "Salah satu video awalnya memperlihatkan ia menghitung sampai 100.000.",
+      "Ia menggagas Team Trees dan Team Seas bersama Mark Rober.",
+      "YouTuber ini membuat ulang Squid Game dengan hadiah 456.000 dolar."
     ],
     "imageUrl": "https://i.pinimg.com/736x/3d/e0/0f/3de00f29fded86644361fad7e78e0162.jpg",
     "imageSource": "Wikimedia Commons",
@@ -634,9 +634,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Penulis, Komika & Konten Kreator",
     "hints": [
-      "Memulai popularitasnya melalui blog pribadi yang kemudian diterbitkan menjadi buku best-seller bertema hewan seperti \"Kambing Jantan\".",
-      "Pelopor gelombang Stand-up Comedy di Indonesia dan sutradara serial web \"Malam Minggu Miko\".",
-      "Penulis sekaligus komedian Indonesia yang menikah dengan Anissa Aziza."
+      "Cerita di blog pribadinya terbit menjadi buku Kambing Jantan.",
+      "Komika ini menulis dan memerankan tokoh utama Malam Minggu Miko.",
+      "Penulis Cinta Brontosaurus ini menyutradarai sekaligus membintangi film Single."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Raditya_Dika_on_Interview_GoGirl_TV.jpg/960px-Raditya_Dika_on_Interview_GoGirl_TV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -658,9 +658,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Gaming Streamer & Content Creator",
     "hints": [
-      "Menamai para penonton setianya dengan julukan \"Bocil Kematian\".",
-      "Sering melakukan streaming game seru di YouTube yang dipadukan dengan drama teatrikal lucu dan cosplay.",
-      "Streamer asal Manado bernama asli Brando Franco Windah yang sering menggalang dana amal ratusan juta rupiah."
+      "Ia pernah bekerja di hotel sebelum rutin melakukan siaran langsung.",
+      "Ia sering menyiapkan kostum dan adegan drama untuk menutup sesi bermain gim.",
+      "Streamer Indonesia ini menyapa para penontonnya dengan sebutan “bocil kematian”."
     ],
     "imageUrl": "https://i.pinimg.com/736x/c5/fa/25/c5fa25a74ace1a1b5e351626a4bf6936.jpg",
     "imageSource": "Wikimedia Commons",
@@ -683,9 +683,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Pahlawan Nasional & Pelopor Emansipasi Wanita",
     "hints": [
-      "Surat-surat korespondensinya kepada sahabatnya di Belanda dikumpulkan menjadi buku \"Habis Gelap Terbitlah Terang\".",
-      "Memperjuangkan hak pendidikan dan kesetaraan derajat bagi kaum perempuan pribumi.",
-      "Pahlawan emansipasi wanita asal Jepara yang hari kelahirannya diperingati setiap tanggal 21 April."
+      "Ia rutin berkirim surat dengan sahabat penanya di Belanda.",
+      "Surat-surat perempuan asal Jepara ini terbit dalam Habis Gelap Terbitlah Terang.",
+      "Hari kelahiran pejuang pendidikan perempuan ini diperingati setiap 21 April."
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/COLLECTIE_TROPENMUSEUM_Portret_van_Raden_Ajeng_Kartini_TMnr_10018776.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons (Tropenmuseum)",
@@ -707,9 +707,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Indonesia",
     "profession": "Pahlawan Nasional Pejuang Perang Aceh",
     "hints": [
-      "Melanjutkan perjuangan memimpin perang gerilya melawan penjajah Belanda setelah suaminya, Teuku Umar, gugur di medan perang.",
-      "Tetap gigih bertempur di hutan belantara meski usianya telah menua dan pandangannya mulai rabun.",
-      "Srikandi pahlawan wanita legendaris dari tanah rencong Aceh."
+      "Ia menghabiskan masa pengasingannya di Sumedang, Jawa Barat.",
+      "Ia tetap memimpin perlawanan meski penglihatannya kian melemah.",
+      "Pejuang perempuan Aceh ini melanjutkan perjuangan suaminya, Teuku Umar."
     ],
     "imageUrl": "https://www.biografiku.com/wp-content/uploads/2011/09/Cut-Nyak-Dhien-_-duniabebaz.com_.jpg",
     "imageSource": "Wikimedia Commons (Tropenmuseum)",
@@ -731,9 +731,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "India",
     "profession": "Pemimpin Spiritual & Pejuang Kemerdekaan India",
     "hints": [
-      "Mengajarkan gerakan perlawanan tanpa kekerasan (Ahimsa) dan pembangkangan sipil damai (Satyagraha).",
-      "Memimpin aksi \"Pawai Garam\" (Salt March) sejauh ratusan mil untuk menentang monopoli kolonial Inggris.",
-      "Bapak bangsa India yang dihormati di seluruh dunia dengan sebutan \"Mahatma\" (Jiwa Agung)."
+      "Ia pernah bekerja sebagai pengacara di Afrika Selatan.",
+      "Ia memimpin Pawai Garam menuju Dandi untuk menentang monopoli Inggris.",
+      "Pemimpin kemerdekaan India ini memperjuangkan perlawanan tanpa kekerasan."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/960px-Mahatma-Gandhi%2C_studio%2C_1931.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -754,9 +754,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Prancis",
     "profession": "Kaisar Prancis & Tokoh Militer",
     "hints": [
-      "Menyusun kitab hukum sipil \"Code Napoleon\" yang menjadi fondasi dasar hukum modern di banyak negara eropa.",
-      "Menguasai sebagian besar daratan Eropa melalui peperangan sengit di awal abad ke-19.",
-      "Kaisar legendaris Prancis yang akhirnya terkalahkan dalam pertempuran Waterloo."
+      "Ia lahir di Pulau Korsika dan memulai karier militer di satuan artileri.",
+      "Ia kembali berkuasa setelah melarikan diri dari Pulau Elba.",
+      "Kaisar Prancis ini kalah dalam Pertempuran Waterloo pada 1815."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/960px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -775,9 +775,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Jerman / Swiss / AS",
     "profession": "Fisikawan Teoretis",
     "hints": [
-      "Meraih Penghargaan Nobel Fisika pada tahun 1921 atas penjelasannya tentang efek fotolistrik.",
-      "Fotonya yang menjulurkan lidah menjadi salah satu foto paling ikonik dalam budaya populer sains.",
-      "Fisikawan jenius penemu Teori Relativitas dan perumus persamaan massa-energi paling terkenal di dunia: E = mc²."
+      "Ia pernah memeriksa permohonan paten di Bern, Swiss.",
+      "Penjelasannya tentang efek fotolistrik mengantarkannya meraih Nobel Fisika.",
+      "Fisikawan berambut acak-acakan ini merumuskan teori relativitas dan persamaan E = mc²."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/960px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -797,9 +797,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Inggris (Britania Raya)",
     "profession": "Fisikawan, Matematikawan & Astronom",
     "hints": [
-      "Menerbitkan buku mahakarya \"Philosophiae Naturalis Principia Mathematica\" pada tahun 1687.",
-      "Mengembangkan ilmu kalkulus matematika serta hukum gerak gerak mekanika klasik.",
-      "Ilmuwan yang terinspirasi oleh buah apel jatuh hingga berhasil merumuskan Hukum Gravitasi Universal."
+      "Ia pernah memimpin lembaga pencetak uang logam Inggris.",
+      "Dengan prisma, ia menguraikan cahaya putih menjadi berbagai warna.",
+      "Kisah apel jatuh sering dikaitkan dengan gagasannya tentang gravitasi."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg/960px-Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -821,9 +821,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Polandia / Prancis",
     "profession": "Fisikawan & Kimiawan",
     "hints": [
-      "Melakukan penelitian perintis tentang fenomena radioaktivitas (istilah yang diciptakannya sendiri).",
-      "Menemukan dua unsur kimia baru dalam tabel periodik: Polonium dan Radium.",
-      "Satu-satunya orang dalam sejarah sains yang memenangkan dua Hadiah Nobel dalam dua bidang ilmu berbeda (Fisika dan Kimia)."
+      "Ia menamai salah satu unsur temuannya untuk menghormati tanah kelahirannya, Polandia.",
+      "Bersama suaminya, ia menemukan polonium dan radium.",
+      "Ia menjadi orang pertama yang meraih Nobel di bidang fisika dan kimia."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/960px-Marie_Curie_c._1920s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -844,9 +844,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Serbia / Amerika Serikat",
     "profession": "Penemu, Insinyur Listrik & Visioner",
     "hints": [
-      "Terlibat dalam persaingan sengit \"War of the Currents\" (Perang Arus Listrik) melawan Thomas Edison.",
-      "Menemukan kumparan frekuensi tinggi (Tesla Coil) dan berkontribusi besar pada perkembangan gelombang radio nirkabel.",
-      "Penemu jenius sistem kelistrikan Arus Bolak-balik (Alternating Current / AC) yang menerangi dunia modern."
+      "Ia pernah bekerja di perusahaan milik Thomas Edison.",
+      "Ia mengembangkan motor induksi yang menggunakan arus bolak-balik.",
+      "Nama penemu kelahiran Smiljan ini dipakai sebagai merek mobil listrik yang dipimpin Elon Musk."
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tesla_circa_1890.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "imageSource": "Wikimedia Commons",
@@ -866,9 +866,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Penemu & Pengusaha",
     "hints": [
-      "Mendirikan laboratorium riset industri modern di Menlo Park, New Jersey, dan memegang lebih dari 1.000 hak paten.",
-      "Menemukan alat perekam dan pemutar suara pertama di dunia yang disebut fonograf (phonograph).",
-      "Penemu bola lampu pijar praktis yang mengubah peradaban manusia dengan ungkapan terkenal: \"Genius is 1% inspiration, 99% perspiration\"."
+      "Ia membangun laboratorium tempat para penemu bekerja bersama di Menlo Park.",
+      "Fonograf buatannya bisa merekam dan memutar kembali suara.",
+      "Penemu Amerika ini mengembangkan lampu pijar yang tahan lama dan bisa dipasarkan."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/960px-Thomas_Edison2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -889,9 +889,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Afrika Selatan / AS",
     "profession": "Pebisnis Teknologi & Pengusaha Visioner",
     "hints": [
-      "Mendirikan perusahaan antariksa komersial SpaceX dengan ambisi mewujudkan pendaratan manusia di planet Mars.",
-      "Memimpin produsen mobil listrik tercanggih dunia Tesla, Inc. dan membeli platform media sosial Twitter/X.",
-      "Miliarder eksentrik dunia pelopor Neuralink, Starlink, dan The Boring Company."
+      "Ia ikut mendirikan Zip2 bersama adiknya, Kimbal.",
+      "Perusahaan antariksa miliknya mengembangkan roket Falcon 9.",
+      "Bos Tesla dan SpaceX ini membeli Twitter lalu mengubah namanya menjadi X."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg/960px-Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -912,9 +912,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Pendiri Apple Inc. & Visioner Desain",
     "hints": [
-      "Mendirikan studio animasi legendaris Pixar yang melahirkan film Toy Story.",
-      "Dikenal dengan gaya busana khas celana jeans dan turtle neck hitam saat presentasi keynote peluncuran produk.",
-      "Pendiri Apple yang merevolusi industri komputer pribadi, musik digital dengan iPod, dan smartphone dengan iPhone."
+      "Ia pernah memimpin studio animasi yang menghasilkan Toy Story.",
+      "Saat meluncurkan produk, ia sering memakai atasan hitam berleher tinggi.",
+      "Pendiri Apple ini memperkenalkan iPhone pertama pada 2007."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Steve_Jobs_Headshot_2010_%28cropped_4%29.jpg/960px-Steve_Jobs_Headshot_2010_%28cropped_4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
@@ -935,9 +935,9 @@ export const FAMOUS_PEOPLE = [
     "nationality": "Amerika Serikat",
     "profession": "Pendiri Microsoft & Filantropis Dunia",
     "hints": [
-      "Mendirikan yayasan kemanusiaan raksasa \"Bill & Melinda Gates Foundation\" untuk memberantas penyakit polio dan kemiskinan.",
-      "Menjadi orang terkaya di dunia selama bertahun-tahun di era 1990-an dan 2000-an.",
-      "Sosok pengembang sistem operasi komputer Microsoft Windows yang digunakan di seluruh penjuru dunia."
+      "Saat bersekolah di Lakeside, ia berteman dengan Paul Allen.",
+      "Ia meninggalkan Harvard untuk membangun perusahaan perangkat lunak.",
+      "Ia mendirikan Microsoft bersama Paul Allen dan ikut memopulerkan Windows."
     ],
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg/960px-Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageSource": "Wikimedia Commons",
