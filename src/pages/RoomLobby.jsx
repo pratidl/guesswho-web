@@ -14,9 +14,9 @@ import RoomCode from '../components/RoomCode.jsx';
 import { CATEGORIES } from '../data/people.js';
 
 import {
+  MAX_PLAYERS,
   updateRoomSettings,
-  startRoomGame,
-  leaveRoom
+  startRoomGame
 } from '../services/roomService.js';
 
 import { soundService } from '../services/soundService.js';
@@ -72,7 +72,7 @@ export default function RoomLobby({
     soundService.playTick();
 
     try {
-      await startRoomGame(room.code, settings);
+      await startRoomGame(room.code, settings, playerId);
     } catch (error) {
       console.error('Failed to start game:', error);
       setStarting(false);
@@ -84,11 +84,7 @@ export default function RoomLobby({
     soundService.playTick();
 
     try {
-      if (room?.code && playerId) {
-        await leaveRoom(room.code, playerId);
-      }
-
-      onLeave();
+      await onLeave();
     } catch (error) {
       console.error('Gagal keluar room:', error);
     }
@@ -135,7 +131,7 @@ export default function RoomLobby({
             </div>
 
             <span className="lobby-player-count">
-              {playerList.length}/8
+              {playerList.length}/{MAX_PLAYERS}
             </span>
           </div>
 

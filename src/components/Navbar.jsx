@@ -1,10 +1,14 @@
-import React from 'react';
-import { Play, User, Trophy, LogOut } from 'lucide-react';
+import React, { useState } from 'react';
+import { Play, User, Trophy, LogOut, Menu, X } from 'lucide-react';
 import logoImg from '../assets/logo_2.png';
 
 export default function Navbar({ currentScreen, onNavigate, userProfile, onLogout }) {
+  const [open, setOpen] = useState(false);
+  const multi = ['lobby','room-entry','game-multi','results-multi'].includes(currentScreen);
   return (
-    <header className="main-navbar">
+    <header className={multi ? 'main-navbar gw-nav' : 'main-navbar'}
+      onKeyDown={e => { if (e.key === 'Escape') setOpen(false); }}
+      onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
       {/* LOGO UTUH & NYATU */}
       <div
         className="navbar-logo"
@@ -32,7 +36,12 @@ export default function Navbar({ currentScreen, onNavigate, userProfile, onLogou
       </div>
 
       {/* NAVIGATION */}
-      <nav className="navbar-menu">
+      {multi && <button className="gw-menu" type="button" aria-expanded={open}
+        aria-controls="gw-navigation" onClick={() => setOpen(!open)}>
+        {open ? <X size={18}/> : <Menu size={18}/>} Menu
+      </button>}
+      <nav id="gw-navigation" className={open ? 'navbar-menu gw-open' : 'navbar-menu'}
+        onClick={() => setOpen(false)}>
         <button
           className={`nav-link ${
             currentScreen === 'home' ? 'nav-active' : ''

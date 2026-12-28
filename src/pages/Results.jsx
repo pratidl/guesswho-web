@@ -1,5 +1,5 @@
 
-import React, { useEffect, useMemo, useRef } from 'react';
+import React, { useEffect, useRef } from 'react';
 import {
   Trophy,
   CheckCircle2,
@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 
 import { soundService } from '../services/soundService.js';
+import { MatchResults } from '../components/Leaderboard.jsx';
 import { saveBestScore } from '../services/accountService.js';
 
 export default function Results({
@@ -36,52 +37,13 @@ export default function Results({
   // DATA RONDE
   // =====================================
 
-  const roundData = useMemo(() => {
-    if (!isMulti) {
-      const data = soloData || results || {};
-      return rounds ?? data.rounds ?? [];
-    }
-
-    const answers = player.roundAnswers || {};
-    const questions = room?.questions || [];
-
-    return Object.keys(answers)
-      .sort((a, b) => Number(a) - Number(b))
-      .map((key) => {
-        const answer = answers[key] || {};
-
-        return {
-          person: questions[Number(key)] || {},
-          isCorrect: Boolean(answer.isCorrect),
-          score: Number(answer.score) || 0,
-          timeTaken: Number(answer.timeTaken) || 0,
-          guess: answer.guess || ''
-        };
-      });
-  }, [
-    isMulti,
-    soloData,
-    results,
-    rounds,
-    player.roundAnswers,
-    room?.questions
-  ]);
-
   const data = soloData || results || {};
-
+  const roundData = rounds ?? data.rounds ?? [];
+  const snapshot = room?.finalStandings?.find(row => row.id === playerId);
   const finalScore = isMulti
-    ? Number(player.score) || 0
+    ? Number(snapshot?.score ?? player.score) || 0
     : Number(totalScore ?? data.totalScore ?? 0);
-
-  const total = isMulti
-    ? room?.questions?.length || room?.settings?.roundCount || roundData.length
-    : totalQuestions ?? data.totalQuestions ?? roundData.length;
-
-  const category = isMulti
-    ? room?.settings?.category === 'all'
-      ? 'Semua Kategori'
-      : room?.settings?.category || 'Multiplayer'
-    : categoryName ?? data.categoryName ?? 'Semua Kategori';
+  const total = totalQuestions ?? data.totalQuestions ?? roundData.length;
 
   const correctAnswers = roundData.filter(
     (round) => round.isCorrect
@@ -100,7 +62,7 @@ export default function Results({
     ? (totalTime / roundData.length).toFixed(1)
     : '0.0';
 
-  const wrongAnswers = Math.max(0, roundData.length - correctAnswers);
+
 
   // =====================================
   // HIGH SCORE
@@ -156,6 +118,11 @@ export default function Results({
   // =====================================
   // NAVIGATION
   // =====================================
+
+  if (isMulti && room) {
+    return <MatchResults room={room} playerId={playerId}
+      onReplay={onPlayAgain} onHome={onBackHome || onBackToHome} />;
+  }
 
   const handlePlayAgain = () => {
     soundService.playTick();

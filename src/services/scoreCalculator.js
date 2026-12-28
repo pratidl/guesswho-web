@@ -54,15 +54,28 @@ export function calculateAverageTime(roundResults) {
  */
 export function rankPlayers(players) {
   if (!players || !Array.isArray(players)) return [];
-  const sorted = [...players].sort((a, b) => {
-    if ((b.score || 0) !== (a.score || 0)) {
-      return (b.score || 0) - (a.score || 0);
-    }
-    return (a.totalTimeTaken || 0) - (b.totalTimeTaken || 0);
+  const sorted = [...players].sort((a, b) =>
+    b.score - a.score || (a.totalTimeTaken || 0) - (b.totalTimeTaken || 0) ||
+    (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)
+  );
+  let rank = 0;
+  return sorted.map((p, i) => {
+    const prev = sorted[i - 1];
+    if (!prev || p.score !== prev.score || p.totalTimeTaken !== prev.totalTimeTaken) rank = i + 1;
+    return { ...p, rank };
   });
+}
 
-  return sorted.map((p, idx) => ({
-    ...p,
-    rank: idx + 1
+// A missed round counts for its full duration, including for late arrivals.
+// Keep only display fields in the result snapshot, never guesses or questions.
+export function matchStandings(room) {
+  const duration = Number(room.settings?.roundDuration) || 30;
+  const rounds = (room.currentRoundIndex || 0) + (room.status === 'finished' ? 0 : 1);
+  return rankPlayers(Object.values(room.players || {}).map(p => {
+    let totalTimeTaken = 0;
+    for (let r = 0; r < rounds; r++) {
+      totalTimeTaken += Number(p.roundAnswers?.[r]?.timeTaken ?? duration);
+    }
+    return { id: p.id, name: p.name || 'Pemain', score: Number(p.score) || 0, totalTimeTaken };
   }));
 }

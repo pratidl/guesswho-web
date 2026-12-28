@@ -1,8 +1,11 @@
-import { ref, set, get, update, remove, onValue, off, runTransaction } from 'firebase/database';
+import { ref, set, update, onValue, serverTimestamp, runTransaction } from 'firebase/database';
 import { db, isFirebaseConfigured } from './firebaseService.js';
 import { getGameQuestions } from '../data/people.js';
 import { syncPeopleOverridesFromFirebase } from './peopleOverridesService.js';
+import { matchStandings } from './scoreCalculator.js';
+import { secondsLeft } from './roundClock.js';
 
+export const MAX_PLAYERS = 20;
 const ROOMS_STORAGE_KEY = 'guesswho_local_rooms';
 const BROADCAST_CHANNEL_NAME = 'guesswho_multiplayer_sync';
 
@@ -46,6 +49,8 @@ function getLocalRooms() {
 function saveLocalRooms(rooms) {
   try {
     localStorage.setItem(ROOMS_STORAGE_KEY, JSON.stringify(rooms));
+    // Storage and BroadcastChannel skip the sender.
+    window.dispatchEvent(new Event('guesswho-local-room'));
     if (broadcastChannel) {
       broadcastChannel.postMessage({ type: 'ROOM_UPDATE', timestamp: Date.now() });
     }
@@ -106,67 +111,28 @@ export async function createRoom({ hostName, hostId, settings }) {
 export async function joinRoom(code, { playerId, playerName }) {
   const cleanCode = (code || '').trim().toUpperCase();
 
-  if (isFirebaseConfigured && db) {
-    const roomRef = ref(db, `rooms/${cleanCode}`);
-    const snapshot = await get(roomRef);
-    if (!snapshot.exists()) {
-      throw new Error(`Room dengan kode ${cleanCode} tidak ditemukan!`);
-    }
-
-    const room = snapshot.val();
+  const avatarSeed = Math.floor(Math.random() * 100);
+  // Check capacity on each transaction retry. Rejoining never overwrites a score.
+  let reason;
+  const joined = await changeRoom(cleanCode, room => {
     if (room.status === 'finished') {
-      throw new Error('Permainan pada room ini telah selesai.');
+      reason = 'Permainan pada room ini telah selesai.';
+      return;
     }
-
-    const playerList = Object.values(room.players || {});
-    if (playerList.length >= 8 && !room.players?.[playerId]) {
-      throw new Error('Room sudah penuh (maksimal 8 pemain).');
+    const players = room.players ??= {};
+    const previous = players[playerId];
+    if (!previous && Object.keys(players).length >= MAX_PLAYERS) {
+      reason = `Room sudah penuh (maksimal ${MAX_PLAYERS} pemain).`;
+      return;
     }
-
-    const updatedPlayerData = {
-      id: playerId,
-      name: playerName,
-      score: room.players?.[playerId]?.score || 0,
-      isHost: room.players?.[playerId]?.isHost || false,
-      isConnected: true,
-      avatarSeed: room.players?.[playerId]?.avatarSeed || Math.floor(Math.random() * 100),
-      roundAnswers: room.players?.[playerId]?.roundAnswers || {}
+    players[playerId] = {
+      ...(previous || { id: playerId, score: 0, avatarSeed }),
+      name: playerName, isHost: room.hostId === playerId, isConnected: true
     };
-
-    await update(ref(db, `rooms/${cleanCode}/players/${playerId}`), updatedPlayerData);
-    return { code: cleanCode };
-  } else {
-    // Local fallback
-    const rooms = getLocalRooms();
-    const room = rooms[cleanCode];
-
-    if (!room) {
-      throw new Error(`Room dengan kode ${cleanCode} tidak ditemukan!`);
-    }
-
-    if (room.status === 'finished') {
-      throw new Error('Permainan pada room ini telah selesai.');
-    }
-
-    const playerList = Object.values(room.players || {});
-    if (playerList.length >= 8 && !room.players?.[playerId]) {
-      throw new Error('Room sudah penuh (maksimal 8 pemain).');
-    }
-
-    room.players = room.players || {};
-    room.players[playerId] = {
-      id: playerId,
-      name: playerName,
-      score: room.players[playerId]?.score || 0,
-      isHost: room.players[playerId]?.isHost || false,
-      isConnected: true,
-      avatarSeed: room.players[playerId]?.avatarSeed || Math.floor(Math.random() * 100),
-      roundAnswers: room.players[playerId]?.roundAnswers || {}
-    };
-
-    saveLocalRooms(rooms);
-    return { code: cleanCode };
-  }
+    return room;
+  });
+  if (!joined) throw new Error(reason || `Room dengan kode ${cleanCode} tidak ditemukan!`);
+  return { code: cleanCode };
 }
 
 /**
@@ -191,7 +157,7 @@ export function subscribeToRoom(code, onUpdate, onError) {
       }
     );
 
-    return () => off(roomRef, 'value', listener);
+    return listener;
   } else {
     // Local storage & BroadcastChannel real-time subscription
     const notify = () => {
@@ -219,12 +185,14 @@ export function subscribeToRoom(code, onUpdate, onError) {
       broadcastChannel.addEventListener('message', handleBroadcast);
     }
     window.addEventListener('storage', handleStorageEvent);
+    window.addEventListener('guesswho-local-room', notify);
 
     return () => {
       if (broadcastChannel) {
         broadcastChannel.removeEventListener('message', handleBroadcast);
       }
       window.removeEventListener('storage', handleStorageEvent);
+      window.removeEventListener('guesswho-local-room', notify);
     };
   }
 }
@@ -249,240 +217,146 @@ export async function updateRoomSettings(code, newSettings) {
   }
 }
 
-/**
- * Start the multiplayer game (Host only)
- */
-export async function startRoomGame(code, settings) {
-  const cleanCode = (code || '').trim().toUpperCase();
+// A joining client can have a cold cache. Returning null for an empty
+// first read lets Firebase compare the cached value and retry with real data.
+// An absent room must never be created by a join.
+async function changeRoom(code, change) {
+  const key = code.trim().toUpperCase();
+  if (isFirebaseConfigured && db) {
+    const result = await runTransaction(ref(db, 'rooms/' + key),
+      room => room ? change(room) : null, { applyLocally: false });
+    return result.committed && result.snapshot.exists();
+  }
+  const write = () => {
+    const rooms = getLocalRooms();
+    const updated = rooms[key] && change(rooms[key]);
+    if (updated === undefined) return false;
+    if (updated === null) delete rooms[key];
+    else rooms[key] = updated;
+    saveLocalRooms(rooms);
+    return true;
+  };
+  return globalThis.navigator?.locks
+    ? navigator.locks.request(ROOMS_STORAGE_KEY, write)
+    : write();
+}
+
+function startTimestamp() {
+  return isFirebaseConfigured && db ? serverTimestamp() : Date.now();
+}
+
+function matchesRound(room, expected, status) {
+  return room.status === status &&
+    room.currentRoundIndex === expected.index &&
+    Number.isFinite(expected.start) && room.roundStartTime === expected.start;
+}
+
+export async function startRoomGame(code, settings, playerId) {
   const count = settings?.roundCount || 5;
   const category = settings?.category || 'all';
-  const duration = settings?.roundDuration || 30;
-
-  // Pull admin-edited photos, answers and hints before generating the shared question set.
-  try { await syncPeopleOverridesFromFirebase(); } catch (error) { console.warn('[GuessWho] Gagal menyinkronkan override tokoh sebelum multiplayer:', error); }
+  const duration = Number(settings?.roundDuration || 30);
+  try { await syncPeopleOverridesFromFirebase(); }
+  catch (error) { console.warn('[GuessWho] Gagal menyinkronkan override tokoh:', error); }
   const questions = getGameQuestions(category, count);
-  const now = Date.now();
+  if (!questions.length) throw new Error('Pertanyaan tidak tersedia.');
 
-  const updates = {
-    status: 'playing',
-    currentRoundIndex: 0,
-    roundStartTime: now,
-    roundEndTime: now + duration * 1000,
-    questions
-  };
+  const started = await changeRoom(code, room => {
+    if (room.hostId !== playerId || room.status !== 'lobby' ||
+        room.settings?.category !== category || room.settings?.roundCount !== count ||
+        Number(room.settings?.roundDuration) !== duration) return;
+    for (const player of Object.values(room.players || {})) {
+      player.score = 0;
+      delete player.roundAnswers;
+    }
+    delete room.finalStandings;
+    room.status = 'playing';
+    room.currentRoundIndex = 0;
+    room.roundStartTime = startTimestamp();
+    delete room.roundEndTime;
+    room.questions = questions;
+    return room;
+  });
+  if (!started) throw new Error('Room berubah. Periksa pengaturan lalu coba lagi.');
+}
 
-  if (isFirebaseConfigured && db) {
-    const roomRef = ref(db, `rooms/${cleanCode}`);
-    const roomSnapshot = await get(roomRef);
-    const playerUpdates = {};
+export function submitRoomAnswer(code, playerId, expected, answer, offset) {
+  return changeRoom(code, room => {
+    const player = room.players?.[playerId];
+    if (!player || !matchesRound(room, expected, 'playing') ||
+        !(secondsLeft(expected.start, room.settings.roundDuration, offset) > 0) ||
+        player.roundAnswers?.[expected.index]) return;
+    player.roundAnswers ??= {};
+    player.roundAnswers[expected.index] = answer;
+    if (answer.isCorrect && answer.score > 0) {
+      player.score = (Number(player.score) || 0) + Number(answer.score);
+    }
+    return room;
+  });
+}
 
-    // Setiap game baru dimulai dengan skor dan jawaban ronde yang bersih.
-    Object.keys(roomSnapshot.val()?.players || {}).forEach((pId) => {
-      playerUpdates[`players/${pId}/score`] = 0;
-      playerUpdates[`players/${pId}/roundAnswers`] = {};
-    });
-
-    await update(roomRef, { ...updates, ...playerUpdates });
-  } else {
-    const rooms = getLocalRooms();
-    if (rooms[cleanCode]) {
-      // Reset player scores & round answers for fresh game
-      Object.keys(rooms[cleanCode].players || {}).forEach((pId) => {
-        rooms[cleanCode].players[pId].score = 0;
-        rooms[cleanCode].players[pId].roundAnswers = {};
-      });
-
-      rooms[cleanCode] = {
-        ...rooms[cleanCode],
-        ...updates
+// Only the host closes a round. Fill missing answers in the same commit so
+// individual clients never submit their own timeout or race a correct answer.
+export function revealRoomRound(code, playerId, expected, offset) {
+  return changeRoom(code, room => {
+    if (room.hostId !== playerId || !matchesRound(room, expected, 'playing') ||
+        secondsLeft(expected.start, room.settings.roundDuration, offset) !== 0) return;
+    for (const player of Object.values(room.players || {})) {
+      player.roundAnswers ??= {};
+      player.roundAnswers[expected.index] ??= {
+        isCorrect: false, score: 0, timeTaken: room.settings.roundDuration, guess: 'WAKTU_HABIS'
       };
-      saveLocalRooms(rooms);
     }
-  }
+    room.status = 'round_reveal';
+    return room;
+  });
 }
 
-/**
- * Submit answer for the current round
- */
-export async function submitRoomAnswer(code, playerId, roundIndex, answerData) {
-  const cleanCode = (code || '').trim().toUpperCase();
-
-  if (isFirebaseConfigured && db) {
-    const playerAnswerRef = ref(
-      db,
-      `rooms/${cleanCode}/players/${playerId}/roundAnswers/${roundIndex}`
-    );
-
-    // Simpan jawaban satu kali per pemain per ronde. Transaksi mencegah
-    // skor terduplikasi ketika tombol diklik lebih dari sekali atau request diulang.
-    const answerTransaction = await runTransaction(playerAnswerRef, (current) => {
-      if (current !== null) return;
-      return answerData;
-    });
-
-    if (!answerTransaction.committed) return false;
-
-    if (answerData.isCorrect && Number(answerData.score) > 0) {
-      const scoreRef = ref(
-        db,
-        `rooms/${cleanCode}/players/${playerId}/score`
-      );
-
-      await runTransaction(scoreRef, (currentScore) => {
-        return (Number(currentScore) || 0) + Number(answerData.score);
-      });
-    }
-
-    return true;
-  } else {
-    const rooms = getLocalRooms();
-    const room = rooms[cleanCode];
-    if (room && room.players?.[playerId]) {
-      room.players[playerId].roundAnswers = room.players[playerId].roundAnswers || {};
-      
-      // Prevent double score addition if already answered this round
-      if (!room.players[playerId].roundAnswers[roundIndex]) {
-        room.players[playerId].roundAnswers[roundIndex] = answerData;
-        if (answerData.isCorrect && answerData.score > 0) {
-          room.players[playerId].score = (room.players[playerId].score || 0) + answerData.score;
-        }
-        saveLocalRooms(rooms);
-        return true;
-      }
-      return false;
-    }
-    return false;
-  }
-}
-
-/**
- * Triggers round reveal screen (Host or auto upon timeout/all answered)
- */
-export async function revealRoomRound(code) {
-  const cleanCode = (code || '').trim().toUpperCase();
-
-  if (isFirebaseConfigured && db) {
-    await update(ref(db, `rooms/${cleanCode}`), { status: 'round_reveal' });
-  } else {
-    const rooms = getLocalRooms();
-    if (rooms[cleanCode]) {
-      rooms[cleanCode].status = 'round_reveal';
-      saveLocalRooms(rooms);
-    }
-  }
-}
-
-/**
- * Move to next round or finish game if last round completed
- */
-export async function nextRoomRound(code, nextIndex, duration = 30) {
-  const cleanCode = (code || '').trim().toUpperCase();
-
-  const handleNext = (room) => {
-    const isFinished = nextIndex >= (room.questions?.length || 0);
-    const now = Date.now();
-    return {
-      status: isFinished ? 'finished' : 'playing',
-      currentRoundIndex: nextIndex,
-      roundStartTime: isFinished ? null : now,
-      roundEndTime: isFinished ? null : now + duration * 1000
-    };
-  };
-
-  if (isFirebaseConfigured && db) {
-    const snap = await get(ref(db, `rooms/${cleanCode}`));
-    if (snap.exists()) {
-      const room = snap.val();
-      const updates = handleNext(room);
-      await update(ref(db, `rooms/${cleanCode}`), updates);
-    }
-  } else {
-    const rooms = getLocalRooms();
-    if (rooms[cleanCode]) {
-      const updates = handleNext(rooms[cleanCode]);
-      rooms[cleanCode] = { ...rooms[cleanCode], ...updates };
-      saveLocalRooms(rooms);
-    }
-  }
+export function nextRoomRound(code, playerId, expected) {
+  return changeRoom(code, room => {
+    if (room.hostId !== playerId || !matchesRound(room, expected, 'round_reveal')) return;
+    const next = expected.index + 1;
+    const finished = next >= (room.questions?.length || 0);
+    // Save the match once. Leaving the results screen must not change the podium.
+    if (finished) room.finalStandings = matchStandings(room);
+    room.currentRoundIndex = next;
+    room.status = finished ? 'finished' : 'playing';
+    room.roundStartTime = finished ? null : startTimestamp();
+    delete room.roundEndTime;
+    return room;
+  });
 }
 
 /**
  * Restart room to lobby for another game
  */
-export async function resetRoomToLobby(code) {
-  const cleanCode = (code || '').trim().toUpperCase();
-
-  const resetData = {
-    status: 'lobby',
-    currentRoundIndex: 0,
-    roundStartTime: null,
-    roundEndTime: null,
-    questions: []
-  };
-
-  if (isFirebaseConfigured && db) {
-    const roomRef = ref(db, `rooms/${cleanCode}`);
-    const roomSnapshot = await get(roomRef);
-    const playerUpdates = {};
-
-    Object.keys(roomSnapshot.val()?.players || {}).forEach((pId) => {
-      playerUpdates[`players/${pId}/score`] = 0;
-      playerUpdates[`players/${pId}/roundAnswers`] = {};
-    });
-
-    await update(roomRef, { ...resetData, ...playerUpdates });
-  } else {
-    const rooms = getLocalRooms();
-    if (rooms[cleanCode]) {
-      // Reset scores and answers
-      Object.keys(rooms[cleanCode].players || {}).forEach((pId) => {
-        rooms[cleanCode].players[pId].score = 0;
-        rooms[cleanCode].players[pId].roundAnswers = {};
-      });
-      rooms[cleanCode] = { ...rooms[cleanCode], ...resetData };
-      saveLocalRooms(rooms);
+export function resetRoomToLobby(code, playerId) {
+  return changeRoom(code, room => {
+    if (room.hostId !== playerId || room.status !== 'finished') return;
+    for (const player of Object.values(room.players || {})) {
+      player.score = 0;
+      delete player.roundAnswers;
     }
-  }
+    delete room.finalStandings;
+    delete room.questions;
+    delete room.roundStartTime;
+    delete room.roundEndTime;
+    room.currentRoundIndex = 0;
+    room.status = 'lobby';
+    return room;
+  });
 }
 
-/**
- * Player leaves the room
- */
 export async function leaveRoom(code, playerId) {
   if (!code || !playerId) return;
-  const cleanCode = code.trim().toUpperCase();
-
-  if (isFirebaseConfigured && db) {
-    const playerRef = ref(db, `rooms/${cleanCode}/players/${playerId}`);
-    await remove(playerRef);
-
-    // If host left, check if other players exist and promote the first one
-    const roomSnap = await get(ref(db, `rooms/${cleanCode}`));
-    if (roomSnap.exists()) {
-      const room = roomSnap.val();
-      const remainingPlayers = Object.values(room.players || {});
-      if (remainingPlayers.length === 0) {
-        await remove(ref(db, `rooms/${cleanCode}`));
-      } else if (room.hostId === playerId) {
-        const nextHost = remainingPlayers[0];
-        await update(ref(db, `rooms/${cleanCode}`), { hostId: nextHost.id });
-        await update(ref(db, `rooms/${cleanCode}/players/${nextHost.id}`), { isHost: true });
-      }
+  await changeRoom(code, room => {
+    if (!room.players?.[playerId]) return;
+    delete room.players[playerId];
+    const ids = Object.keys(room.players).sort();
+    if (!ids.length) return null;
+    if (room.hostId === playerId) {
+      room.hostId = ids[0];
+      room.players[ids[0]].isHost = true;
     }
-  } else {
-    const rooms = getLocalRooms();
-    const room = rooms[cleanCode];
-    if (room && room.players?.[playerId]) {
-      delete room.players[playerId];
-      const remainingPlayers = Object.values(room.players || {});
-      if (remainingPlayers.length === 0) {
-        delete rooms[cleanCode];
-      } else if (room.hostId === playerId) {
-        const nextHost = remainingPlayers[0];
-        room.hostId = nextHost.id;
-        room.players[nextHost.id].isHost = true;
-      }
-      saveLocalRooms(rooms);
-    }
-  }
+    return room;
+  });
 }

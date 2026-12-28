@@ -16,6 +16,7 @@ import ScoreBoard from '../components/ScoreBoard.jsx';
 import Leaderboard from '../components/Leaderboard.jsx';
 import MascotGuide from '../components/MascotGuide.jsx';
 
+import { subscribeToClock, secondsLeft } from '../services/roundClock.js';
 import { useGameTimer } from '../hooks/useGameTimer.js';
 import { validateAnswer } from '../services/answerValidator.js';
 import { calculateScore } from '../services/scoreCalculator.js';
@@ -45,7 +46,19 @@ export default function Game({
   const isHost = isMultiplayer && room?.hostId === playerId;
 
   const [isAnswered, setIsAnswered] = useState(false);
-  const [isRevealed, setIsRevealed] = useState(false);
+  const [soloRevealed, setIsRevealed] = useState(false);
+  const isRevealed = isMultiplayer ? room?.status === 'round_reveal' : soloRevealed;
+  const [clockOffset, setClockOffset] = useState(null);
+  const [pending, setPending] = useState(false);
+  const [syncError, setSyncError] = useState('');
+  const start = room?.roundStartTime;
+  const code = room?.code;
+  const playing = room?.status === 'playing';
+  const synced = !isMultiplayer || secondsLeft(start, roundDuration, clockOffset) !== null;
+
+  useEffect(() => {
+    if (isMultiplayer) return subscribeToClock(setClockOffset);
+  }, [isMultiplayer]);
   const [feedback, setFeedback] = useState(null);
   const [soloScore, setSoloScore] = useState(0);
   const [lastAddedScore, setLastAddedScore] = useState(null);
@@ -64,10 +77,6 @@ export default function Game({
 
   useEffect(() => {
     if (isMultiplayer && room) {
-      if (room.status === 'round_reveal') {
-        setIsRevealed(true);
-      }
-
       const myAnswer =
         room.players?.[playerId]?.roundAnswers?.[currentRoundIndex];
 
@@ -78,7 +87,7 @@ export default function Game({
           setFeedback({
             isCorrect: myAnswer.isCorrect,
             message: myAnswer.isCorrect
-              ? `Jawaban Benar! (+${myAnswer.score} pts)`
+              ? `Jawaban Benar! (+${myAnswer.score ?? 0} pts)`
               : 'Menyerah / Salah',
             similarity: myAnswer.isCorrect ? 1.0 : 0
           });
@@ -94,48 +103,18 @@ export default function Game({
   ]);
 
   const handleTimeUp = () => {
+    if (isMultiplayer) return;
     setIsRevealed(true);
-
     if (!isAnswered) {
       soundService.playWrong();
-
       setFeedback({
         isCorrect: false,
         message: `Waktu Habis! Jawabannya adalah: ${currentPerson?.name}`,
         similarity: 0
       });
-
-      if (!isMultiplayer) {
-        setRoundStats((prev) => [
-          ...prev,
-          {
-            person: currentPerson,
-            isCorrect: false,
-            score: 0,
-            timeTaken: roundDuration
-          }
-        ]);
-      } else {
-        submitRoomAnswer(
-          room.code,
-          playerId,
-          currentRoundIndex,
-          {
-            isCorrect: false,
-            score: 0,
-            timeTaken: roundDuration,
-            guess: 'WAKTU_HABIS'
-          }
-        );
-      }
-    }
-
-    if (
-      isMultiplayer &&
-      isHost &&
-      room?.status !== 'round_reveal'
-    ) {
-      revealRoomRound(room.code);
+      setRoundStats(prev => [...prev, {
+        person: currentPerson, isCorrect: false, score: 0, timeTaken: roundDuration
+      }]);
     }
   };
 
@@ -147,12 +126,35 @@ export default function Game({
   } = useGameTimer({
     duration: roundDuration,
     resetKey: currentRoundIndex,
-    isActive: Boolean(currentPerson && !isRevealed),
+    isActive: Boolean(currentPerson && !isRevealed && synced && (!isMultiplayer || playing)),
     isRevealed,
     roundStartTime: isMultiplayer ? room?.roundStartTime : null,
-    roundEndTime: isMultiplayer ? room?.roundEndTime : null,
+    clockOffset: isMultiplayer ? clockOffset : 0,
     onTimeUp: handleTimeUp
   });
+
+  // Re-evaluate on reconnect and when a new host takes over at zero.
+  useEffect(() => {
+    if (!isHost || !synced || !playing || remainingTime !== 0 || !code) return;
+    let cancelled = false;
+    let retry;
+    const closeRound = async () => {
+      try {
+        if (await revealRoomRound(code, playerId, { index: currentRoundIndex, start }, clockOffset)) {
+          if (!cancelled) setSyncError('');
+          return;
+        }
+      } catch (error) {
+        console.error('Gagal mengakhiri ronde:', error);
+        if (!cancelled) setSyncError('Gagal menutup ronde. Mencoba lagi…');
+      }
+      if (!cancelled) retry = window.setTimeout(closeRound, 2000);
+    };
+    closeRound();
+    return () => { cancelled = true; window.clearTimeout(retry); };
+  }, [code, currentRoundIndex, start, clockOffset, playerId, playing, isHost, synced, remainingTime]);
+
+  const waiting = isMultiplayer && (!synced || !playing || remainingTime === 0);
 
   const effectiveHintCount = (() => {
     if (isRevealed) return 3;
@@ -184,19 +186,37 @@ export default function Game({
     }
   };
 
-  const handleSubmitAnswer = (userAnswer) => {
-    if (isAnswered || isRevealed || !currentPerson) return;
+  const handleSubmitAnswer = async (userAnswer) => {
+    if (isAnswered || isRevealed || !currentPerson || pending || waiting) return;
+    const left = isMultiplayer ? secondsLeft(start, roundDuration, clockOffset) : remainingTime;
+    if (isMultiplayer && !(left > 0)) return;
 
     const validation = validateAnswer(userAnswer, currentPerson);
 
     if (validation.isCorrect) {
       const score = calculateScore(
-        remainingTime,
+        left,
         roundDuration,
         1000
       );
 
-      const timeTaken = roundDuration - remainingTime;
+      const timeTaken = roundDuration - left;
+      if (isMultiplayer) {
+        setPending(true);
+        setSyncError('');
+        try {
+          const saved = await submitRoomAnswer(code, playerId,
+            { index: currentRoundIndex, start },
+            { isCorrect: true, score, timeTaken, guess: userAnswer }, clockOffset);
+          if (!saved) return;
+        } catch (error) {
+          console.error('Gagal mengirim jawaban:', error);
+          setSyncError('Jawaban belum tersimpan. Coba kirim lagi.');
+          return;
+        } finally {
+          setPending(false);
+        }
+      }
 
       soundService.playCorrect();
 
@@ -235,18 +255,6 @@ export default function Game({
         ]);
 
         setIsRevealed(true);
-      } else {
-        submitRoomAnswer(
-          room.code,
-          playerId,
-          currentRoundIndex,
-          {
-            isCorrect: true,
-            score,
-            timeTaken,
-            guess: userAnswer
-          }
-        );
       }
     } else {
       soundService.playWrong();
@@ -284,7 +292,7 @@ export default function Game({
     ]);
   };
 
-  const handleNextRound = () => {
+  const handleNextRound = async () => {
     soundService.playTick();
 
     const nextIdx = currentRoundIndex + 1;
@@ -305,8 +313,17 @@ export default function Game({
         });
       }
     } else {
-      if (isHost && room?.code) {
-        nextRoomRound(room.code, nextIdx, roundDuration);
+      if (isHost && code && synced && !pending && isRevealed) {
+        setPending(true);
+        setSyncError('');
+        try {
+          await nextRoomRound(code, playerId, { index: currentRoundIndex, start });
+        } catch (error) {
+          console.error('Gagal melanjutkan ronde:', error);
+          setSyncError('Gagal melanjutkan ronde. Coba lagi.');
+        } finally {
+          setPending(false);
+        }
       }
     }
   };
@@ -356,7 +373,7 @@ export default function Game({
   }
 
   return (
-    <div className="container game-page">
+    <div className={`container game-page${isMultiplayer ? ' game-multi' : ''}`}>
       <div className="game-topbar">
         <div className="game-score-area">
           <ScoreBoard
@@ -395,10 +412,16 @@ export default function Game({
       <div className="game-arena-layout">
         <div className="glass-panel game-main-card">
           <div className="game-timer-area">
-            <Timer
-              remainingTime={remainingTime}
-              totalDuration={roundDuration}
-            />
+            {isMultiplayer && !synced ? (
+              <span role="status">Menyinkronkan waktu dan koneksi…</span>
+            ) : (
+              <Timer remainingTime={isMultiplayer && isRevealed ? 0 : remainingTime}
+                totalDuration={roundDuration} />
+            )}
+            {synced && waiting && !isRevealed && (
+              <span role="status">Waktu habis. Menunggu konfirmasi host…</span>
+            )}
+            {syncError && <span role="alert">{syncError}</span>}
           </div>
 
           <div className="game-image-hints">
@@ -451,6 +474,7 @@ export default function Game({
               {(!isMultiplayer || isHost) && (
                 <button
                   onClick={handleNextRound}
+                  disabled={!synced || pending}
                   className="btn btn-primary game-next-button"
                 >
                   <span>
@@ -474,6 +498,7 @@ export default function Game({
             <div className="game-answer-area">
               <AnswerInput
                 onSubmitAnswer={handleSubmitAnswer}
+                disabled={waiting || pending}
                 onGiveUp={!isMultiplayer ? handleGiveUp : null}
                 isAnswered={isAnswered}
                 isRevealed={isRevealed}
@@ -487,10 +512,8 @@ export default function Game({
         {isMultiplayer && (
           <div className="glass-panel game-leaderboard">
             <Leaderboard
-              players={room?.players || {}}
+              room={room}
               currentPlayerId={playerId}
-              currentRoundIndex={currentRoundIndex}
-              showRoundStatus={true}
             />
           </div>
         )}

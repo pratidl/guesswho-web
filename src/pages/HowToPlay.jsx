@@ -154,16 +154,13 @@ export default function HowToPlay({ onNavigate }) {
               }}
             >
               <li>
-                <strong style={{ color: '#e5e7eb' }}>Detik ke-8:</strong> Petunjuk #1 (Profesi &amp;
-                Bidang Tokoh) terbuka.
+                <strong style={{ color: '#e5e7eb' }}>Detik ke-8:</strong> Petunjuk #1 terbuka.
               </li>
               <li>
-                <strong style={{ color: '#e5e7eb' }}>Detik ke-15:</strong> Petunjuk #2 (Negara Asal /
-                Kebangsaan) terbuka.
+                <strong style={{ color: '#e5e7eb' }}>Detik ke-15:</strong> Petunjuk #2 terbuka.
               </li>
               <li>
-                <strong style={{ color: '#e5e7eb' }}>Detik ke-22:</strong> Petunjuk #3 (Prestasi atau
-                Karya Kunci) terbuka.
+                <strong style={{ color: '#e5e7eb' }}>Detik ke-22:</strong> Petunjuk #3 terbuka.
               </li>
             </ul>
           </div>

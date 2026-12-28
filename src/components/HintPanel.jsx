@@ -129,7 +129,7 @@ export default function HintPanel({
                     marginBottom: '2px'
                   }}
                 >
-                  PETUNJUK #{idx + 1} - {hint.title}
+                  PETUNJUK #{idx + 1}
                 </div>
 
                 {isUnlocked ? (

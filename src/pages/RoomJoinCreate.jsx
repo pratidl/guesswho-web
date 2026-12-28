@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 
 import {
+  MAX_PLAYERS,
   createRoom,
   joinRoom
 } from '../services/roomService.js';
@@ -166,8 +167,7 @@ export default function RoomJoinCreate({ onJoinedRoom, onNavigate, playerId: acc
           <h1>Multiplayer Room</h1>
 
           <p className="room-description">
-            Bermain tebak foto bersama teman secara
-            real-time
+            Main tebak tokoh bersama hingga {MAX_PLAYERS} pemain.
           </p>
 
 

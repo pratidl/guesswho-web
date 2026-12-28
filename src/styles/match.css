@@ -1,0 +1,199 @@
+/* Room, live standings and the match podium. */
+.room-lobby-page .lobby-player-list {
+  max-height: min(54vh, 510px); overflow-y: auto; padding-right: 4px;
+}
+.lobby-player-list .lobby-player-item {flex: none}
+.lobby-player-name > span:first-child {min-width: 0; overflow-wrap: anywhere}
+.game-page.game-multi {max-width: 1100px !important; padding-bottom: 90px !important}
+.game-multi .game-arena-layout {grid-template-columns: minmax(0, 1fr)}
+.game-multi .game-arena-layout > * {min-width: 0}
+.game-multi .game-answer-area input {min-width: 0}
+@media (min-width: 915px) {
+  .game-multi .game-arena-layout:has(.game-leaderboard) {grid-template-columns: minmax(0, 1fr) clamp(302px, 30%, 326px)}
+}
+.game-multi .game-leaderboard {
+  padding: 0 !important;
+  border-color: #6e3da4 !important;
+  background: linear-gradient(155deg,#201431 0%,#100b1b 38%,#0d0915) !important;
+  box-shadow: 0 10px 38px #05010960;
+}
+.gw-board {
+  --muted: #b7adc9;
+  --net: #ffffff14;
+  --gold: #ffcf54;
+  --aqua: #57e9ed;
+  --cols: 28px minmax(0,1fr) auto;
+  font: 500 14px/1.35 var(--font-body);
+  font-variant-numeric: tabular-nums;
+  color: #faf8ff;
+  min-width: 0;
+  width: 100%;
+}
+.gw-board button {font-family: inherit; cursor:pointer}
+.gw-board :focus-visible {outline: 2px solid var(--aqua); outline-offset: -2px}
+.gw-live {padding: 17px 12px 12px}
+.gw-head, .gw-head span, .gw-jump, .gw-actions, .gw-actions button, .gw-title div, .gw-title p {
+  display: flex; align-items: center; gap: 8px;
+}
+.gw-head {padding: 0 5px; color: var(--gold)}
+.gw-head h2 {font-size: 18px; color:white; font-weight: 700}
+.gw-head span {margin-left:auto; font-size:12px; font-weight:700; color:#e0ccff; gap:6px}
+.gw-progress {padding: 10px 5px 14px; color:var(--muted); font-size:11.5px}
+.gw-progress div {margin-top: 8px; height:4px; background:#39304a; border-radius:5px}
+.gw-progress i {display:block; height:100%; background:linear-gradient(90deg,#a481ff,#59e4ee); border-radius:inherit; transition: width .25s}
+.gw-list {
+  position:relative; max-height: min(53vh,385px); overflow-y:auto;
+  list-style: none; scrollbar-width:thin; scrollbar-color:#594574 transparent;
+  border-radius:10px;
+}
+.gw-row, .gw-columns {
+  display:grid; grid-template-columns:var(--cols); gap:10px;
+  padding:9px 10px; align-items:center; text-align:left;
+}
+.gw-row {min-height:50px; border:1px solid transparent; border-bottom-color:var(--net)}
+.gw-row:last-child {border-bottom-color:transparent}
+.gw-row.gw-self {background:linear-gradient(105deg,#11303f,#132135); border-color:#278190; border-radius:10px}
+.gw-row.gw-self .gw-name {color:var(--aqua)}
+.gw-place {display:grid; place-items:center; width:26px; height:26px; border-radius:8px;
+  font: 700 13px var(--font-heading); color: var(--muted)}
+.gw-board [data-place="1"] {--metal:#ffd061; --tint:#97620f; --shine:#fff3bf}
+.gw-board [data-place="2"] {--metal:#cfd9ef; --tint:#596986; --shine:#f4f8ff}
+.gw-board [data-place="3"] {--metal:#ffa579; --tint:#944630; --shine:#ffd8ba}
+.gw-row:is([data-place="1"],[data-place="2"],[data-place="3"]) .gw-place {
+  color:#271929; background:linear-gradient(145deg,var(--shine),var(--metal)); box-shadow:inset 0 -2px #0002;
+}
+.gw-player, .gw-name bdi {min-width: 0; overflow-wrap:anywhere}
+.gw-name {display:flex; align-items:center; gap:6px; font-size:13.5px; font-weight:700}
+.gw-name svg {color: var(--gold); flex:none}
+.gw-name small {font-size:10px; font-weight:700; border-radius:5px; padding:3px 6px; background:#1a4858}
+.gw-status {display:block; font-size:11px; margin-top:3px; color:var(--muted)}
+.gw-status[data-done="true"] {color:#6be2b3}
+.gw-status b {color:var(--aqua); font-weight:600}
+.gw-points {text-align:right; font:700 16px/1.15 var(--font-heading)}
+.gw-points small {display:block; font:500 10px var(--font-body); color:var(--muted); margin-top:2px}
+.gw-jump {
+  margin-top:10px; width:100%; padding:12px;
+  background:#a593ff0e; border:1px solid #b798ff40; border-radius:9px;
+  color:#ddccff; font-size:12px; font-weight:600;
+}
+.gw-jump strong {color:var(--aqua)}
+.gw-jump span {margin-left:auto; color:#fff}
+.gw-jump:hover {background:#36254c}
+.gw-final {
+  max-width:730px; margin:auto; padding:30px 20px 94px;
+  text-align:center; --cols: 32px minmax(0,1fr) 76px 78px;
+}
+.gw-title div, .gw-title p, .gw-actions, .gw-actions button {justify-content:center}
+.gw-title div {text-transform:uppercase; font-weight:800; letter-spacing:2px; font-size:10.5px; color:var(--gold)}
+.gw-title h1 {font-size:clamp(32px,5vw,46px); line-height:1.12; font-weight:800; margin:8px 0}
+.gw-title h1 span {color:var(--gold)}
+.gw-title p, .gw-note {color:#d0c5df; font-size:12px}
+.gw-title i {background:#9a82b8; width:3px; height:3px; border-radius:50%}
+.gw-podium {
+  display:flex; align-items:flex-end; justify-content:center; gap:7px; margin:47px auto 0;
+  background:radial-gradient(ellipse at bottom,#9c5d2836,transparent 72%); max-width:600px;
+}
+.gw-step {width:33%; min-width:0; --height:85px; --size:54px}
+.gw-step[data-place="1"] {--height:108px; --size:68px}
+.gw-step[data-place="2"] {order:-1}
+.gw-step[data-place="3"] {--height:74px}
+.gw-medal {
+  position:relative; margin:0 auto -13px; width:var(--size); height:var(--size); border-radius:50%;
+  display:grid; place-items:center; background:linear-gradient(145deg,var(--shine),var(--metal) 55%,var(--tint));
+  box-shadow:0 0 0 4px #140e21, 0 0 24px -8px var(--metal), inset 0 0 0 3px var(--shine);
+  color:#312238;
+}
+.gw-medal b {
+  display:grid; place-items:center; position:absolute; bottom:-6px; right:-3px;
+  background:#1c112b; border:2px solid var(--metal); width:23px; height:23px; border-radius:50%;
+  font:800 12px var(--font-heading); color:var(--metal);
+}
+.gw-crown {position:absolute; top:-32px; color:var(--metal); fill:var(--metal); transform:rotate(-8deg)}
+.gw-platform {
+  color:var(--metal); min-height:var(--height); padding:24px 6px 10px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--tint) 46%,#1b1229),#161024);
+  border-radius:14px 14px 0 0; border-top:2px solid var(--metal);
+}
+.gw-platform bdi {display:block; color:white; font-weight:700; overflow-wrap:anywhere; font-size:15px}
+.gw-platform strong {display:block; margin-top:4px; font:800 19px var(--font-heading)}
+.gw-platform small {font-size:11px; font-weight:500}
+.gw-winners {display:grid; justify-items:center; gap:6px; margin:22px auto; color:var(--gold)}
+.gw-winners strong {font:700 22px var(--font-heading); color:white; overflow-wrap:anywhere}
+.gw-results-table {
+  background:linear-gradient(160deg,#201831,#100d1b 70%); border:1px solid #64408c;
+  padding:4px 12px 12px; border-radius:17px; box-shadow:0 16px 40px #07041255;
+}
+.gw-columns {
+  font:700 10.5px var(--font-body); letter-spacing:1px; text-transform:uppercase;
+  color:#c5b4dc; padding-block:12px; border-bottom:1px solid var(--net);
+}
+.gw-columns span:first-child {text-align:center}
+.gw-columns span:nth-last-child(-n+2), .gw-time {text-align:right}
+.gw-final .gw-list {max-height:min(39vh,340px); margin-top:4px}
+.gw-final .gw-row {min-height:45px}
+.gw-time {font-size:12px; color:var(--muted)}
+.gw-final .gw-points {color:var(--gold)}
+.gw-note {margin:13px auto; line-height:1.6; font-size:11.5px}
+.gw-actions {gap:12px; margin-top:18px}
+.gw-actions button {
+  background:#231632; color:white; border-radius:12px; padding:13px 20px;
+  border:1px solid #694295; font-size:13px; font-weight:700;
+}
+.gw-actions button:first-child:not(:only-child) {color:#24162d; background:var(--gold); border-color:#ffe097}
+.gw-actions button:hover {filter:brightness(1.18)}
+.gw-actions button:disabled {opacity:.65}
+.gw-final [role="alert"] {color:#ffb1ba}
+@media (max-width:914px) {
+  .game-page.game-multi {max-width:740px !important}
+  .gw-live .gw-list {max-height:310px}
+}
+@media (max-width:600px) {
+  .gw-final {padding:24px 12px 90px; --cols: 24px minmax(0,1fr) 46px 48px}
+  .gw-results-table {padding:3px 6px 8px}
+  .gw-final .gw-row,.gw-columns {padding-inline:5px; gap:6px}
+  .gw-name {font-size:12px}
+  .gw-final .gw-name {flex-wrap:wrap; gap:4px}
+  .gw-final .gw-points {font-size:14px}
+  .gw-time,.gw-columns {font-size:10px}
+  .gw-columns {letter-spacing:.4px}
+  .gw-podium {gap:4px}
+  .gw-step {--size:44px}
+  .gw-step[data-place="1"] {--size:55px}
+  .gw-medal b {height:19px; width:19px; font-size:10px}
+  .gw-platform bdi {font-size:12px}
+  .gw-platform strong {font-size:15px}
+  .gw-platform small {font-size:10px}
+  .gw-actions {gap:8px; flex-wrap:wrap}
+  .gw-actions button {padding:12px 10px; font-size:12px}
+}
+.gw-menu {display: none}
+@media (max-width:1050px) {
+  .gw-nav .gw-menu {
+    display:flex; align-items:center; gap:7px; padding:10px 12px;
+    font:600 13px var(--font-body); border:1px solid #704da0;
+    background:#20142e; color:#f2e7ff; border-radius:10px; cursor:pointer;
+  }
+  .gw-nav .navbar-menu {
+    display:none; position:absolute; right:4%; top:calc(100% + 5px);
+    flex-direction:column; align-items:stretch; gap:8px;
+    width:min(92vw,260px); background:#130d20; border:1px solid #6b4d8f;
+    border-radius:12px; padding:14px; box-shadow:0 16px 32px #0008;
+    max-height:70vh; overflow:auto;
+  }
+  .gw-nav .navbar-menu.gw-open {display:flex}
+  .gw-nav .navbar-menu button {padding:10px; text-align:center; justify-content:center}
+  .gw-nav .navbar-menu .navbar-nickname {text-align:center; overflow-wrap:anywhere}
+}
+@media (max-width:440px) {
+  .game-multi .game-exit-button span {display:none}
+  .game-multi .game-score-area > div {padding-inline:8px !important}
+  .game-multi .game-score-area > div > div:first-child {padding-inline:6px !important; font-size:12px !important}
+  .game-multi .game-hints-column {overflow-wrap:anywhere}
+  .game-multi .game-topbar {gap:6px}
+  .game-multi .game-image-hints {grid-template-columns:min(29vw,115px) minmax(0,1fr)}
+  .room-lobby-page .lobby-player-card, .room-lobby-page .lobby-settings-card {padding:16px !important}
+}
+@media (max-width:365px) {
+  .game-multi .game-image-hints {grid-template-columns:minmax(0,1fr)}
+  .game-multi .game-image-column {width:142px; margin:auto}
+}

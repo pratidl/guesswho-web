@@ -1744,11 +1744,6 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
-@media (min-width: 720px) {
-  .game-arena-layout:has(.game-leaderboard) {
-    grid-template-columns: minmax(0, 1fr) 210px;
-  }
-}
 
 /* ==========================================
    ROOM LOBBY - PLAY MULTI

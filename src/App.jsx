@@ -16,7 +16,7 @@ import {
   TIME_TRAVEL_STEPS,
   getQuestionForYear
 } from './data/timeTravel.js';
-import { subscribeToRoom, leaveRoom } from './services/roomService.js';
+import { subscribeToRoom, leaveRoom, resetRoomToLobby } from './services/roomService.js';
 import { db } from './services/firebaseService.js';
 import { syncPeopleOverridesFromFirebase } from './services/peopleOverridesService.js';
 import { onValue, ref } from 'firebase/database';
@@ -56,7 +56,7 @@ export default function App() {
   const [authUser, setAuthUser] = useState(null);
   const [userProfile, setUserProfile] = useState(null);
   const [authReady, setAuthReady] = useState(!isFirebaseConfigured);
-  const [fallbackPlayerId] = useState(() => localStorage.getItem('guesswho_player_id') || ('player_' + Math.random().toString(36).substring(2, 9)));
+  const [fallbackPlayerId] = useState(() => sessionStorage.getItem('guesswho_player_id') || ('player_' + Math.random().toString(36).substring(2, 9)));
   const playerId = authUser?.uid || fallbackPlayerId;
 
   // Time Travel Story State
@@ -125,6 +125,7 @@ export default function App() {
 
   const handleLogout = async () => {
     try {
+      if (roomCode) await handleLeaveMultiplayer('home');
       await logoutAccount();
       setAuthUser(null);
       setUserProfile(null);
@@ -409,23 +410,24 @@ export default function App() {
   // Multiplayer Handlers
   const handleJoinedRoom = ({ code, playerId: pId }) => {
     if (pId) {
-      localStorage.setItem('guesswho_player_id', pId);
+      sessionStorage.setItem('guesswho_player_id', pId);
     }
     setRoomCode(code);
     setCurrentScreen('lobby');
   };
 
-  const handleLeaveMultiplayer = async () => {
+  const handleLeaveMultiplayer = async (destination = 'room-entry') => {
     if (roomCode && playerId) {
       await leaveRoom(roomCode, playerId);
     }
 
     setRoomCode(null);
     setRoomData(null);
-    setCurrentScreen('room-entry');
+    setCurrentScreen(typeof destination === 'string' ? destination : 'room-entry');
   };
 
   const handleNavigate = (targetScreen) => {
+    if (roomCode) return handleLeaveMultiplayer(targetScreen);
     setCurrentScreen(targetScreen);
   };
 
@@ -622,8 +624,8 @@ export default function App() {
               playerId={playerId}
               authUser={authUser}
               userProfile={userProfile}
-              onPlayAgain={() => {}}
-              onBackToHome={handleLeaveMultiplayer}
+              onPlayAgain={() => resetRoomToLobby(roomCode, playerId)}
+              onBackToHome={() => handleLeaveMultiplayer('home')}
             />
           )}
 

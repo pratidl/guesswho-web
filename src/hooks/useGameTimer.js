@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { secondsLeft } from '../services/roundClock.js';
 import { soundService } from '../services/soundService.js';
 
 /**
@@ -10,7 +11,7 @@ export function useGameTimer({
   isActive = true,
   isRevealed = false,
   roundStartTime = null,
-  roundEndTime = null,
+  clockOffset = 0,
   resetKey = 0,
   onTimeUp = () => {},
   totalHints = 3
@@ -36,18 +37,11 @@ export function useGameTimer({
   useEffect(() => {
     if (!isActive || isRevealed) return undefined;
 
-    // Multiplayer uses a shared server timestamp. Solo mode starts locally.
-    const startAt = Number.isFinite(roundStartTime) && roundStartTime > 0
-      ? roundStartTime
-      : Date.now();
-    const endAt = Number.isFinite(roundEndTime) && roundEndTime > 0
-      ? roundEndTime
-      : startAt + duration * 1000;
-
+    const startAt = roundStartTime ?? Date.now();
     const updateTimer = () => {
-      const now = Date.now();
-      const left = Math.max(0, Math.min(duration, Math.ceil((endAt - now) / 1000)));
-      const elapsed = Math.max(0, Math.min(duration, Math.floor((now - startAt) / 1000)));
+      const left = secondsLeft(startAt, duration, clockOffset);
+      if (left === null) return;
+      const elapsed = duration - left;
 
       setRemainingTime(left);
       setElapsedTime(elapsed);
@@ -63,11 +57,11 @@ export function useGameTimer({
       }
     };
 
-    // Render the correct initial value immediately, then update 4 times/second.
+    // Render the correct initial value immediately, then update 5 times/second.
     updateTimer();
     const intervalId = window.setInterval(updateTimer, 200);
     return () => window.clearInterval(intervalId);
-  }, [isActive, isRevealed, duration, roundStartTime, roundEndTime, resetKey]);
+  }, [isActive, isRevealed, duration, roundStartTime, clockOffset, resetKey]);
 
   const progress = duration > 0 ? remainingTime / duration : 0;
   const blurProgress = duration > 0 ? Math.min(1, Math.max(0, elapsedTime / duration)) : 1;
